@@ -13,7 +13,7 @@
 #     (e6 + npex A+B x20 fine-tune; file survives) for every adduct, acquisition plan v2 (logs/sim_plan_v2/plan_{npex,coconut}.jsonl,
 #     survive: 1,214,154 + 391,386 structures), sim_cache2.py run --workers 6 --pipe 4 into ms2smiles/sim2/{npex,coconut} (DELETED).
 #   - real rows v3g..v3j: work/ms2smiles/train_fold0_v3{g,h,i,j}.jsonl (SURVIVE; build_data.py seeds 6-9 with --test_adducts,
-#     task_archive_2026-11-19.md "真实谱行已按 10 种测试加合物重建 (build_data.py --test_adducts, v3g..v3j)"); real_v3*.jsonl = add_instr of them.
+#     internal work log: "real rows rebuilt with the 10 test adducts (build_data.py --test_adducts, v3g..v3j)"); real_v3*.jsonl = add_instr of them.
 # Known differences from the original:
 #   1. The simulated spectra must be regenerated (ms2smiles/sim2 is gone): GPU, ~3.5 h on an RTX 5090; GLACIER inference is
 #      not bit-deterministic across GPUs/batch sizes (see memory note glacier-sim-pipeline), so spectra differ slightly.

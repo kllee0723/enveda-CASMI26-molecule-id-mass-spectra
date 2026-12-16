@@ -3,7 +3,7 @@ LB 0.496) with ONLY two frozen-pipeline cells changed, both verified byte-identi
   cell 32 (engine 2): eng2_fast.py from the private dataset casmi26-eng2-fast = eng_runner + ranker cache (sklearn 1.6.1) + training-structure
                       fingerprint cache + single-thread scoring + 4 channel workers (T4: 56 -> 41 min)
   cell 34 (PubChem channel): pc_fast_patch.py on the written probe_core2.py = precomputed tier fingerprints (T4: ~58 -> 7 min)
-Everything else, e2e included (no --seed: an exact reproduction of 0.496 needs the same e2e sampling; contract rule 1 exception, task.md), unchanged.
+Everything else, e2e included (no --seed: an exact reproduction of 0.496 needs the same e2e sampling; contract rule 1 exception, recorded in our internal work log), unchanged.
   python make_nb_fast.py OUT_DIR SLUG [--v2] [--frozen_out FILE.ipynb]
 --v2 (user 11-12 23:00 "同意，先改" + "可以取消 nice 19 吗"): leave e2e a core: cell 32 3 channel workers (was 4); cells 36-39 BLAS/OpenMP/torch
      threads 3 and LightGBM num_threads 3 (was 4), restored after cell 39; e2e driver without os.nice(19) (e2e is the critical path).

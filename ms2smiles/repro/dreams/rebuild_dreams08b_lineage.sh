@@ -8,10 +8,10 @@
 # output root is rewritten to a fresh directory, so nothing of the original run is read-modified or resumed by accident
 # (the originals keep *.ok markers and checkpoints in place: running them unchanged would SKIP data steps and RESUME old checkpoints).
 #
-# What this wrapper adds that was manual / interactive in the original run (sources: task.md lines 10-35 / 45 / 54, rw_chain.out):
+# What this wrapper adds that was manual / interactive in the original run (sources: our internal work log and the local run output rw_chain.out, neither published):
 #   * round 1 (dreams08b.sh) was stopped by hand after checkpoint-300000 of 313,530 steps (logs/e2e_clean/stop_at_300k.sh);
-#   * the "production" round (dreams_prod.sh) was stopped after checkpoint-150000 of 153,043 (user "15万步停");
-#   * round 3 (rw_chain.sh) was stopped after checkpoint-120000 of 128,023 (user "测12万");
+#   * the "production" round (dreams_prod.sh) was stopped after checkpoint-150000 of 153,043 (team lead: "stop at 150k steps");
+#   * round 3 (rw_chain.sh) was stopped after checkpoint-120000 of 128,023 (team lead: "test at 120k");
 #   the LR schedule of these three runs is the full-epoch cosine (num_train_epochs 1, max_steps -1 in args.json), so we must NOT pass
 #   MAX_STEPS (that would compress the schedule); instead train normally and stop the process group once checkpoint-N is complete.
 #   * val_a400_dreams.jsonl was built interactively (no script found) -> linked from the original run (preserved intermediate).

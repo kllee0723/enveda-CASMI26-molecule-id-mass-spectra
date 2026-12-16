@@ -1,0 +1,26 @@
+250 npex molecules, 118 with nitrogen
+structures 394792 -> used 391386 | added small ones after line n: 0
+nitrogen 196996 structures, pool 118 distance to nearest: median 1.731
+no nitrogen 194390 structures, pool 132 distance to nearest: median 0.791
+                                npex   plan v2
+n                                250    391386
+spectra_per_structure           4.36      4.55
+20/40/60 only                   0.06     0.065
+35 only                        0.384     0.361
+gradient with 50/80            0.332     0.383
+has 35 + others                0.224     0.191
+CE 20                          0.104     0.105
+CE 35                          0.303     0.267
+CE 40                          0.201     0.205
+CE 50                          0.102     0.113
+CE 60                          0.183     0.188
+CE 80                          0.101     0.115
+[M+H]+                         0.473     0.477
+[M-H]-                         0.233     0.168
+[M+CH2O2-H]-                   0.091     0.129
+[M+NH4]+                       0.083     0.099
+[M+Na]+                        0.071     0.079
+[M-H2O+H]+                     0.021         0
+mass_lt235                     0.156     0.088
+mass_235_500                    0.66     0.592
+mass_gt500                     0.184      0.32

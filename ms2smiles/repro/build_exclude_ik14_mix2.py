@@ -5,7 +5,7 @@ Recipe (recovered, not from the original script): union of
   - eval v3 structures: struct_idx of work/ms2smiles/val_eval_{predf,predf1,predf2,nof}_fold0_v3.jsonl + val_fold0_v3_500.jsonl,
     mapped to inchikey14 through work/structs.parquet (prep.py)                                    -> 994 keys
   - eval v4 holdout molecules (groups A/B/C): work/ms2smiles/eval_v4/holdout.parquet .inchikey14   -> 1,200 keys
-Sources: task_archive_2026-11-19.md (v13g_npex05 "eval v3, eval v4 truths excluded"), logs/e2e_mix5/rows.out ("exclude keys 2091").
+Sources: internal work log (v13g_npex05 "eval v3, eval v4 truths excluded"), logs/e2e_mix5/rows.out ("exclude keys 2091").
 Check (12-11): the union equals, as a set, the surviving copy made for the same purpose two hours before mix2
 (ms2smiles/v13g_npex05/exclude_ik14.json on the HDD, 2,091 keys): 0 missing, 0 extra. --check repeats that comparison.
 

@@ -1,7 +1,7 @@
 #!/bin/bash
 # RECONSTRUCTED, not the original command (written 2026-12-11 for ms2smiles/REPRODUCE_DREAMS.md).
 # The original staging of casmi/kaggle_e2e_dreams08b_r4prod (12-04) and casmi/kaggle_e2e_dreams08b_r5lprod (12-10) was done by hand
-# (task.md 12-04 06:15 / 12-10 21:18: "hard-linked staging"); only its result survives. This script rebuilds the same 17-file layout,
+# (internal work log, 12-04 06:15 / 12-10 21:18: "hard-linked staging"); only its result survives. This script rebuilds the same 17-file layout,
 # verified on 2026-12-11 by `ls -la` + `stat` of the existing staging dirs:
 #   * from the HF checkpoint dir (hard links): model.safetensors config.json generation_config.json chat_template.jinja
 #     preprocessor_config.json processor_config.json tokenizer.json tokenizer_config.json

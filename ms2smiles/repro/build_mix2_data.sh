@@ -5,13 +5,13 @@
 # See ms2smiles/REPRODUCE_E2E_MIX.md, section "mix2".
 #
 # Recipe sources:
-#   - task_archive_2026-11-19.md item "v13g + 模拟谱 + 全部真实谱 + 仪器行，2 epoch (= mix2)": from v13g step 100000; npex T>=0.5 GLACIER sims
+#   - internal work log, item "v13g + sims + all real rows + instrument line, 2 epochs (= mix2)": from v13g step 100000; npex T>=0.5 GLACIER sims
 #     1,019k rows + GLACIER-simulated COCONUT (395k structures) + all v13g real rows (v2g-v2j, 660k rows); instrument line (add_instr.py:
 #     real rows by source instrument, sims "GLACIER"); LR 1e-5, BS 24, GC off, 2 epochs = 172,648 steps; val = work/ms2smiles/instr_v3.
 #   - ms2smiles/v13g_npex05/run.sh (SURVIVES): the npex rows = cache_rows.py on sim_cache_npex (first 1,018,503 structures, all adducts,
 #     eval keys excluded); its output v13g_npex05/rows.jsonl (1,018,503 rows) SURVIVES and is taken as mix2's npex block (most likely
 #     reused as-is: built 11-08 22:08, mix2 started 11-09 00:28; tt_coverage.py names the mix2 files npex_i.jsonl / coconut_i.jsonl).
-#   - task_archive_2026-11-19.md item "COCONUT 的模拟缓存": sim_cache_coconut = 395k COCONUT structures not in the npex cache, 1.69M spectra,
+#   - internal work log, item "COCONUT simulation cache": sim_cache_coconut = 395k COCONUT structures not in the npex cache, 1.69M spectra,
 #     "same layout and weight configuration" as sim_cache_npex (per-adduct GLACIER weights in config.json; both caches DELETED).
 #   - logs/e2e_mix5/rows.sh: v13g_mix2/exclude_ik14.json had 2,091 keys -> rebuilt by build_exclude_ik14_mix2.py (verified).
 #   - ms2smiles/v13g_train.sh (SURVIVES on the HDD): v2g/v2h = build_data.py --fold 0 --atom_counts --seed 6/7 --train_only;

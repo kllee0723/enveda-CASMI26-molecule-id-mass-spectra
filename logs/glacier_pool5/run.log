@@ -1,0 +1,12 @@
+20:26:28 build
+enveda 759938
+p10_a10 1186487
+p10_b50 1212619
+p11_npex 1212978
+p11_b50 1246185
+p11_a10 1418279
+p11_rikenO 1438288
+{'label rows': 1802622, 'after layer 1': 1710098, 'after ex / peaks': 1452693, 'after left60': 1441916, 'after m/z <= 1200': 1438892, 'after eval molecules out': 1438288, 'pool rows': 1438288, 'fragments dropped (> 4 breakpoints)': 2562798, 'peaks moved to theory (50 ppm rows)': 1082046}
+molecules 252156 | per library {'enveda-180': 759938, 'pluskal_ms2': 410100, 'gnps': 133851, 'massbank': 46518, 'mona': 39868, 'riken': 20009, 'spectraverse': 14452, 'msdial': 11318, 'drug_plus': 1503, 'masaryk': 372, 'enveda-np-examples': 359}
+structure x adduct groups 354844 | rows per epoch at cap 8: 1278977 | groups over the cap 15376
+20:26:58 all done

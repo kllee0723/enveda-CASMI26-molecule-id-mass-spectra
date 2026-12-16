@@ -5,9 +5,9 @@
 # See ms2smiles/REPRODUCE_E2E_MIX.md, section "mix4".
 #
 # Recipe sources (cited, in priority order):
-#   - task_archive_2026-11-19.md, item "e2e mix4 = mix3 base + 1 遍" (11-12 23:40 .. 11-13 08:16): chain = sim3_v5_assemble.py ->
+#   - internal work log, item "e2e mix4 = mix3 base + 1 pass" (11-12 23:40 .. 11-13 08:16): chain = sim3_v5_assemble.py ->
 #     sim3_rows.py -> ">500 Da 18 %" -> GLACIER instrument line -> real rows v4g-v4j (--test_adducts --ce_list, real_rows.sh) ->
-#     formula-first -> 50:50 canonical/random -> train from mix3 checkpoint-78744; "188.5 万行 (npex 模拟 91.9 万 + COCONUT 32.3 万 + 真实 4 份)".
+#     formula-first -> 50:50 canonical/random -> train from mix3 checkpoint-78744; "1.885M rows (npex sims 919k + COCONUT 323k + 4 real draws)".
 #   - logs/e2e_mix5/rows.sh (11-17), written as "mix4 format ... heavy_cut.py as mix4 ... mix4's four draws v4g..v4j": the same
 #     block order, heavy-cut seeds (npex 1, COCONUT 2) and exclusion list (v13g_mix2/exclude_ik14.json) as reused here.
 #   - ms2smiles/sim3_rows.py docstring ("e2e training rows for mix4"), default --seed 1 (mix5 explicitly switched to "a new seed 21").

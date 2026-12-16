@@ -422,7 +422,7 @@ The rules apply only to external libraries (enveda-180 and npex are kept in full
 4. spectraverse [M-H]- (all instruments) and QTOF [M+H]+.
 All other sources are kept and filtered per spectrum in layer 2. Sodium adducts are generally low (even enveda's own difference is only 0.35), so they are not removed separately.
 
-Effect: 1,802,622 rows → 1,710,098 rows (external libraries 985,683 → 893,159; removed riken 37,577, spectraverse 15,358, pluskal 12,447, gnps 12,356, mona 5,487, msdial 4,919, massbank 4,220). Per-row flags in logs/label_filter/layer1.parquet.
+Effect: 1,802,622 rows → 1,710,098 rows (external libraries 985,683 → 893,159; removed riken 37,577, spectraverse 15,358, pluskal 12,447, gnps 12,356, mona 5,487, msdial 4,919, massbank 4,220). Per-row flags in logs/label_filter/layer1.parquet (kept locally, not published: per-spectrum records of the competition and library data).
 Decoys overall: mean explainable intensity 0.13 for the 10 ppm group (real 0.62), 0.22 for the 50 ppm group (real 0.75).
 
 ### Label filtering layer 2: per spectrum (11-10, team lead's decision)
@@ -456,7 +456,7 @@ Each trained from e5 for 2 epochs (LR 1e-5); each group = 10k rows of new data +
 
 **Group 7: Orbitrap nominal value + 8 eV (20:30, [eval_off.log](../logs/glacier_ce_infer_exp/eval_off.log))**: does not solve the problem. npex 35 eV −0.007 [−0.012, −0.002] (nominal −0.009, NaN −0.002, control 0.000), 35 eV [M+H]+ −0.013; A all −0.0017. So the 35 eV loss is not caused by a scale offset; Orbitrap rows carrying a specific collision energy interfere by themselves; only filling NaN is neutral for 35 eV. Note that the q2 rows were already in base4, so this is a weak test.
 
-### Training pool pool5 (11-10 20:27, [glacier_pool.py](glacier_pool.py), logs/glacier_pool5/)
+### Training pool pool5 (11-10 20:27, [glacier_pool.py](glacier_pool.py), [run.sh](../logs/glacier_pool5/run.sh) / [run.log](../logs/glacier_pool5/run.log); the pool files themselves are not published)
 
 All depth-4 labels after the two filtering layers: **1,438,288 rows, 252,156 molecules** (pool.jsonl + pool.parquet). Per-epoch draw (`draw <dir> <epoch>`, ≤ 8 per structure × adduct, collision energies in turn) about 1,278,977 rows.
 - Funnel: 1,802,622 → layer 1 1,710,098 → intensity / peak count 1,452,693 → ≥50% after m/z<60 cut 1,441,916 → m/z ≤1200 1,438,892 → evaluation molecules removed 1,438,288.
@@ -474,7 +474,7 @@ Also: rule 3 (inferred collision energy for ≥60 eV) was not applied this time 
 
 **e6** (started 20:42, [run.sh](../logs/glacier_e6/run.sh), [make_data.py](../logs/glacier_e6/make_data.py)): from e5 (depth 3, A 0.7436), add the depth-4 head (head learning rate ×10), draw two epochs from pool5, 2,537,558 rows in total (enveda 1,516,392, external 1,021,166; Orbitrap NaN 921,576 rows; ion trap / unknown removed 19,680, npex 716), LR 5e-5, batch 32, npex C ×80 (425 rows, depth-3 labels, carried over), 79,298 steps, about 4 hours. After training it automatically evaluates by collision energy, paired vs e5, with e3d4 as reference. Relative to e5 it changes depth, data pool, filtering and collision energy policy at once; it is a candidate weight, not a single-variable comparison.
 
-### Simulation plan v2 (11-10, [acq_plan2.py](acq_plan2.py), logs/sim_plan_v2/)
+### Simulation plan v2 (11-10, [acq_plan2.py](acq_plan2.py), [run.sh](../logs/sim_plan_v2/run.sh), [plan_npex.log](../logs/sim_plan_v2/plan_npex.log), [plan_coconut.log](../logs/sim_plan_v2/plan_coconut.log); the plan files themselves are not published)
 
 The old plan (acq_plan.py) applied enveda-180 acquisition patterns to nitrogen-containing structures, so 72% of structures only had 20/40/60 eV; whereas among npex molecules "35 eV only" is 38%, "35 eV + others" 22%, "gradient including 50/80 eV" 33%, "only 20/40/60" 6%, and nitrogen-containing molecules (47%) look the same. v2: every structure takes the (adduct, collision energy) combination of a similar npex molecule with the same nitrogen state (one at random from the 10 nearest neighbours), using only the acquisition conditions, not its structure.
 - plan_npex.jsonl: 1,214,154 structures = 1,018,503 with T ≥ 0.5 (≤ 1200 Da) + 207,948 < 235 Da from the next tier down; plan_coconut.jsonl: 391,386. About 4.2–4.6 spectra per structure.
