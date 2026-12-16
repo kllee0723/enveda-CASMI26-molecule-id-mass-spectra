@@ -1,0 +1,31 @@
+11-23 13:15:17 1 draws v4m..v4p (seeds 12-15)
+train: 257,931 rows, ~62 peaks per example
+train: 257,930 rows, ~63 peaks per example
+train: 257,931 rows, ~62 peaks per example
+train: 257,928 rows, ~61 peaks per example
+11-23 13:16:13 2 instrument lines + 80 eV blocks
+257,931 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/real_v4m.jsonl: {'timsTOF': 150654, 'Orbitrap': 72532, 'QTOF': 23688, 'unknown': 8462, 'triple quadrupole': 1702, 'ion trap': 870, 'other': 23}
+257,930 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/real_v4n.jsonl: {'timsTOF': 150654, 'Orbitrap': 72531, 'QTOF': 23688, 'unknown': 8462, 'triple quadrupole': 1702, 'ion trap': 870, 'other': 23}
+257,931 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/real_v4o.jsonl: {'timsTOF': 150654, 'Orbitrap': 72531, 'QTOF': 23689, 'unknown': 8462, 'triple quadrupole': 1702, 'ion trap': 870, 'other': 23}
+257,928 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/real_v4p.jsonl: {'timsTOF': 150654, 'Orbitrap': 72531, 'QTOF': 23686, 'unknown': 8462, 'triple quadrupole': 1702, 'ion trap': 870, 'other': 23}
+80 eV blocks available 232,745
+80 eV blocks available 232,745
+80 eV blocks available 232,745
+80 eV blocks available 232,745
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/real_v4o.jsonl {'rows': 257931, 'eligible': 43492, 'rows with an added 80 eV block': 41113, 'eligible, no CE-fill spectrum': 2379}
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/real_v4p.jsonl {'rows': 257928, 'eligible': 43492, 'rows with an added 80 eV block': 41113, 'eligible, no CE-fill spectrum': 2379}
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/real_v4n.jsonl {'rows': 257930, 'eligible': 43492, 'rows with an added 80 eV block': 41113, 'eligible, no CE-fill spectrum': 2379}
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/real_v4m.jsonl {'rows': 257931, 'eligible': 43492, 'rows with an added 80 eV block': 41113, 'eligible, no CE-fill spectrum': 2379}
+11-23 13:18:34 3 rule 13 + exclude_ab_v1
+v4m rows 247931 | dropped (exclude_ab_v1 / no key / empty) 10000 | peaks > precursor + 2 Da removed 0
+v4n rows 247929 | dropped (exclude_ab_v1 / no key / empty) 10001 | peaks > precursor + 2 Da removed 0
+v4o rows 247930 | dropped (exclude_ab_v1 / no key / empty) 10001 | peaks > precursor + 2 Da removed 0
+v4p rows 247927 | dropped (exclude_ab_v1 / no key / empty) 10001 | peaks > precursor + 2 Da removed 0
+11-23 13:20:10 4 formula-first + canonical / random
+991,717 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/ff_more2.jsonl (496,292 formula-first, 0 dropped)
+991717 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/more2.jsonl (canonical share 0.500, dropped 0)
+11-23 13:24:00 5 rule 15
+OK more2.jsonl (rows / structures): structures 210,575 | A/B molecules 0 | exclude_ab_v1 hits 0 | C molecules kept 327 / 400 | C neighbours kept 12,504 / 29,766
+11-23 13:24:22 6 epoch-2 data (train + more + more2, written to a temp file, then moved)
+11-23 13:27:11 rows: epoch 1 5428197 | added 495866 + 991717 | epoch 2 6915780
+11-23 13:27:11 all done

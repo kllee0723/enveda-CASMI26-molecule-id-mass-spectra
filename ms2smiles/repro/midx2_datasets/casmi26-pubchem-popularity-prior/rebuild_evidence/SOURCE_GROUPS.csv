@@ -1,0 +1,569 @@
+group,bit,source_name,source_dsn,current_display_name,pubchem_category,basis,source_url
+spectral_library,1,MassBank Europe,23999,MassBank Europe,Research and Development,explicit curated resource list,https://massbank.eu/MassBank/
+spectral_library,1,MassBank of North America (MoNA),22043,MassBank of North America (MoNA),Research and Development,explicit curated resource list,https://mona.fiehnlab.ucdavis.edu/
+spectral_library,1,NIST Mass Spectrometry Data Center,NIST,NIST Mass Spectrometry Data Center,"Governmental Organizations, Legacy Depositors",explicit curated resource list,https://chemdata.nist.gov/
+metabolite_pathway,2,BioCyc,BioCyc,BioCyc,"Curation Efforts, Legacy Depositors, Subscription Services",explicit curated resource list,https://biocyc.org/
+metabolite_pathway,2,"Golm Metabolome Database (GMD), Max Planck Institute of Molecular Plant Physiology","Golm Metabolome Database (GMD), Max Planck Institute of Molecular Plant Physiology","Golm Metabolome Database (GMD), Max Planck Institute of Molecular Plant Physiology","Legacy Depositors, Research and Development",explicit curated resource list,http://gmd.mpimp-golm.mpg.de/
+metabolite_pathway,2,Human Metabolome Database (HMDB),811,Human Metabolome Database (HMDB),"Curation Efforts, Research and Development",explicit curated resource list,https://hmdb.ca/
+metabolite_pathway,2,KEGG,KEGG,KEGG,"Curation Efforts, Research and Development",explicit curated resource list,https://www.genome.jp/kegg/kegg2.html
+metabolite_pathway,2,Metabolomics Workbench,12016,Metabolomics Workbench,NIH Initiatives,explicit curated resource list,https://www.metabolomicsworkbench.org/
+metabolite_pathway,2,WikiPathways,15767,WikiPathways,Research and Development,explicit curated resource list,https://www.wikipathways.org/index.php/WikiPathways
+natural_product,4,RIKEN Natural Products Depository (RIKEN NPDepo),24038,RIKEN Natural Products Depository (RIKEN NPDepo),"Governmental Organizations, Legacy Depositors",explicit curated resource list,http://www.npd.riken.jp/crdu/en/
+natural_product,4,The Natural Products Atlas,23777,The Natural Products Atlas,Curation Efforts,explicit curated resource list,https://www.npatlas.org/
+chebi,8,ChEBI,ChEBI,ChEBI,"Curation Efforts, Research and Development",explicit curated resource list,https://www.ebi.ac.uk/chebi/
+lipidmaps,16,LIPID MAPS,LipidMAPS,LIPID MAPS,"Curation Efforts, Research and Development",explicit curated resource list,https://lipidmaps.org/
+drug,32,ChEMBL,ChEMBL,ChEMBL,"Curation Efforts, Research and Development",explicit curated resource list,https://www.ebi.ac.uk/chembl/
+drug,32,DrugBank,DrugBank,DrugBank,"Curation Efforts, Research and Development",explicit curated resource list,https://www.drugbank.ca/
+toxicology,128,EPA DSSTox,EPA DSSTox,EPA DSSTox,"Curation Efforts, Governmental Organizations, Research and Development",explicit curated resource list,https://www.epa.gov/chemical-research/distributed-structure-searchable-toxicity-dsstox-database
+toxicology,128,EPA ToxCast,30476,EPA ToxCast,Governmental Organizations,explicit curated resource list,https://www.epa.gov/comptox-tools/toxicity-forecasting-toxcast
+chemical_vendor,256,001Chemical,23188,001Chemical,Chemical Vendors,PubChem Chemical Vendors category,https://www.001chemical.com
+chemical_vendor,256,10X CHEM,26968,10X CHEM,Chemical Vendors,PubChem Chemical Vendors category,https://www.10xchem.com
+chemical_vendor,256,1st Scientific,26146,1st Scientific,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://1stsci.com/
+chemical_vendor,256,3A SpeedChemical Inc,10636,3A SpeedChemical Inc,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.speedchemical.com
+chemical_vendor,256,3ASenrise,29246,3ASenrise,Chemical Vendors,PubChem Chemical Vendors category,https://www.3asenrise.com
+chemical_vendor,256,3WAY PHARM INC,24479,3WAY PHARM INC,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.3wpharm.com/
+chemical_vendor,256,4C Pharma Scientific Inc,10593,4C Pharma Scientific Inc,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.4cpharmainc.com
+chemical_vendor,256,"A&J Pharmtech CO., LTD.",5545,"A&J Pharmtech CO., LTD.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.ajpharmtech.com/
+chemical_vendor,256,A1 BioChem Labs,10602,A1 BioChem Labs,Chemical Vendors,PubChem Chemical Vendors category,https://www.a1biochemlabs.com/
+chemical_vendor,256,A2B Chem,23562,A2B Chem,Chemical Vendors,PubChem Chemical Vendors category,http://www.a2bchem.com
+chemical_vendor,256,A2Z Chemical,10619,A2Z Chemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.a2zchemical.com
+chemical_vendor,256,AA BLOCKS,21014,AA BLOCKS,Chemical Vendors,PubChem Chemical Vendors category,http://www.aablocks.com
+chemical_vendor,256,AAA Chemistry,AAA Chemistry,AAA Chemistry,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.aaa-chem.com
+chemical_vendor,256,AAPharmaSyn,30775,AAPharmaSyn,Chemical Vendors,PubChem Chemical Vendors category,https://aapharmasyn.com/
+chemical_vendor,256,AAT Bioquest,24138,AAT Bioquest,Chemical Vendors,PubChem Chemical Vendors category,https://www.aatbio.com/
+chemical_vendor,256,ABBLIS Chemicals,732,ABBLIS Chemicals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.abblis.com/
+chemical_vendor,256,ABI Chem,708,ABI Chem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.abichem.com
+chemical_vendor,256,ACBlock-Lab,24678,ACBlock-Lab,Chemical Vendors,PubChem Chemical Vendors category,https://www.acblock-lab.com/
+chemical_vendor,256,ACO Pharm Screening Compound,10607,ACO Pharm Screening Compound,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.acopharm.com/en/
+chemical_vendor,256,ACT Chemical,1198,ACT Chemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.actchemical.com
+chemical_vendor,256,AChemBlock,29136,AChemBlock,Chemical Vendors,PubChem Chemical Vendors category,https://www.achemblock.com/
+chemical_vendor,256,AEZ Kimya,30101,AEZ Kimya,Chemical Vendors,PubChem Chemical Vendors category,https://aez.com.tr
+chemical_vendor,256,"AEchem Scientific Corp., USA",11754,"AEchem Scientific Corp., USA","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.aechemsc.com/
+chemical_vendor,256,"AHH Chemical co.,ltd",11801,"AHH Chemical co.,ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.ahhchemical.com
+chemical_vendor,256,"AIBioTech, LLC",11783,"AIBioTech, LLC","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.aibiotech.com/
+chemical_vendor,256,"AK Scientific, Inc. (AKSCI)",1088,"AK Scientific, Inc. (AKSCI)","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://aksci.com/
+chemical_vendor,256,AKos Consulting & Solutions,AKos Consulting & Solutions,AKos Consulting & Solutions,Chemical Vendors,PubChem Chemical Vendors category,https://akos-chem.de/
+chemical_vendor,256,ALKEMIX,23936,ALKEMIX,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://alkemix.eu/
+chemical_vendor,256,AN PharmaTech,4456,AN PharmaTech,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.anpharma.net
+chemical_vendor,256,AOBChem USA,24083,AOBChem USA,Chemical Vendors,PubChem Chemical Vendors category,https://www.aobchem.com
+chemical_vendor,256,AOBIOUS INC,5533,AOBIOUS INC,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://aobious.com/aobious/
+chemical_vendor,256,APICDMO,24332,APICDMO,Chemical Vendors,PubChem Chemical Vendors category,https://www.apicdmo.com/
+chemical_vendor,256,ASAS Labor GmbH,26615,ASAS Labor GmbH,Chemical Vendors,PubChem Chemical Vendors category,https://www.asas-labor.de/
+chemical_vendor,256,ASCA GmbH - Angewandte Synthesechemie Adlershof,24918,ASCA GmbH - Angewandte Synthesechemie Adlershof,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://asca-berlin.de/
+chemical_vendor,256,ASINEX,ASINEX,ASINEX,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.asinex.com/
+chemical_vendor,256,AVA Biochem Switzerland,15252,AVA Biochem Switzerland,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.ava-biochem.com/pages/en/home.php
+chemical_vendor,256,AX Molecules Inc,15225,AX Molecules Inc,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.axmolecules.com/
+chemical_vendor,256,AZEPINE,4471,AZEPINE,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://azepine.com/
+chemical_vendor,256,Aaron Chemicals LLC,24209,Aaron Chemicals LLC,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.aaronchem.com
+chemical_vendor,256,AbMole Bioscience,850,AbMole Bioscience,Chemical Vendors,PubChem Chemical Vendors category,http://www.abmole.com/
+chemical_vendor,256,AbaChemScene,1010,AbaChemScene,Chemical Vendors,PubChem Chemical Vendors category,https://www.chemscene.com/
+chemical_vendor,256,Abacipharm Corp,23610,Abacipharm Corp,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.abacipharma.com
+chemical_vendor,256,AbovChem LLC,15389,AbovChem LLC,Chemical Vendors,PubChem Chemical Vendors category,http://www.abovchem.com
+chemical_vendor,256,Acadechem,15394,Acadechem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.acadechemical.com
+chemical_vendor,256,Accel Scientific,29005,Accel Scientific,Chemical Vendors,PubChem Chemical Vendors category,https://www.accelsci.com/
+chemical_vendor,256,Accela ChemBio Inc.,4490,Accela ChemBio Inc.,Chemical Vendors,PubChem Chemical Vendors category,http://www.accelachem.com/
+chemical_vendor,256,Acemol,10613,Acemol,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.acemol.com
+chemical_vendor,256,Aceschem Inc,23843,Aceschem Inc,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.aceschem.com
+chemical_vendor,256,Acesobio,1061,Acesobio,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://acesobio.com/
+chemical_vendor,256,Achemica,1085,Achemica,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.achemica.com
+chemical_vendor,256,Achemo Scientific Limited,11832,Achemo Scientific Limited,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.achemo.com
+chemical_vendor,256,Achemtek,22018,Achemtek,Chemical Vendors,PubChem Chemical Vendors category,http://achemtek.com/
+chemical_vendor,256,Acmec Biochemical,26464,Acmec Biochemical,Chemical Vendors,PubChem Chemical Vendors category,http://www.acmec.com.cn/
+chemical_vendor,256,Acorn PharmaTech Product List,881,Acorn PharmaTech Product List,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.acornpharmatech.com
+chemical_vendor,256,Activate Scientific,15657,Activate Scientific,Chemical Vendors,PubChem Chemical Vendors category,https://shop.activate-scientific.com/
+chemical_vendor,256,Active Biopharma,1009,Active Biopharma,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://activebiopharma.com
+chemical_vendor,256,Adooq BioScience,914,Adooq BioScience,Chemical Vendors,PubChem Chemical Vendors category,https://www.adooq.com/
+chemical_vendor,256,"Advanced Technology & Industrial Co., Ltd.",22044,"Advanced Technology & Industrial Co., Ltd.",Chemical Vendors,PubChem Chemical Vendors category,https://www.advtechind.com/
+chemical_vendor,256,Aestus Biotechnology,30655,Aestus Biotechnology,Chemical Vendors,PubChem Chemical Vendors category,https://aestusbiotech.com/
+chemical_vendor,256,AgroIntelBioScan.com,29553,AgroIntelBioScan.com,Chemical Vendors,PubChem Chemical Vendors category,https://agrointelbioscan.com/
+chemical_vendor,256,"AiFChem, an XtalPi Company",28873,"AiFChem, an XtalPi Company",Chemical Vendors,PubChem Chemical Vendors category,https://store.aifchem.com/
+chemical_vendor,256,Aladdin Scientific,26699,Aladdin Scientific,Chemical Vendors,PubChem Chemical Vendors category,https://www.aladdinsci.com
+chemical_vendor,256,Alcatraz Chemicals,10670,Alcatraz Chemicals,Chemical Vendors,PubChem Chemical Vendors category,http://www.alcatrazchemicals.com
+chemical_vendor,256,AlchemyPharm,23689,AlchemyPharm,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.alchemypharm.com/
+chemical_vendor,256,Alfa Chemistry,11764,Alfa Chemistry,Chemical Vendors,PubChem Chemical Vendors category,https://www.alfa-chemistry.com/
+chemical_vendor,256,AlfaChemInvent LLC,25212,AlfaChemInvent LLC,Chemical Vendors,PubChem Chemical Vendors category,https://alfacheminvent.com/
+chemical_vendor,256,Alichem,17774,Alichem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.alichem.com/
+chemical_vendor,256,Alinda Chemical Trade Company Ltd,Alinda Chemical,Alinda Chemical Trade Company Ltd,Chemical Vendors,PubChem Chemical Vendors category,https://alindachemical.com/bases_en.html
+chemical_vendor,256,"Allbio Pharm Co., Ltd",24478,"Allbio Pharm Co., Ltd",Chemical Vendors,PubChem Chemical Vendors category,http://www.allbiopharm.com
+chemical_vendor,256,Alomone Labs,23197,Alomone Labs,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.alomone.com/
+chemical_vendor,256,Alsachim,Alsachim,Alsachim,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.alsachim.com/en/
+chemical_vendor,256,Amadis Chemical,813,Amadis Chemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.amadischem.com/
+chemical_vendor,256,Amatye,Amatye,Amatye,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.amatye.com
+chemical_vendor,256,Ambeed,23210,Ambeed,Chemical Vendors,PubChem Chemical Vendors category,https://www.ambeed.com/
+chemical_vendor,256,Ambinter,Ambinter,Ambinter,Chemical Vendors,PubChem Chemical Vendors category,https://www.ambinter.com
+chemical_vendor,256,Ambit Biosciences,Ambit Biosciences,Ambit Biosciences,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.ambitbio.com/
+chemical_vendor,256,Amerigo Scientific,26335,Amerigo Scientific,Chemical Vendors,PubChem Chemical Vendors category,https://www.amerigoscientific.com/
+chemical_vendor,256,Amfluoro,26907,Amfluoro,Chemical Vendors,PubChem Chemical Vendors category,https://www.amfluoro.com/
+chemical_vendor,256,AmicBase - Antimicrobial Activities,770,AmicBase - Antimicrobial Activities,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.reviewscience.com
+chemical_vendor,256,"Ampyridine Co.,Ltd",23692,"Ampyridine Co.,Ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.ampyridine.com/
+chemical_vendor,256,Anant ,30977,Anant ,Chemical Vendors,PubChem Chemical Vendors category,https://www.anantlabs.com/
+chemical_vendor,256,Angel Pharmatech Ltd.,23506,Angel Pharmatech Ltd.,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.angelpharmatech.com
+chemical_vendor,256,Angene Chemical,940,Angene Chemical,Chemical Vendors,PubChem Chemical Vendors category,https://www.angenechemical.com/
+chemical_vendor,256,Annker Organics,Annker Organics,Annker Organics,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.annker.com
+chemical_vendor,256,Ansion Pharma,15311,Ansion Pharma,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.ansionpharma.com
+chemical_vendor,256,Anten Chemical,24996,Anten Chemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://antenchem.com
+chemical_vendor,256,Anward,1046,Anward,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.anward.com
+chemical_vendor,256,Apeiron Synthesis,827,Apeiron Synthesis,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.apeiron-synthesis.com/en/
+chemical_vendor,256,ApexBio Technology,1091,ApexBio Technology,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.apexbt.com
+chemical_vendor,256,Apexmol,956,Apexmol,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.apexmol.com
+chemical_vendor,256,Apollo Scientific,23293,Apollo Scientific,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.apolloscientific.co.uk/
+chemical_vendor,256,AppChem,27268,AppChem,Chemical Vendors,PubChem Chemical Vendors category,https://www.appchemical.com/products
+chemical_vendor,256,Appretech,29761,Appretech,Chemical Vendors,PubChem Chemical Vendors category,https://www.appretech.com/
+chemical_vendor,256,April Scientific Inc.,26906,April Scientific Inc.,Chemical Vendors,PubChem Chemical Vendors category,https://aprilsci.com
+chemical_vendor,256,Aqueus,30313,Aqueus,Chemical Vendors,PubChem Chemical Vendors category,https://www.aqueus.com/
+chemical_vendor,256,Aribo Reagent,26403,Aribo Reagent,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.ariboreagent.com
+chemical_vendor,256,"Ark Pharm, Inc.",922,"Ark Pharm, Inc.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.arkpharminc.com
+chemical_vendor,256,Ark Pharma Scientific Limited,15709,Ark Pharma Scientific Limited,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.arkpharmtech.com
+chemical_vendor,256,Aromalake Chemical,1226,Aromalake Chemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.aromalake.com/
+chemical_vendor,256,Aromsyn catalogue,975,Aromsyn catalogue,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.aromsyn.com
+chemical_vendor,256,Aronis,Aronis,Aronis,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.aronis.ru/store/
+chemical_vendor,256,"Arromax Pharmatech Co., Ltd",1209,"Arromax Pharmatech Co., Ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.arromax.com/indexe.html
+chemical_vendor,256,Assembly Blocks Pvt. Ltd.,5528,Assembly Blocks Pvt. Ltd.,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.assemblyblocks.com
+chemical_vendor,256,"AstaTech, Inc.",1189,"AstaTech, Inc.",Chemical Vendors,PubChem Chemical Vendors category,https://www.astatechinc.com/
+chemical_vendor,256,Aurora Fine Chemicals LLC,11831,Aurora Fine Chemicals LLC,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://aurorafinechemicals.com/
+chemical_vendor,256,Aurum Pharmatech LLC,926,Aurum Pharmatech LLC,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.aurumpharmatech.com/
+chemical_vendor,256,AvaChem Scientific,10691,AvaChem Scientific,Chemical Vendors,PubChem Chemical Vendors category,https://www.avachem.com/
+chemical_vendor,256,Avanti Polar Lipids,Avanti Polar Lipids,Avanti Polar Lipids,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://avantilipids.com/
+chemical_vendor,256,Avantor Inc,23440,Avantor Inc,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.avantorsciences.com/
+chemical_vendor,256,Axispharm,25463,Axispharm,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://axispharm.com/
+chemical_vendor,256,Axon Medchem,11794,Axon Medchem,Chemical Vendors,PubChem Chemical Vendors category,http://www.axonmedchem.com
+chemical_vendor,256,B&C Chemical,20887,B&C Chemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.bcchemic.com/indexen.html
+chemical_vendor,256,B. J. Corporation,27319,B. J. Corporation,Chemical Vendors,PubChem Chemical Vendors category,https://www.bjcop.in/
+chemical_vendor,256,BLD Pharm,22134,BLD Pharm,Chemical Vendors,PubChem Chemical Vendors category,https://www.bldpharm.com/
+chemical_vendor,256,BOC Sciences,4398,BOC Sciences,Chemical Vendors,PubChem Chemical Vendors category,https://www.bocsci.com/
+chemical_vendor,256,"Bangyong Technology  Co., Ltd.",23751,"Bangyong Technology  Co., Ltd.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.dl-bykj.cn
+chemical_vendor,256,Baynoe Chem,23375,Baynoe Chem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://baynoe.com/
+chemical_vendor,256,Be-Medicine,24820,Be-Medicine,Chemical Vendors,PubChem Chemical Vendors category,https://www.be-medicine.com/
+chemical_vendor,256,BePharm Ltd.,11961,BePharm Ltd.,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.bepharm.com
+chemical_vendor,256,"Beijing Advanced Technology Co, Ltd",841,"Beijing Advanced Technology Co, Ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.chemkingdom.com
+chemical_vendor,256,BenchChem,24800,BenchChem,Chemical Vendors,PubChem Chemical Vendors category,https://www.benchchem.com/
+chemical_vendor,256,BerrChemical,1083,BerrChemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://berrchem.com/
+chemical_vendor,256,Bertin Pharma,749,Bertin Pharma,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.bertin-bioreagent.com/
+chemical_vendor,256,Bestdo Inc,11874,Bestdo Inc,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.bestdochem.com/en/
+chemical_vendor,256,Bic Biotech,11777,Bic Biotech,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.norris-pharm.com/
+chemical_vendor,256,BioAustralis Fine Chemicals,25410,BioAustralis Fine Chemicals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.bioaustralis.com/
+chemical_vendor,256,BioChemPartner,924,BioChemPartner,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.biochempartner.com/
+chemical_vendor,256,BioCrick,22118,BioCrick,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.biocrick.com/
+chemical_vendor,256,Biochem Technologies,28703,Biochem Technologies,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.biochem-technologies.com/
+chemical_vendor,256,Biocore,12004,Biocore,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.biocore-tech.com
+chemical_vendor,256,Biomatrik Inc. (Monodispersed PEG Manufacturer),23601,Biomatrik Inc. (Monodispersed PEG Manufacturer),Chemical Vendors,PubChem Chemical Vendors category,https://biomatrik.com/
+chemical_vendor,256,Biopharma PEG Scientific Inc,11817,Biopharma PEG Scientific Inc,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.biochempeg.com/
+chemical_vendor,256,Biopurify Phytochemicals,24231,Biopurify Phytochemicals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.phytopurify.com/
+chemical_vendor,256,Biorbyt,26806,Biorbyt,Chemical Vendors,PubChem Chemical Vendors category,https://www.biorbyt.com/
+chemical_vendor,256,Biosynce Pharmatech,26724,Biosynce Pharmatech,Chemical Vendors,PubChem Chemical Vendors category,http://www.biosynce-product.com
+chemical_vendor,256,Biosynth,Biosynth,Biosynth,Chemical Vendors,PubChem Chemical Vendors category,https://www.biosynth.com
+chemical_vendor,256,Boerchem,4415,Boerchem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.boerchem.com
+chemical_vendor,256,Boroncore,968,Boroncore,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.boroncore.com
+chemical_vendor,256,Boronpharm,23697,Boronpharm,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.boronpharm.com
+chemical_vendor,256,Brenntag Connect,23771,Brenntag Connect,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://brenntagconnect.com
+chemical_vendor,256,"Bright Pigments, Inc",17800,"Bright Pigments, Inc","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.brightpigments.com
+chemical_vendor,256,BroadPharm,869,BroadPharm,Chemical Vendors,PubChem Chemical Vendors category,https://www.broadpharm.com
+chemical_vendor,256,CAPOT,925,CAPOT,Chemical Vendors,PubChem Chemical Vendors category,https://www.capotchem.com/
+chemical_vendor,256,CATO Research Chemicals Inc.,29392,CATO Research Chemicals Inc.,"Chemical Vendors, Research and Development",PubChem Chemical Vendors category,https://en.cato-chem.com/
+chemical_vendor,256,CD Biosynsis,26827,CD Biosynsis,Chemical Vendors,PubChem Chemical Vendors category,https://www.biosynsis.com/
+chemical_vendor,256,CD Formulation,25784,CD Formulation,Chemical Vendors,PubChem Chemical Vendors category,https://www.formulationbio.com/
+chemical_vendor,256,CEGChem,1155,CEGChem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.cegchemical.com/
+chemical_vendor,256,CF Plus Chemicals,23323,CF Plus Chemicals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.cfplus.cz/
+chemical_vendor,256,CHESS fine organics,23587,CHESS fine organics,Chemical Vendors,PubChem Chemical Vendors category,https://www.chess-chem.com/
+chemical_vendor,256,CHIRALEN,26362,CHIRALEN,Chemical Vendors,PubChem Chemical Vendors category,https://www.chiralen.com/
+chemical_vendor,256,CSNpharm,23438,CSNpharm,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.csnpharm.com/
+chemical_vendor,256,CYH Pharma,23958,CYH Pharma,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.changyuhe.com/
+chemical_vendor,256,Calbiochem,Calbiochem,Calbiochem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.emdmillipore.com
+chemical_vendor,256,"California Peptide Research, Inc.",22094,"California Peptide Research, Inc.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://californiapeptide.com/
+chemical_vendor,256,"Cangzhou Enke Pharma Tech Co.,Ltd.",20920,"Cangzhou Enke Pharma Tech Co.,Ltd.",Chemical Vendors,PubChem Chemical Vendors category,http://www.enkepharma.com/indexe.php
+chemical_vendor,256,Carbott PharmTech Inc.,15423,Carbott PharmTech Inc.,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.carbottpharm.com/index.php?langid=en
+chemical_vendor,256,Career Henan Chemical Co,25919,Career Henan Chemical Co,Chemical Vendors,PubChem Chemical Vendors category,http://www.coreychem.com
+chemical_vendor,256,Cayman Chemical,843,Cayman Chemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.caymanchem.com/
+chemical_vendor,256,ChangChem,10617,ChangChem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.changchem.com/
+chemical_vendor,256,"Changzhou Highassay Chemical Co., Ltd",13120,"Changzhou Highassay Chemical Co., Ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.highassay.com/profile/aboutus.html
+chemical_vendor,256,Changzhou Naide Chemical,17790,Changzhou Naide Chemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.naphfinechemicals.com/
+chemical_vendor,256,Chem-Impex,23750,Chem-Impex,Chemical Vendors,PubChem Chemical Vendors category,https://www.chemimpex.com
+chemical_vendor,256,Chem-Space.com Database,15294,Chem-Space.com Database,Chemical Vendors,PubChem Chemical Vendors category,https://chem-space.com
+chemical_vendor,256,ChemBioBank,22146,ChemBioBank,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.chembiobank.com
+chemical_vendor,256,ChemBlock,ChemBlock,ChemBlock,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.chemblock.com
+chemical_vendor,256,ChemBridge,ChemBridge,ChemBridge,Chemical Vendors,PubChem Chemical Vendors category,https://www.chembridge.com/
+chemical_vendor,256,ChemDiv,15437,ChemDiv,Chemical Vendors,PubChem Chemical Vendors category,https://www.chemdiv.com/
+chemical_vendor,256,ChemExper Chemical Directory,ChemExper Chemical Directory,ChemExper Chemical Directory,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.chemexper.com/
+chemical_vendor,256,ChemFaces,11960,ChemFaces,Chemical Vendors,PubChem Chemical Vendors category,http://www.chemfaces.com
+chemical_vendor,256,"ChemFish Tokyo Co., Ltd.",20870,"ChemFish Tokyo Co., Ltd.",Chemical Vendors,PubChem Chemical Vendors category,http://en.chemfish.co.jp/
+chemical_vendor,256,ChemLabIndex,15276,ChemLabIndex,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.chemlabindex.com
+chemical_vendor,256,ChemMol,814,ChemMol,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://chemmol.com/
+chemical_vendor,256,ChemProbes,22092,ChemProbes,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.chemprobes.com
+chemical_vendor,256,ChemShuttle,1261,ChemShuttle,Chemical Vendors,PubChem Chemical Vendors category,https://www.chemshuttle.com/
+chemical_vendor,256,ChemTik,1096,ChemTik,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.chemtik.com
+chemical_vendor,256,ChemWise,11909,ChemWise,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.chemwisellc.com
+chemical_vendor,256,Chemaphor Chemical Services,11903,Chemaphor Chemical Services,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://chemaphor.com/
+chemical_vendor,256,Chembase.cn,1052,Chembase.cn,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.chembase.cn
+chemical_vendor,256,Chemchart,22093,Chemchart,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://chemchart.com
+chemical_vendor,256,Chemenu Inc.,20931,Chemenu Inc.,Chemical Vendors,PubChem Chemical Vendors category,https://www.chemenu.com/
+chemical_vendor,256,Chemhere,10628,Chemhere,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.chemhere.com
+chemical_vendor,256,Chemical Bull,27233,Chemical Bull,Chemical Vendors,PubChem Chemical Vendors category,https://www.chemicalbull.com/
+chemical_vendor,256,ChemieTek,11843,ChemieTek,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.chemietek.com/
+chemical_vendor,256,"Chemieliva Pharmaceutical Co., Ltd",15494,"Chemieliva Pharmaceutical Co., Ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.chemieliva.com
+chemical_vendor,256,ChemoSapiens,27205,ChemoSapiens,Chemical Vendors,PubChem Chemical Vendors category,https://chemosapiens.com/
+chemical_vendor,256,Chemodex Ltd.,15304,Chemodex Ltd.,Chemical Vendors,PubChem Chemical Vendors category,https://www.chemodex.com/
+chemical_vendor,256,Chemsoon,4514,Chemsoon,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.chemsoon.com
+chemical_vendor,256,Chengdu Artis Biotech Co. Ltd.,28917,Chengdu Artis Biotech Co. Ltd.,Chemical Vendors,PubChem Chemical Vendors category,https://artis-standards.com/about-us.php
+chemical_vendor,256,"China MainChem Co., Ltd",20952,"China MainChem Co., Ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.mainchem.com/
+chemical_vendor,256,Chiralblock Biosciences,967,Chiralblock Biosciences,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.chiralblock.com/
+chemical_vendor,256,"Chirial Biomaterial Co., Ltd.",26014,"Chirial Biomaterial Co., Ltd.",Chemical Vendors,PubChem Chemical Vendors category,https://www.chirial.com/en/
+chemical_vendor,256,Chiron AS,23613,Chiron AS,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.chiron.no/en/
+chemical_vendor,256,Clearsynth,10614,Clearsynth,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.clearsynth.com/en/
+chemical_vendor,256,Clinivex,25347,Clinivex,Chemical Vendors,PubChem Chemical Vendors category,https://www.clinivex.com/
+chemical_vendor,256,Coenza,28712,Coenza,Chemical Vendors,PubChem Chemical Vendors category,https://www.coenzalabs.com/
+chemical_vendor,256,Combi-Blocks,22090,Combi-Blocks,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.combi-blocks.com
+chemical_vendor,256,Compass Remediation Chemicals,20921,Compass Remediation Chemicals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://compassremediation.com/
+chemical_vendor,256,"Cooke Chemical Co., Ltd",25812,"Cooke Chemical Co., Ltd",Chemical Vendors,PubChem Chemical Vendors category,http://www.cookechem.com/
+chemical_vendor,256,CoreSyn,11977,CoreSyn,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.coresyn.com/
+chemical_vendor,256,Cosutin Industrial,24085,Cosutin Industrial,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.cosutin.com
+chemical_vendor,256,Creasyn Finechem,Creasyn Finechem,Creasyn Finechem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.creasyn.com
+chemical_vendor,256,Creative Enzymes,15372,Creative Enzymes,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.creative-enzymes.com/
+chemical_vendor,256,Creative Proteomics,24129,Creative Proteomics,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.creative-proteomics.com/
+chemical_vendor,256,Cyclic PharmaTech,25368,Cyclic PharmaTech,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.cyclicpharma.com/en/
+chemical_vendor,256,CymitQuimica,25432,CymitQuimica,Chemical Vendors,PubChem Chemical Vendors category,https://cymitquimica.com/
+chemical_vendor,256,DAOGE BIOPHARMA,24698,DAOGE BIOPHARMA,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.daogechem.com/
+chemical_vendor,256,DC Chemicals,15739,DC Chemicals,Chemical Vendors,PubChem Chemical Vendors category,http://www.dcchemicals.com
+chemical_vendor,256,DSL Chemicals,24582,DSL Chemicals,Chemical Vendors,PubChem Chemical Vendors category,http://www.dslchem.com
+chemical_vendor,256,Dao Fu Chemical,17804,Dao Fu Chemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.daofuchem.com/template/about-e.htm
+chemical_vendor,256,Day Biochem,10627,Day Biochem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.daybiochem.com
+chemical_vendor,256,"Debye Scientific Co., Ltd",4427,"Debye Scientific Co., Ltd",Chemical Vendors,PubChem Chemical Vendors category,https://www.debyesci.com/
+chemical_vendor,256,DempoChem,28731,DempoChem,Chemical Vendors,PubChem Chemical Vendors category,https://www.dempochem.com/
+chemical_vendor,256,"Dong Lab, School of Life Science and Biotechnology, Dalian University of Technology",20941,"Dong Lab, School of Life Science and Biotechnology, Dalian University of Technology","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://faculty.dlut.edu.cn/2006011150/en/index.htm
+chemical_vendor,256,EDASA Scientific,1100,EDASA Scientific,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.edasascientific.com/
+chemical_vendor,256,EMD Biosciences,EMD Biosciences,EMD Biosciences,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.emdbiosciences.com
+chemical_vendor,256,EMD Millipore,1117,EMD Millipore,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.emdmillipore.com
+chemical_vendor,256,"ET Co.,Ltd.",24254,"ET Co.,Ltd.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://en.chemextension.com/
+chemical_vendor,256,Elsa Biotechnology,15213,Elsa Biotechnology,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.elsa-biotech.com
+chemical_vendor,256,Eminent Biosciences,24585,Eminent Biosciences,Chemical Vendors,PubChem Chemical Vendors category,https://www.eminentbio.com/
+chemical_vendor,256,Enamine,822,Enamine,Chemical Vendors,PubChem Chemical Vendors category,https://enaminestore.com/
+chemical_vendor,256,Ennopharm,Ennopharm,Ennopharm,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.ennopharm.com
+chemical_vendor,256,Ereztech,15435,Ereztech,Chemical Vendors,PubChem Chemical Vendors category,https://ereztech.com/
+chemical_vendor,256,EuroAsia RND,30631,EuroAsia RND,Chemical Vendors,PubChem Chemical Vendors category,https://www.euroasiarnd.com
+chemical_vendor,256,EvitaChem,26566,EvitaChem,Chemical Vendors,PubChem Chemical Vendors category,https://www.evitachem.com
+chemical_vendor,256,Excel-Asia,15396,Excel-Asia,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.excel-asia.com
+chemical_vendor,256,Excenen Pharmatech,Excenen Pharmatech,Excenen Pharmatech,Chemical Vendors,PubChem Chemical Vendors category,http://www.excenen.com
+chemical_vendor,256,Exclusive Chemistry Ltd,Exchemistry,Exclusive Chemistry Ltd,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://exchemistry.com/
+chemical_vendor,256,Eximed Laboratory,22122,Eximed Laboratory,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://eximedlab.com
+chemical_vendor,256,Expert Synthesis Solutions,14199,Expert Synthesis Solutions,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://esschemco.com/
+chemical_vendor,256,FChemicals,15229,FChemicals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.bestpharm.cn/en/products.php?leixing=Products
+chemical_vendor,256,Fermalogic,15581,Fermalogic,Chemical Vendors,PubChem Chemical Vendors category,https://www.fermalogic.com/
+chemical_vendor,256,Finetech Industry Limited,718,Finetech Industry Limited,Chemical Vendors,PubChem Chemical Vendors category,https://www.finetechnology-ind.com/
+chemical_vendor,256,Fisher Chemical,20885,Fisher Chemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.fishersci.com/us/en/brands/I8T3NQD9/fisher-chemical.html
+chemical_vendor,256,FivePhoton/Pacific Ion,15415,FivePhoton/Pacific Ion,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.fivephoton.com/index.php/
+chemical_vendor,256,Fluor-Probes,11755,Fluor-Probes,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.fluor-probe.com
+chemical_vendor,256,Fluorochem,29665,Fluorochem,Chemical Vendors,PubChem Chemical Vendors category,https://fluorochem.co.uk/
+chemical_vendor,256,"Fluoropharm Co.,Ltd",1246,"Fluoropharm Co.,Ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.fluoropharm.com/
+chemical_vendor,256,Focus Biomolecules,26933,Focus Biomolecules,Chemical Vendors,PubChem Chemical Vendors category,https://focusbiomolecules.com/
+chemical_vendor,256,Fondchemical Limited,20986,Fondchemical Limited,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.fondchemical.com
+chemical_vendor,256,ForeChem,775,ForeChem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.forechem.com
+chemical_vendor,256,Founder Pharma,10694,Founder Pharma,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.pku-hc.com/en/
+chemical_vendor,256,Fragmenta,848,Fragmenta,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.fragmenta.com
+chemical_vendor,256,Frinton Laboratories,22021,Frinton Laboratories,Chemical Vendors,PubChem Chemical Vendors category,https://www.frinton.com/
+chemical_vendor,256,Fumizol Ltd,24401,Fumizol Ltd,Chemical Vendors,PubChem Chemical Vendors category,https://www.fumizol.hu/
+chemical_vendor,256,"Funakoshi Co., Ltd.",24239,"Funakoshi Co., Ltd.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.funakoshi.co.jp/exports
+chemical_vendor,256,FutureChem,15430,FutureChem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://notopen.webmaker21.kr/
+chemical_vendor,256,GFS Chemicals,25391,GFS Chemicals,Chemical Vendors,PubChem Chemical Vendors category,https://www.gfschemicals.com/
+chemical_vendor,256,GL Biochem,20910,GL Biochem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.glbiochem.com/cn/index/index.aspx
+chemical_vendor,256,GSP Chem Ind,20852,GSP Chem Ind,Chemical Vendors,PubChem Chemical Vendors category,http://www.gspchem.com
+chemical_vendor,256,Ganolix LifeScience,Ganolix LifeScience,Ganolix LifeScience,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.ganolix-pharm.com
+chemical_vendor,256,Georganics,1003,Georganics,Chemical Vendors,PubChem Chemical Vendors category,https://georganics.sk/
+chemical_vendor,256,Glentham Life Sciences Ltd.,11995,Glentham Life Sciences Ltd.,Chemical Vendors,PubChem Chemical Vendors category,https://www.glentham.com/en/
+chemical_vendor,256,Glixx Labs Inc,5532,Glixx Labs Inc,Chemical Vendors,PubChem Chemical Vendors category,http://www.glixxlabs.com
+chemical_vendor,256,Greatcell Solar Materials,24132,Greatcell Solar Materials,Chemical Vendors,PubChem Chemical Vendors category,https://www.greatcellsolarmaterials.com/
+chemical_vendor,256,Gruechem Pharm,26010,Gruechem Pharm,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://en.gruechem.com/
+chemical_vendor,256,HDH Pharma,HDH Pharma,HDH Pharma,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://hdhpharma.com
+chemical_vendor,256,HUMGENEX,866,HUMGENEX,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,
+chemical_vendor,256,Hairui Chemical,22077,Hairui Chemical,Chemical Vendors,PubChem Chemical Vendors category,https://www.hairuichem.com/en/
+chemical_vendor,256,Halochem,26002,Halochem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.halochem.com/
+chemical_vendor,256,Hangzhou APIChem Technology,Hangzhou APIChem Technology,Hangzhou APIChem Technology,Chemical Vendors,PubChem Chemical Vendors category,http://www.apichemistry.com
+chemical_vendor,256,Hangzhou Trylead Chemical Technology,Hangzhou Trylead Chemical Technology,Hangzhou Trylead Chemical Technology,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.trylead-chem.com
+chemical_vendor,256,Haohong Pharmaceutical,30671,Haohong Pharmaceutical,Chemical Vendors,PubChem Chemical Vendors category,https://en.haohong-pharma.com/
+chemical_vendor,256,"Hefei Hirisun Pharmatech Co., Ltd",15329,"Hefei Hirisun Pharmatech Co., Ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.hirisunpharm.com
+chemical_vendor,256,Hefei LBAO Chemicals,29457,Hefei LBAO Chemicals,Chemical Vendors,PubChem Chemical Vendors category,https://lbaochemicals.com/
+chemical_vendor,256,Hello Bio,11809,Hello Bio,Chemical Vendors,PubChem Chemical Vendors category,https://hellobio.com/
+chemical_vendor,256,Herbest Bio-Tech,15295,Herbest Bio-Tech,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.bjherbest.com
+chemical_vendor,256,Heterocyclics Research Chemicals & Building blocks,20936,Heterocyclics Research Chemicals & Building blocks,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.heterocyclics.com/
+chemical_vendor,256,Heteroz LLC,14198,Heteroz LLC,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://heteroz.com/
+chemical_vendor,256,Hoffman Fine Chemicals,25896,Hoffman Fine Chemicals,Chemical Vendors,PubChem Chemical Vendors category,https://hoffmanchemicals.com/
+chemical_vendor,256,Hopax Fine Chemicals,18824,Hopax Fine Chemicals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.hopaxfc.com/en
+chemical_vendor,256,"Hubei JHchemco International Trade Co.,Ltd.",27029,"Hubei JHchemco International Trade Co.,Ltd.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://jhchemco.com/
+chemical_vendor,256,"Hubei Teyer Pharmaceutical Co., Ltd.",29065,"Hubei Teyer Pharmaceutical Co., Ltd.",Chemical Vendors,PubChem Chemical Vendors category,https://hubeiteyer.com/
+chemical_vendor,256,"Hunan Chemfish Pharmaceutical Co., Ltd.",25786,"Hunan Chemfish Pharmaceutical Co., Ltd.",Chemical Vendors,PubChem Chemical Vendors category,http://en.chemfish.com/
+chemical_vendor,256,"Hunan Huateng Pharmaceutical Co., Ltd.",23765,"Hunan Huateng Pharmaceutical Co., Ltd.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://us.huatengsci.com/
+chemical_vendor,256,INTERBIOSCREEN,29809,INTERBIOSCREEN,Chemical Vendors,PubChem Chemical Vendors category,https://www.ibscreen.com
+chemical_vendor,256,ISpharm,IS Chemical Technology,ISpharm,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.ispharm.com
+chemical_vendor,256,InFarmatik,InFarmatik,InFarmatik,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.infarmatik.com
+chemical_vendor,256,Infinium PharmaChem Pvt Ltd,22149,Infinium PharmaChem Pvt Ltd,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://infiniumpharmachem.com/
+chemical_vendor,256,Inhibitor 2,939,Inhibitor 2,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.inhibitor2.com
+chemical_vendor,256,Innovapharm,23416,Innovapharm,Chemical Vendors,PubChem Chemical Vendors category,http://innovapharm.com.ua/
+chemical_vendor,256,InvivoChem,27041,InvivoChem,Chemical Vendors,PubChem Chemical Vendors category,https://www.invivochem.com/
+chemical_vendor,256,Iodochem,23353,Iodochem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.iodochem.com
+chemical_vendor,256,Irvine Chemistry Lab,10690,Irvine Chemistry Lab,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.irvinechemistry.com/
+chemical_vendor,256,Isca Biochemicals,24970,Isca Biochemicals,Chemical Vendors,PubChem Chemical Vendors category,https://www.iscabiochemicals.com/
+chemical_vendor,256,Isoprenoids,Isoprenoids,Isoprenoids,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://isoprenoids.com/
+chemical_vendor,256,Isotopes Expert ,30226,Isotopes Expert ,Chemical Vendors,PubChem Chemical Vendors category,https://www.isotopesexpert.com/
+chemical_vendor,256,"J&H Chemical Co.,ltd",23794,"J&H Chemical Co.,ltd",Chemical Vendors,PubChem Chemical Vendors category,http://www.jhechem.com
+chemical_vendor,256,J&W PharmLab,24728,J&W PharmLab,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.jwpharmlab.com
+chemical_vendor,256,JPT Peptide Technologies,28551,JPT Peptide Technologies,Chemical Vendors,PubChem Chemical Vendors category,https://www.jpt.com/
+chemical_vendor,256,JSSUNTON,27407,JSSUNTON,Chemical Vendors,PubChem Chemical Vendors category,https://www.jssunton.com/
+chemical_vendor,256,JXP Pharma special in N-Nitroso impurity,28963,JXP Pharma special in N-Nitroso impurity,Chemical Vendors,PubChem Chemical Vendors category,https://www.jx-pharm.com
+chemical_vendor,256,Jamson Pharmachem Technology,Jamson Pharmachem Technology,Jamson Pharmachem Technology,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.jspchem.com
+chemical_vendor,256,Japan Material Technologies Corporation,23647,Japan Material Technologies Corporation,Chemical Vendors,PubChem Chemical Vendors category,https://www.jmtc.co.jp/en/
+chemical_vendor,256,Junyuan Petroleum Group,25021,Junyuan Petroleum Group,Chemical Vendors,PubChem Chemical Vendors category,http://www.junyuanpetroleumgroup.com
+chemical_vendor,256,KCS Online,15718,KCS Online,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.kcs-online.com
+chemical_vendor,256,Key Organics/BIONET,4390,Key Organics/BIONET,Chemical Vendors,PubChem Chemical Vendors category,https://www.keyorganics.net/
+chemical_vendor,256,KiloBio,26481,KiloBio,Chemical Vendors,PubChem Chemical Vendors category,https://kilobio.com/
+chemical_vendor,256,Kinasechem LTD,1127,Kinasechem LTD,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.kinasechem.com
+chemical_vendor,256,King Scientific,1137,King Scientific,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.kingscientific.com
+chemical_vendor,256,Kingston Chemistry,Kingston Chemistry,Kingston Chemistry,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.kingstonchem.com
+chemical_vendor,256,"KunShan HS Chemicals Co., Ltd.",2329,"KunShan HS Chemicals Co., Ltd.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.hschemicals.com/index.php
+chemical_vendor,256,Kyfora Bio,28679,Kyfora Bio,Chemical Vendors,PubChem Chemical Vendors category,https://kyforabio.com/
+chemical_vendor,256,LABIOCHEM s.c.,24158,LABIOCHEM s.c.,Chemical Vendors,PubChem Chemical Vendors category,https://www.chemicals.pl
+chemical_vendor,256,LEAPCHEM,24554,LEAPCHEM,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.leapchem.com
+chemical_vendor,256,LEO BIOCHEM,15541,LEO BIOCHEM,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.leobiochem.com/en/col.jsp?id=104
+chemical_vendor,256,LGC Standards,15699,LGC Standards,Chemical Vendors,PubChem Chemical Vendors category,https://www.lgcstandards.com/US/en/
+chemical_vendor,256,"LKT Laboratories, Inc. ",30348,"LKT Laboratories, Inc. ",Chemical Vendors,PubChem Chemical Vendors category,https://lktlabs.com/
+chemical_vendor,256,LKT Labs,24809,LKT Labs,Chemical Vendors,PubChem Chemical Vendors category,https://lktlabs.com
+chemical_vendor,256,"LabNetwork, a WuXi AppTec Company",15763,"LabNetwork, a WuXi AppTec Company","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.labnetwork.com/frontend-app/p/
+chemical_vendor,256,Lan Pharmatech,23699,Lan Pharmatech,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.lanpharmatech.com
+chemical_vendor,256,Lancrix Chemicals,4492,Lancrix Chemicals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.lancrix.com/
+chemical_vendor,256,Latoxan,23243,Latoxan,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.latoxan.com/
+chemical_vendor,256,Lianhe Aigen,27261,Lianhe Aigen,Chemical Vendors,PubChem Chemical Vendors category,https://www.lianhe-aigen.com/
+chemical_vendor,256,Life Chemicals,1186,Life Chemicals,Chemical Vendors,PubChem Chemical Vendors category,https://lifechemicals.com/
+chemical_vendor,256,LifeTein,27360,LifeTein,Chemical Vendors,PubChem Chemical Vendors category,https://www.lifetein.com/
+chemical_vendor,256,LipidEv,24815,LipidEv,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.lipidev.com
+chemical_vendor,256,Lorad Chemical Corporation,15703,Lorad Chemical Corporation,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://loradchemical.com/
+chemical_vendor,256,Luminescence Technology Corp. (Lumtec),11986,Luminescence Technology Corp. (Lumtec),"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.lumtec.com.tw/
+chemical_vendor,256,Lumiprobe,30449,Lumiprobe,Chemical Vendors,PubChem Chemical Vendors category,https://www.lumiprobe.com/
+chemical_vendor,256,MIC Scientific,MIC Scientific,MIC Scientific,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.michemical.com/
+chemical_vendor,256,MP Biomedicals,MP Biomedicals,MP Biomedicals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.mpbio.com
+chemical_vendor,256,Macsen Labs,25308,Macsen Labs,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.macsenlab.com/
+chemical_vendor,256,Matreya LLC,20917,Matreya LLC,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.matreya.com/
+chemical_vendor,256,Matrix Scientific,23882,Matrix Scientific,Chemical Vendors,PubChem Chemical Vendors category,https://www.matrixscientific.com/
+chemical_vendor,256,Mcule,1202,Mcule,Chemical Vendors,PubChem Chemical Vendors category,https://mcule.com
+chemical_vendor,256,MedChemexpress MCE,959,MedChemexpress MCE,Chemical Vendors,PubChem Chemical Vendors category,https://www.medchemexpress.com/
+chemical_vendor,256,Megazyme,4371,Megazyme,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.megazyme.com/
+chemical_vendor,256,MetonChem small molecules for drug research,15220,MetonChem small molecules for drug research,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.metonchem.com/
+chemical_vendor,256,MicroCombiChem GmbH,23273,MicroCombiChem GmbH,Chemical Vendors,PubChem Chemical Vendors category,https://www.microcombichem.com/
+chemical_vendor,256,Midas Pharma GmbH,25587,Midas Pharma GmbH,Chemical Vendors,PubChem Chemical Vendors category,https://www.midas-pharma.com/
+chemical_vendor,256,Milestone Pharmtech USA Inc.,12101,Milestone Pharmtech USA Inc.,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.milestonepharmtech.com
+chemical_vendor,256,Milliken-SiVance,23732,Milliken-SiVance,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.milliken.com/en-us/businesses/chemical
+chemical_vendor,256,Mittal Dhatu Rashayan Udyog,23918,Mittal Dhatu Rashayan Udyog,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.rashayan.com
+chemical_vendor,256,MolCore,11975,MolCore,Chemical Vendors,PubChem Chemical Vendors category,https://www.molcore.com/
+chemical_vendor,256,MolMall,21002,MolMall,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.molmall.net/what-makes-us-different.html
+chemical_vendor,256,Moldb,25494,Moldb,Chemical Vendors,PubChem Chemical Vendors category,https://www.moldb.com/
+chemical_vendor,256,Molecule Market,26515,Molecule Market,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.moleculemarket.com/
+chemical_vendor,256,Molekula Group,30968,Molekula Group,"Chemical Vendors, Research and Development",PubChem Chemical Vendors category,https://molekula.com/?utm_source=pubchem&utm_medium=referral&utm_content=source
+chemical_vendor,256,Molepedia,11836,Molepedia,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.molepedia.com/
+chemical_vendor,256,Molport,MolPort,Molport,Chemical Vendors,PubChem Chemical Vendors category,https://www.molport.com/
+chemical_vendor,256,Motorpharma Ltd.,15736,Motorpharma Ltd.,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://motorpharma.com/
+chemical_vendor,256,MuseChem,15694,MuseChem,Chemical Vendors,PubChem Chemical Vendors category,https://www.musechem.com
+chemical_vendor,256,NIH Clinical Collection,NIH Clinical Collection,NIH Clinical Collection,"Chemical Vendors, Legacy Depositors, NIH Initiatives",PubChem Chemical Vendors category,https://commonfund.nih.gov/molecularlibraries/tools
+chemical_vendor,256,NOF,23322,NOF,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.dds-drug.com/
+chemical_vendor,256,"NanJing LISKON Biological Technology Co.,ltd",23470,"NanJing LISKON Biological Technology Co.,ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://liskonchem.com
+chemical_vendor,256,"Nangia Group, Syracuse University",15670,"Nangia Group, Syracuse University","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://multiscale.syr.edu/
+chemical_vendor,256,"Nanjing Kaiyuan Biochemical Engineering Co.,Ltd.",10713,"Nanjing Kaiyuan Biochemical Engineering Co.,Ltd.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.chinabio-chem.com/
+chemical_vendor,256,Nanjing Pharmaceutical Factory,741,Nanjing Pharmaceutical Factory,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.nanjing-pharma.com
+chemical_vendor,256,Nanjing SerPharm,28524,Nanjing SerPharm,Chemical Vendors,PubChem Chemical Vendors category,http://www.serpharm.com/
+chemical_vendor,256,"Nantong Baihua Bio-Pharmaceutical Co., Ltd","Nantong Baihua Bio-Pharmaceutical Co., Ltd","Nantong Baihua Bio-Pharmaceutical Co., Ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.baihuapharm.com
+chemical_vendor,256,Nature Science Technologies Ltd,25153,Nature Science Technologies Ltd,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://nstchemicals.com/
+chemical_vendor,256,Natureferm,30131,Natureferm,Chemical Vendors,PubChem Chemical Vendors category,http://www.natureferm.com
+chemical_vendor,256,NewCan Biotech,29430,NewCan Biotech,Chemical Vendors,PubChem Chemical Vendors category,https://www.newcanbio.com/
+chemical_vendor,256,Nextpeptide,15591,Nextpeptide,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.nextpeptide.com
+chemical_vendor,256,NorrChemica (SynFinn Discovery Oy),30242,NorrChemica (SynFinn Discovery Oy),Chemical Vendors,PubChem Chemical Vendors category,https://www.norrchemica.com
+chemical_vendor,256,NovoSeek,NovoSeek,NovoSeek,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.novoseek.com
+chemical_vendor,256,OChem,15762,OChem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.ocheminc.com/
+chemical_vendor,256,OXCHEM CORPORATION,11901,OXCHEM CORPORATION,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.ox-chem.com
+chemical_vendor,256,Oakwood Products,731,Oakwood Products,Chemical Vendors,PubChem Chemical Vendors category,https://www.oakwoodchemical.com/default.aspx
+chemical_vendor,256,Olpha,20869,Olpha,Chemical Vendors,PubChem Chemical Vendors category,https://olpha.eu/en/
+chemical_vendor,256,OmiChem,29439,OmiChem,Chemical Vendors,PubChem Chemical Vendors category,https://www.omichem.com
+chemical_vendor,256,"Omicron Biochemicals, Inc.",15277,"Omicron Biochemicals, Inc.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.omicronbio.com/
+chemical_vendor,256,OpalOrga,26256,OpalOrga,Chemical Vendors,PubChem Chemical Vendors category,https://www.opalorga.fr/
+chemical_vendor,256,Organofuel Sweden,20985,Organofuel Sweden,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.organofuelsweden.com/
+chemical_vendor,256,Ossila,15721,Ossila,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.ossila.com
+chemical_vendor,256,OtavaChemicals,24723,OtavaChemicals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://otavachemicals.com/
+chemical_vendor,256,P3 BioSystems,944,P3 BioSystems,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.p3bio.com/
+chemical_vendor,256,PEGLink Bio,31141,PEGLink Bio,Chemical Vendors,PubChem Chemical Vendors category,https://www.peglinkbio.com/
+chemical_vendor,256,Paragos,17788,Paragos,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.paragos.com/
+chemical_vendor,256,Parchem,15224,Parchem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.parchem.com
+chemical_vendor,256,Parkway Scientific,20983,Parkway Scientific,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://parkwayscientific.com/instockproduct.html
+chemical_vendor,256,PepTech Corp.,26357,PepTech Corp.,Chemical Vendors,PubChem Chemical Vendors category,http://www.peptechcorp.com
+chemical_vendor,256,PeptART,24076,PeptART,Chemical Vendors,PubChem Chemical Vendors category,http://www.peptart.com
+chemical_vendor,256,PerformChem,30953,PerformChem,"Chemical Vendors, Research and Development",PubChem Chemical Vendors category,https://performchem.com
+chemical_vendor,256,Pfanstiehl Inc,27110,Pfanstiehl Inc,Chemical Vendors,PubChem Chemical Vendors category,https://pfanstiehl.com/
+chemical_vendor,256,PharmaBlock,24797,PharmaBlock,Chemical Vendors,PubChem Chemical Vendors category,https://product.pharmablock.com/
+chemical_vendor,256,PharmaSynth,25621,PharmaSynth,Chemical Vendors,PubChem Chemical Vendors category,http://www.pharmasynth.eu
+chemical_vendor,256,"Pharmacore Co., Limited",23411,"Pharmacore Co., Limited",Chemical Vendors,PubChem Chemical Vendors category,http://www.pharmacore.cn
+chemical_vendor,256,Phion Ltd,12093,Phion Ltd,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.phionchemicals.com
+chemical_vendor,256,Pi Chemicals,15436,Pi Chemicals,Chemical Vendors,PubChem Chemical Vendors category,http://www.pipharm.com
+chemical_vendor,256,"Planta Analytica, Inc.",27022,"Planta Analytica, Inc.",Chemical Vendors,PubChem Chemical Vendors category,https://plantaanalytica.com/
+chemical_vendor,256,Polimerbio Chemicals,26311,Polimerbio Chemicals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://polimerbio.com/en/chemical-synthesis/
+chemical_vendor,256,Polyorganix,12067,Polyorganix,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.polyorganix.com/
+chemical_vendor,256,PorphyChem,22181,PorphyChem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://obofoundry.org/ontology/clo.html
+chemical_vendor,256,Porsechemical,PFC,Porsechemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.porsefinechemical.com
+chemical_vendor,256,ProChem Inc.,27221,ProChem Inc.,Chemical Vendors,PubChem Chemical Vendors category,https://prochemonline.com
+chemical_vendor,256,ProteoChem,11853,ProteoChem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.proteochem.com
+chemical_vendor,256,Protheragen,28660,Protheragen,Chemical Vendors,PubChem Chemical Vendors category,https://www.protheragen.ai/
+chemical_vendor,256,PurePEG,12034,PurePEG,Chemical Vendors,PubChem Chemical Vendors category,https://www.purepeg.com/
+chemical_vendor,256,"Qingdao Truelight Functional Materials Technology Co., Ltd.",25935,"Qingdao Truelight Functional Materials Technology Co., Ltd.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://en.truelightchem.com
+chemical_vendor,256,"Qingdao Wanyuan Mountain Biotech Co.,Ltd",26011,"Qingdao Wanyuan Mountain Biotech Co.,Ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.bionutrichem.com.cn/enindex.asp
+chemical_vendor,256,Quality Control Solutions (QCS Standards),27405,Quality Control Solutions (QCS Standards),Chemical Vendors,PubChem Chemical Vendors category,https://qcsrm.com/
+chemical_vendor,256,R&D Chemicals,R&D Chemicals,R&D Chemicals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.rdchemicals.com
+chemical_vendor,256,RR Scientific,20926,RR Scientific,Chemical Vendors,PubChem Chemical Vendors category,http://www.rrscientific.com
+chemical_vendor,256,"RSChem, LLC",930,"RSChem, LLC","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.rschem.net/
+chemical_vendor,256,Race Chemical,11816,Race Chemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.racechemical.com
+chemical_vendor,256,"Rare Chemicals GmbH, Germany",26093,"Rare Chemicals GmbH, Germany",Chemical Vendors,PubChem Chemical Vendors category,https://www.rarechem.de/contact/
+chemical_vendor,256,Reddy N Reddy Pharmaceuticals,763,Reddy N Reddy Pharmaceuticals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.reddynreddypharma.com
+chemical_vendor,256,Regis Technologies,20912,Regis Technologies,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.registech.com/
+chemical_vendor,256,Retaj Chemicals,17770,Retaj Chemicals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.retaj-chemicals.com/
+chemical_vendor,256,"Rieke Metals, LLC",14166,"Rieke Metals, LLC","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.riekemetals.com/
+chemical_vendor,256,RoCo (Liquid Ion Solutions LLC),25957,RoCo (Liquid Ion Solutions LLC),Chemical Vendors,PubChem Chemical Vendors category,https://roco.global/
+chemical_vendor,256,Rosewachem,1153,Rosewachem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.rosewachem.com/
+chemical_vendor,256,Ruiao Bio (PEG Linker Manufacturer),25141,Ruiao Bio (PEG Linker Manufacturer),"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.ruiaobio.com/
+chemical_vendor,256,Runtai Chemical,29106,Runtai Chemical,Chemical Vendors,PubChem Chemical Vendors category,https://www.sdruntaichem.com/
+chemical_vendor,256,Ruthenotope,24900,Ruthenotope,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.ruthenotope.com/
+chemical_vendor,256,S B Chemicals,30577,S B Chemicals,Chemical Vendors,PubChem Chemical Vendors category,https://www.sbfluorochem.com
+chemical_vendor,256,SB-PEPTIDE,24647,SB-PEPTIDE,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.sb-peptide.com/
+chemical_vendor,256,SHANDONG OCTAGON CHEMICALS LIMITED,23881,SHANDONG OCTAGON CHEMICALS LIMITED,Chemical Vendors,PubChem Chemical Vendors category,https://octagonchem.com/
+chemical_vendor,256,"SLI Technologies, Inc.",23199,"SLI Technologies, Inc.",Chemical Vendors,PubChem Chemical Vendors category,https://slitech-amines.com/
+chemical_vendor,256,SMID,SMID,SMID,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.blueprint.org/
+chemical_vendor,256,SPECIFIC POLYMERS (SP),23808,SPECIFIC POLYMERS (SP),"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://specificpolymers.com/
+chemical_vendor,256,SQUARIX GmbH,10699,SQUARIX GmbH,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.squarix.de/
+chemical_vendor,256,SRIRAMCHEM,25235,SRIRAMCHEM,Chemical Vendors,PubChem Chemical Vendors category,https://sriramchem.com
+chemical_vendor,256,SYNCHEM OHG,932,SYNCHEM OHG,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.synchem.de/
+chemical_vendor,256,"Santa Cruz Biotechnology, Inc.",25659,"Santa Cruz Biotechnology, Inc.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.scbt.com
+chemical_vendor,256,Santai Labs,855,Santai Labs,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.santailabs.com
+chemical_vendor,256,"Sarchem Laboratories, Inc.",10626,"Sarchem Laboratories, Inc.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://sarchemlabs.com/
+chemical_vendor,256,Sarex Overseas Div of Saraf chemicals Pvt.Ltd.,24294,Sarex Overseas Div of Saraf chemicals Pvt.Ltd.,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.sarex.com/
+chemical_vendor,256,Sartorius,26033,Sartorius,Chemical Vendors,PubChem Chemical Vendors category,https://www.sartorius.com/en
+chemical_vendor,256,Scharlab SL,29650,Scharlab SL,Chemical Vendors,PubChem Chemical Vendors category,https://www.scharlab.com/in/en/
+chemical_vendor,256,SelectLab Chemicals GmbH,9585,SelectLab Chemicals GmbH,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.selectlab.de
+chemical_vendor,256,Selleck Chemicals,Selleck Chemicals,Selleck Chemicals,Chemical Vendors,PubChem Chemical Vendors category,https://www.selleckchem.com/
+chemical_vendor,256,"Shandong Benrite New Chemical Materials Co.,Ltd",29339,"Shandong Benrite New Chemical Materials Co.,Ltd",Chemical Vendors,PubChem Chemical Vendors category,https://www.benritechem.com/
+chemical_vendor,256,Shandong Youbang Biochemical,11876,Shandong Youbang Biochemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.3chembio.com
+chemical_vendor,256,Shanghai Chemlin,26523,Shanghai Chemlin,Chemical Vendors,PubChem Chemical Vendors category,https://www.shachemlin.com/en
+chemical_vendor,256,Shanghai FWD Chemicals Limited,24637,Shanghai FWD Chemicals Limited,Chemical Vendors,PubChem Chemical Vendors category,http://www.fwdchem.com/
+chemical_vendor,256,Shanghai Hanhong Scientific,24012,Shanghai Hanhong Scientific,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.hanhonggroup.com/en/
+chemical_vendor,256,"Shanghai Mathcon Pharmaceutical Co.,LTD.",25496,"Shanghai Mathcon Pharmaceutical Co.,LTD.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.shmathcon.com/en
+chemical_vendor,256,"Shanghai Send Pharmaceutical Technology Co., Ltd",11916,"Shanghai Send Pharmaceutical Technology Co., Ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://shsendpharm.com/
+chemical_vendor,256,"Shanghai Sinofluoro Chemicals Co., Ltd",Shanghai Sinofluoro Scientific Company,"Shanghai Sinofluoro Chemicals Co., Ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.sinofluoro.com
+chemical_vendor,256,"Shanghai Tauto Biotech Co., Ltd",24807,"Shanghai Tauto Biotech Co., Ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.tautobiotech.com/en/
+chemical_vendor,256,"Shanghai Yuji Sifluo Co., Ltd.",23969,"Shanghai Yuji Sifluo Co., Ltd.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.yuji-sifluo.com/?theme-switch=en
+chemical_vendor,256,"Shangyu Catsyn Co., Ltd.",1242,"Shangyu Catsyn Co., Ltd.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.catsyn.com
+chemical_vendor,256,Shape Chem,15587,Shape Chem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.polytech-corp.com
+chemical_vendor,256,SharyPharm,11763,SharyPharm,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://sharypharm.lookchem.com/
+chemical_vendor,256,Shenghe Chemical,30898,Shenghe Chemical,Chemical Vendors,PubChem Chemical Vendors category,https://www.shenghechemical.com/
+chemical_vendor,256,Shenzhen Nexconn Pharmatechs. Ltd,4406,Shenzhen Nexconn Pharmatechs. Ltd,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.nexconn.com
+chemical_vendor,256,SiKEMIA,28970,SiKEMIA,Chemical Vendors,PubChem Chemical Vendors category,http://www.sikemia.com
+chemical_vendor,256,"Sichuan Hengkang Science and Technology Development Co.,Ltd.",25052,"Sichuan Hengkang Science and Technology Development Co.,Ltd.",Chemical Vendors,PubChem Chemical Vendors category,http://www.hengkangtech.com/index_en.html
+chemical_vendor,256,Sierra Bioresearch,23271,Sierra Bioresearch,Chemical Vendors,PubChem Chemical Vendors category,https://www.sierrabioresearch.com/
+chemical_vendor,256,Sigma-Aldrich,Sigma-Aldrich,Sigma-Aldrich,Chemical Vendors,PubChem Chemical Vendors category,https://www.sigmaaldrich.com/
+chemical_vendor,256,SigutLabs,25094,SigutLabs,Chemical Vendors,PubChem Chemical Vendors category,https://sigutlabs.com/
+chemical_vendor,256,Sinfoo Biotech,23983,Sinfoo Biotech,Chemical Vendors,PubChem Chemical Vendors category,http://sinfoobiotech.com/
+chemical_vendor,256,Sinofi Ingredients,22179,Sinofi Ingredients,Chemical Vendors,PubChem Chemical Vendors category,https://sinofoodsupply.com/
+chemical_vendor,256,SkySail Bioscience,30815,SkySail Bioscience,Chemical Vendors,PubChem Chemical Vendors category,https://chem.skysailbio.com/
+chemical_vendor,256,Smartox Biotechnology venoms and peptides,1302,Smartox Biotechnology venoms and peptides,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.smartox-biotech.com/
+chemical_vendor,256,Smolecule,24449,Smolecule,Chemical Vendors,PubChem Chemical Vendors category,https://www.smolecule.com/
+chemical_vendor,256,Specs,Specs,Specs,Chemical Vendors,PubChem Chemical Vendors category,https://www.specs.net/
+chemical_vendor,256,Spectra Group Synthetics,11800,Spectra Group Synthetics,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.sglinc.com/Home/OrganicHomepage.aspx
+chemical_vendor,256,"Speranza Chemical Co., Ltd.",24410,"Speranza Chemical Co., Ltd.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.speranzachem.com
+chemical_vendor,256,SpiroChem,22085,SpiroChem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://spirochem.com/
+chemical_vendor,256,Starshine Chemical,25425,Starshine Chemical,Chemical Vendors,PubChem Chemical Vendors category,https://www.starshinechemical.com
+chemical_vendor,256,"Strem Chemicals, Inc.",23904,"Strem Chemicals, Inc.",Chemical Vendors,PubChem Chemical Vendors category,https://www.strem.com/
+chemical_vendor,256,Sun-shine Chemical,10643,Sun-shine Chemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.sun-shinechem.com
+chemical_vendor,256,Suntto Chemical,10680,Suntto Chemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.sunttochem.com/index.php?lang=en
+chemical_vendor,256,Sunwain,15582,Sunwain,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.sunwain.com
+chemical_vendor,256,Sunway Pharm,15725,Sunway Pharm,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.sunwaypharm.com/en/index.html
+chemical_vendor,256,Suryansh Pharmachem,18816,Suryansh Pharmachem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.suryanshgroup.com
+chemical_vendor,256,"Suzhou GeAo New Materials Co.,Ltd",22016,"Suzhou GeAo New Materials Co.,Ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.szgeao.com/en/
+chemical_vendor,256,"Suzhou Health Chemicals Co., Ltd.",23245,"Suzhou Health Chemicals Co., Ltd.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.healthchems.com/
+chemical_vendor,256,Sylverity,30464,Sylverity,"Chemical Vendors, Curation Efforts, Research and Development",PubChem Chemical Vendors category,https://sylverity.com/
+chemical_vendor,256,Symb ChemTech,29066,Symb ChemTech,Chemical Vendors,PubChem Chemical Vendors category,https://symbchem.com/
+chemical_vendor,256,SynHet - Synthetic Heterocycles,21010,SynHet - Synthetic Heterocycles,Chemical Vendors,PubChem Chemical Vendors category,https://www.synhet.com/
+chemical_vendor,256,SynInnova Laboratories Inc.,10681,SynInnova Laboratories Inc.,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.syninnova.com
+chemical_vendor,256,SynQuest Laboratories,26584,SynQuest Laboratories,Chemical Vendors,PubChem Chemical Vendors category,https://www.synquestlabs.com/
+chemical_vendor,256,Synapharm Industrial Synthesis,11862,Synapharm Industrial Synthesis,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.synaco.com
+chemical_vendor,256,Synblock Inc,1240,Synblock Inc,Chemical Vendors,PubChem Chemical Vendors category,http://www.synblock.com
+chemical_vendor,256,Syncom,11788,Syncom,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.syncom.eu/
+chemical_vendor,256,Synoventchem,26524,Synoventchem,Chemical Vendors,PubChem Chemical Vendors category,https://www.synoventchem.com/
+chemical_vendor,256,Syntech Labs,24777,Syntech Labs,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://syntechlabs.com/
+chemical_vendor,256,Syntechem,759,Syntechem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.syntechem.com
+chemical_vendor,256,Syntharise Chemical,11769,Syntharise Chemical,Chemical Vendors,PubChem Chemical Vendors category,https://syntharise.com/
+chemical_vendor,256,Synthese Nord,23252,Synthese Nord,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.synthese-nord.de/
+chemical_vendor,256,Synthesis With Catalysts Pvt. Ltd.,15588,Synthesis With Catalysts Pvt. Ltd.,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.synthesiswithcatalysts.com
+chemical_vendor,256,Synthink Research Chemicals,23753,Synthink Research Chemicals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://synthinkchemicals.com/
+chemical_vendor,256,"Synthonix, Inc.",26246,"Synthonix, Inc.",Chemical Vendors,PubChem Chemical Vendors category,https://synthonix.com
+chemical_vendor,256,Syntree,10673,Syntree,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.syntree.com/
+chemical_vendor,256,T&J Chemicals (Singapore),22174,T&J Chemicals (Singapore),"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.tjchem.com.sg/
+chemical_vendor,256,TCI (Tokyo Chemical Industry),TCI (Tokyo Chemical Industry),TCI (Tokyo Chemical Industry),Chemical Vendors,PubChem Chemical Vendors category,https://www.tcichemicals.com/US/en
+chemical_vendor,256,THE BioTek,24343,THE BioTek,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.thebiotek.com/
+chemical_vendor,256,TOKU-E Company,4437,TOKU-E Company,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.toku-e.com/
+chemical_vendor,256,Tag-ON AB,28850,Tag-ON AB,Chemical Vendors,PubChem Chemical Vendors category,https://tag-on.se/
+chemical_vendor,256,Tanyunchem,25934,Tanyunchem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.tanyunchem.com/
+chemical_vendor,256,TargetMol,12043,TargetMol,Chemical Vendors,PubChem Chemical Vendors category,https://www.targetmol.com/contact-us
+chemical_vendor,256,Tech Serve Solutions,30676,Tech Serve Solutions,Chemical Vendors,PubChem Chemical Vendors category,https://www.techservesolutions.in
+chemical_vendor,256,Tenova Pharmaceuticals Inc,11805,Tenova Pharmaceuticals Inc,Chemical Vendors,PubChem Chemical Vendors category,https://tenovapharma.com/
+chemical_vendor,256,Tetrahedron Scientific Inc,908,Tetrahedron Scientific Inc,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.thsci.com
+chemical_vendor,256,Thermo Fisher Scientific,18825,Thermo Fisher Scientific,Chemical Vendors,PubChem Chemical Vendors category,https://www.thermofisher.com/us/en/home.html
+chemical_vendor,256,Thoreauchem,25790,Thoreauchem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.thoreauchem.com/
+chemical_vendor,256,"Tianjin Yuansu Chemical Reagent Co., LTD",27296,"Tianjin Yuansu Chemical Reagent Co., LTD",Chemical Vendors,PubChem Chemical Vendors category,https://www.yuansu-reagent.com/
+chemical_vendor,256,TimTec,765,TimTec,Chemical Vendors,PubChem Chemical Vendors category,https://www.timtec.org
+chemical_vendor,256,Tocopharm,11839,Tocopharm,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.tocopharm.com
+chemical_vendor,256,Tocris Bioscience,10600,Tocris Bioscience,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.tocris.com/
+chemical_vendor,256,Toref Standards,26057,Toref Standards,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://toref-standards.com/
+chemical_vendor,256,Total TOSLab Building-Blocks,Total TOSLab Building-Blocks,Total TOSLab Building-Blocks,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.toslab.com
+chemical_vendor,256,Tractus,Tractus,Tractus,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.tractuschem.com
+chemical_vendor,256,Trichem Laboratories (Bombay) Pvt. Ltd.,25146,Trichem Laboratories (Bombay) Pvt. Ltd.,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://trichemlab.com/
+chemical_vendor,256,TripleBond,4479,TripleBond,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.triplebond-canada.com/
+chemical_vendor,256,True PharmaChem,True PharmaChem,True PharmaChem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.truepharmachem.com
+chemical_vendor,256,TubePharm,5536,TubePharm,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://tubepharm.com/en/index.htm
+chemical_vendor,256,Twinhang OU,24956,Twinhang OU,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://fluorine.ee
+chemical_vendor,256,Tyger Scientific,Tyger Scientific,Tyger Scientific,Chemical Vendors,PubChem Chemical Vendors category,https://www.tygersci.com/
+chemical_vendor,256,Uchem Meditech,22112,Uchem Meditech,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.uchemmed.com/
+chemical_vendor,256,Up-Fluorochem,23909,Up-Fluorochem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.upfluorochem.com/
+chemical_vendor,256,VAV Life Sciences Pvt. Ltd.,15325,VAV Life Sciences Pvt. Ltd.,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://vav.in/
+chemical_vendor,256,VTT Technical Research Centre of Finland (CSMA),1192,VTT Technical Research Centre of Finland (CSMA),"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.vttresearch.com/en
+chemical_vendor,256,"VWR, Part of Avantor",23514,"VWR, Part of Avantor","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.avantorsciences.com/
+chemical_vendor,256,Valliscor,12058,Valliscor,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.valliscor.com/
+chemical_vendor,256,Van Aroma,26121,Van Aroma,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.vanaroma.com/
+chemical_vendor,256,Veeprho,26061,Veeprho,Chemical Vendors,PubChem Chemical Vendors category,https://www.veeprho.com
+chemical_vendor,256,"Vesino Industrial Co., Ltd",4459,"Vesino Industrial Co., Ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.vsnchem.com
+chemical_vendor,256,Vichem Chemie Ltd.,23706,Vichem Chemie Ltd.,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://vichemchemie.com
+chemical_vendor,256,Vitas-M Laboratory,Vitas-M Laboratory,Vitas-M Laboratory,Chemical Vendors,PubChem Chemical Vendors category,https://vitasmlab.net/
+chemical_vendor,256,Viva Corporation,25864,Viva Corporation,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://sodiumstearate.com/index.htm
+chemical_vendor,256,VladaChem,15467,VladaChem,Chemical Vendors,PubChem Chemical Vendors category,https://www.vladachem.com/
+chemical_vendor,256,W&J PharmaChem,1305,W&J PharmaChem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://wjpharmachem.com
+chemical_vendor,256,Watanabe Chemical Ind.,23450,Watanabe Chemical Ind.,Chemical Vendors,PubChem Chemical Vendors category,https://www.watanabechem.co.jp/en/
+chemical_vendor,256,Watec Laboratories,972,Watec Laboratories,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.wateclaboratories.com
+chemical_vendor,256,Watson International Limited,774,Watson International Limited,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.watson-int.com/
+chemical_vendor,256,Wiley Companies (formerly Organic Technologies),23469,Wiley Companies (formerly Organic Technologies),"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.wileyco.com/
+chemical_vendor,256,Wilshire Technologies,11802,Wilshire Technologies,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.wilshiretechnologies.com/
+chemical_vendor,256,Win-Win Chemical,24462,Win-Win Chemical,Chemical Vendors,PubChem Chemical Vendors category,https://www.win-winchemical.com/
+chemical_vendor,256,Wolves R&D chemical,5523,Wolves R&D chemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.wolveschemical.com
+chemical_vendor,256,Wubei-Biochem,15747,Wubei-Biochem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.wubei-biochem.com/
+chemical_vendor,256,"Wuhan Atomole Chemicals Co., Ltd.",4448,"Wuhan Atomole Chemicals Co., Ltd.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.atomole.com
+chemical_vendor,256,"Wuhan Korobio Chemicals Co., Ltd.",25950,"Wuhan Korobio Chemicals Co., Ltd.","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.korobio.com
+chemical_vendor,256,Wutech,1301,Wutech,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.
+chemical_vendor,256,Xianglong Pharmaceutical Standards (XL Standards),30635,Xianglong Pharmaceutical Standards (XL Standards),Chemical Vendors,PubChem Chemical Vendors category,https://www.xlstandards.com/
+chemical_vendor,256,Xlinebio,20915,Xlinebio,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.xlinebio.com
+chemical_vendor,256,Yick-Vic Chemicals & Pharmaceuticals (HK) Ltd.,24221,Yick-Vic Chemicals & Pharmaceuticals (HK) Ltd.,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.yickvic.com/
+chemical_vendor,256,Yuhao Chemical,15317,Yuhao Chemical,Chemical Vendors,PubChem Chemical Vendors category,http://www.chemyuhao.com
+chemical_vendor,256,ZINC,ZINC,ZINC,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://zinc15.docking.org
+chemical_vendor,256,Zancheng Functional Chemicals,Zancheng Functional Chemicals,Zancheng Functional Chemicals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://zcedta.en.china.cn/
+chemical_vendor,256,ZelaBio,30891,ZelaBio,Chemical Vendors,PubChem Chemical Vendors category,https://zelabio.com/
+chemical_vendor,256,ZeoliteMin,24995,ZeoliteMin,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://zeolitemin.com
+chemical_vendor,256,"Zhuorui Chemical Technology Co.,Ltd",23987,"Zhuorui Chemical Technology Co.,Ltd","Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.zrchemtech.com/en/
+chemical_vendor,256,Zjartschem,11849,Zjartschem,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.zjartschem.com/eacpzs.asp?dlb_id=12
+chemical_vendor,256,abcr GmbH,14207,abcr GmbH,Chemical Vendors,PubChem Chemical Vendors category,https://www.abcr.de/en/
+chemical_vendor,256,cyandye llc,1204,cyandye llc,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.cyandye.us
+chemical_vendor,256,eHeterocycles Ltd,4451,eHeterocycles Ltd,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.eheterocycles.com
+chemical_vendor,256,eInhibitors,4473,eInhibitors,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://ww1.einhibitors.com/
+chemical_vendor,256,eMolecules,26801,eMolecules,Chemical Vendors,PubChem Chemical Vendors category,https://www.emolecules.com/
+chemical_vendor,256,eNovation Chemicals,15327,eNovation Chemicals,Chemical Vendors,PubChem Chemical Vendors category,https://www.enovationchem.com/
+chemical_vendor,256,iChemical Technology USA Inc,15247,iChemical Technology USA Inc,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.ichemical.com
+chemical_vendor,256,iThemba Pharmaceuticals,iThemba Pharmaceuticals,iThemba Pharmaceuticals,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.ithembapharma.com/
+chemical_vendor,256,ichemcluster,15302,ichemcluster,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,https://www.ichemcluster.com/hbw_cms/bzh.php
+chemical_vendor,256,labseeker,1227,labseeker,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.labseeker.com
+chemical_vendor,256,s-abscisicacid.com,10732,s-abscisicacid.com,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.s-abscisicacid.com
+chemical_vendor,256,zealing chemical,835,zealing chemical,"Chemical Vendors, Legacy Depositors",PubChem Chemical Vendors category,http://www.zealing.com
+wikidata,512,Wikidata,23756,Wikidata,Curation Efforts,explicit curated resource list,https://www.wikidata.org/wiki/Wikidata:Main_Page

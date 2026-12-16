@@ -1,0 +1,12 @@
+{
+  "/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/midx2_repro/x1full/kit/prepare.py": "3cd819e73715e657e9b1d280ffc1a8de3210b106431f52d1756ce813b86d223b",
+  "/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/midx2_repro/x1full/kit/train.py": "6204c62462be4f686fa2e1d46d7d42b994c0087ee8e51fc84208e299d72081d2",
+  "/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/midx2_repro/x1full/kit/model.py": "2547418857386d1c2513fd1ab6c70961e6a96e73d9d495bbfe3052197e69dc39",
+  "/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/midx2_repro/x1full/kit/features.py": "a97ad9b3ab3711517864d56e497e1672cb29bb05683c72b52db9f9b0a17b1455",
+  "/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/midx2_repro/x1full/kit/runtime_test.py": "a9f0c849913e25e7f1de73b26ea4505df70a754c36a9446e367280b2cad05667",
+  "/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/midx2_repro/x1full/kit/inference.py": "c43086b2150ab912f812ec152676422d592fae2b2b835458aabcfe32591fa04a",
+  "/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/public_backup/datasets/ishankarnick__casmi-scorer-x1full/final_model.pt": "67dcec2aafe2020abf4e2d1f8ac489ca5b22c3266cd691a89cb2976f63cd8a15",
+  "/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/public_backup/datasets/ishankarnick__casmi-scorer-x1full/config_used.json": "587afcb75c8cda2ca27ed28e404508936c840308cb422761a5ad19e515e523c2",
+  "/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/public_backup/datasets/ishankarnick__casmi-scorer-x1full/refit_history.json": "02272239eab31c0a5fca173ded334687e37dc93c51055d85da1cce7295e12988",
+  "/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/public_backup/datasets/ishankarnick__casmi-scorer-x1full/training_result.json": "5707ae3b8ac6fd4abfefe1bb64711a3fe1802064e8b1a90eb1b93ff8e498f0f9"
+}

@@ -1,0 +1,33 @@
+12-11 00:37:42 3 A/B-derived sim rows (npex > ext2m > ext3m, keep ab_derived_v1)
+select: rows in 1,517,305 | one per structure 1,517,305 | heavy kept 189,891 of 652,248 (target share 0.18) | cap 700000 | out 700,000 (heavy share 0.180)
+12-11 00:46:25 A/B-derived rows 700000
+12-11 00:46:25 4 LOTUS self x2 + neighbours
+12-11 01:36:04 raw: self 274586 / 274586, nbr 910867
+select: rows in 274,586 | one per structure 138,993 | heavy kept 42,093 of 77,187 (target share 1.0) | cap - | out 138,993 (heavy share 0.303)
+select: rows in 274,586 | one per structure 138,993 | heavy kept 42,093 of 77,187 (target share 1.0) | cap - | out 138,993 (heavy share 0.303)
+select: rows in 910,867 | one per structure 592,798 | heavy kept 200,985 of 285,950 (target share 1.0) | cap 222014 | out 222,014 (heavy share 0.480)
+12-11 01:38:49 LOTUS rows 500000 (self 138993 + 138993, nbr cap 222014 -> 222014)
+12-11 01:38:49 5 COCONUT replay
+select: rows in 389,594 | one per structure 389,594 | heavy kept 58,172 of 124,589 (target share 0.18) | cap 150000 | out 150,000 (heavy share 0.179)
+12-11 01:40:22 COCONUT rows 150000
+12-11 01:40:22 sims: GLACIER instrument line + hpeak
+1,350,000 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix4prod/tmp/sim_i.jsonl: {'GLACIER': 1350000}
+hpeak: rows 1,350,000 | spectra 4,248,894 | spectra with the + 1.00783 peak removed 255,786 (6.0 %)
+12-11 01:41:14 sim rows 1350000
+12-11 01:41:14 waiting for real draws
+12-11 01:41:14 1+2 real: rule 13, B filter (structures not in mix4 v4g..v4j)
+mix4 real structures (v4g..v4j) 267697
+real rows {'full': 645892, 'B': 2825} | unseen-by-mix4 structures 903 | dropped empty 0 | peaks > precursor + 2 Da removed 0
+12-11 01:42:58 real rows 648717
+12-11 01:42:58 formula-first -> 50:50 SMILES -> shuffle
+1,998,717 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix4prod/tmp/ff.jsonl (998,163 formula-first, 0 dropped)
+1998717 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix4prod/tmp/mix.jsonl (canonical share 0.500, dropped 0)
+12-11 01:56:45 rows 1998717 (sim 1350000 = A/B-derived 700000 + LOTUS 500000 + COCONUT 150000; real 648717) | steps at bs 24 83279
+12-11 01:56:45 checks
+eos / pad: ('<|im_end|>', '<|endoftext|>') (840, 838) | new vocab size 871
+chat template identical: True
+new  (first 200k): ({'GLACIER': 135730, 'merged': 122912, 'atom_counts': 100065, 'timsTOF': 35658, 'Orbitrap': 18691, 'unknown': 2154, 'QTOF': 6912, 'triple quadrupole': 517, 'ion trap': 329, 'other': 9}, 32, 0)
+mix4 v4g (ref)   : ({'none': 200000, 'merged': 130623, 'atom_counts': 99709}, 32, 0)
+FAIL train.jsonl (rows / structures): structures 1,412,980 | A/B molecules 783 | exclude_ab_v1 hits 9176 | C molecules kept 393 / 400 | C neighbours kept 19,710 / 29,766
+12-11 01:59:20 READY: /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix4prod/train.jsonl
+12-11 01:59:20 all done (data only; training needs approval)

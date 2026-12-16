@@ -1,0 +1,9 @@
+{
+  "best_epoch": 0,
+  "best_diagnostic_mrr25": null,
+  "completed_epochs": 210,
+  "time_budget_exhausted": false,
+  "elapsed_seconds": 3505.7763913550007,
+  "max_reserved_bytes": 436207616,
+  "max_allocated_bytes": 361920512
+}

@@ -1,0 +1,39 @@
+formula index (5s)
+timsTOF library spectra 1,154,969 (11s)
+library timsTOF structures (local eval excluded) 177,186 with 10k bits on the GPU (370s)
+training spectra 1,117,899 over 177,186 structures
+step 1000 / 34934 | loss 1.2912 | 0.037 s/step
+step 2000 / 34934 | loss 1.2098 | 0.035 s/step
+step 3000 / 34934 | loss 1.1552 | 0.034 s/step
+step 4000 / 34934 | loss 1.1415 | 0.034 s/step
+step 5000 / 34934 | loss 1.1519 | 0.033 s/step
+step 6000 / 34934 | loss 1.1266 | 0.032 s/step
+step 7000 / 34934 | loss 1.1068 | 0.032 s/step
+step 8000 / 34934 | loss 1.1352 | 0.032 s/step
+step 9000 / 34934 | loss 1.1163 | 0.031 s/step
+step 10000 / 34934 | loss 1.0914 | 0.031 s/step
+step 11000 / 34934 | loss 1.0901 | 0.031 s/step
+step 12000 / 34934 | loss 1.0680 | 0.031 s/step
+step 13000 / 34934 | loss 1.0704 | 0.030 s/step
+step 14000 / 34934 | loss 1.0681 | 0.030 s/step
+step 15000 / 34934 | loss 1.0620 | 0.030 s/step
+step 16000 / 34934 | loss 1.0844 | 0.030 s/step
+step 17000 / 34934 | loss 1.0521 | 0.030 s/step
+step 18000 / 34934 | loss 1.0437 | 0.030 s/step
+step 19000 / 34934 | loss 1.0583 | 0.030 s/step
+step 20000 / 34934 | loss 1.0302 | 0.029 s/step
+step 21000 / 34934 | loss 1.0482 | 0.029 s/step
+step 22000 / 34934 | loss 1.0484 | 0.029 s/step
+step 23000 / 34934 | loss 1.0423 | 0.029 s/step
+step 24000 / 34934 | loss 1.0270 | 0.029 s/step
+step 25000 / 34934 | loss 1.0342 | 0.029 s/step
+step 26000 / 34934 | loss 1.0177 | 0.029 s/step
+step 27000 / 34934 | loss 1.0037 | 0.029 s/step
+step 28000 / 34934 | loss 1.0284 | 0.029 s/step
+step 29000 / 34934 | loss 0.9918 | 0.029 s/step
+step 30000 / 34934 | loss 1.0171 | 0.029 s/step
+step 31000 / 34934 | loss 1.0202 | 0.029 s/step
+step 32000 / 34934 | loss 1.0127 | 0.029 s/step
+step 33000 / 34934 | loss 1.0139 | 0.029 s/step
+step 34000 / 34934 | loss 0.9898 | 0.030 s/step
+trained 34935 steps (1056s)

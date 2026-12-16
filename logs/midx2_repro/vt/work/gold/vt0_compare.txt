@@ -1,0 +1,8 @@
+rows published 47702392 rebuilt 47702392
+mass arrays identical: False
+smiles in both 47702392 only published 0 only rebuilt 0
+mass: equal rows 47165349 / 47702392
+npar: equal rows 47702392 / 47702392
+tf: equal rows 47702392 / 47702392
+pc: equal rows 47702392 / 47702392
+dup smiles published 0 rebuilt 0

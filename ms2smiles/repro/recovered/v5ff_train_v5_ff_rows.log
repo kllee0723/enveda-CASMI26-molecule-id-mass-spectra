@@ -1,0 +1,6 @@
+work/ms2smiles/train_fold0_v2.jsonl: 263,474 rows
+work/ms2smiles/train_fold0_v2b.jsonl: 263,469 rows
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/sim_coconut/aux_coconut_sim.jsonl: 149,818 rows
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/pubchem_np/sim/pubchem_np_sim.jsonl: 999,993 rows
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/pubchem_np/sim2_rows.jsonl: 1,488,466 rows
+3,165,220 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/train_v5_ff.jsonl (1,583,268 formula-first, 0 dropped)

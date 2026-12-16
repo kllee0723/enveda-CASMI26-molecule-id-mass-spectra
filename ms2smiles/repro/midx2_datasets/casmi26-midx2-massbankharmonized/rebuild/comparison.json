@@ -1,0 +1,108 @@
+{
+  "target_rows": 139744,
+  "rebuilt_rows": 139744,
+  "matched_accessions": 139744,
+  "missing_source": [],
+  "fully_equal_rows": 139744,
+  "exact_peak_rows": 139744,
+  "row_order_equal": true,
+  "column_types_equal": true,
+  "column_counts": {
+    "spectrum_id": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "source": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "source_institution": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "name": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "smiles": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "inchikey": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "formula": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "exact_mass": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "precursor_mz": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "adduct": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "ion_mode": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "ms_type": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "instrument_type": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "collision_energy": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "resolution": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "retention_time_min": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "num_peaks": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "mzs": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "intensities": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "license": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "authors": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "publication": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "copyright": {
+      "equal": 139744,
+      "unequal": 0
+    },
+    "is_casmi_subset": {
+      "equal": 139744,
+      "unequal": 0
+    }
+  }
+}

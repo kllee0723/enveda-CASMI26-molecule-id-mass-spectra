@@ -1,0 +1,43 @@
+11-26 03:27:01 1 sim rows
+done: {'rows': 1204997, 'spectra': 3770669, 'merged spectra': 1426764, 'dropped (no usable spectrum)': 3608}
+1,204,997 rows, 0.375 above 500 Da, keep fraction 0.366 -> 918,634 rows, 0.180 above 500 Da
+918,634 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/cont2/sim_npex_i.jsonl: {'GLACIER': 918634}
+{'rows': 918634, 'sim': 918634, 'blocks': 2927674, 'empty_after': 0}
+done: {'rows': 389584, 'spectra': 1204790, 'merged spectra': 426882, 'dropped (no usable spectrum)': 928}
+389,584 rows, 0.320 above 500 Da, keep fraction 0.467 -> 322,894 rows, 0.179 above 500 Da
+322,894 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/cont2/sim_coconut_i.jsonl: {'GLACIER': 322894}
+{'rows': 322894, 'sim': 322894, 'blocks': 1019780, 'empty_after': 0}
+11-26 03:44:37 2 formula-first + canonical / random
+1,241,528 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/cont2/ff_sim.jsonl (621,708 formula-first, 0 dropped)
+1241528 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/cont2/sim_alt.jsonl (canonical share 0.500, dropped 0)
+11-26 03:49:35 3 rule 15
+OK sim_alt.jsonl (rows / structures): structures 1,241,528 | A/B molecules 0 | exclude_ab_v1 hits 0 | C molecules kept 80 / 400 | C neighbours kept 4,388 / 29,766
+11-26 03:50:13 4 train file
+11-26 03:50:32 rows 1985323 (sim 1241528, real 743795) | GLACIER lines 0 | steps at bs 24 82721
+11-26 03:50:32 5 train
+10000/82722 eval_loss 0.2502
+20000/82722 eval_loss 0.2489
+30000/82722 eval_loss 0.2419
+40000/82722 eval_loss 0.2409
+50000/82722 eval_loss 0.237
+60000/82722 eval_loss 0.235
+70000/82722 eval_loss 0.2334
+80000/82722 eval_loss 0.2335
+82722/82722 eval_loss 0.2334
+11-26 10:57:02 6 A / B sampling of /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/cont2/out/v0-20261126-035040/checkpoint-82722
+== A (400)
+start              all 0.4797 top1 0.398 | npex 0.5302 np 0.2133 tims 0.5478
+noisy+timsTOF 10k  all 0.4952 top1 0.420 | npex 0.6291 np 0.2511 tims 0.5272
+cont2              all 0.5039 top1 0.410 | npex 0.6628 np 0.2655 tims 0.5254
+  cont2 - start +0.0241 [-0.0065, +0.0550] | npex +0.1325 [+0.0463, +0.2181] np +0.0521 [-0.0149, +0.1220] tims -0.0223 [-0.0574, +0.0121]
+== B (400)
+start              all 0.4607 top1 0.375 | npex 0.5485 np 0.2286 tims 0.5048
+noisy+timsTOF 10k  all 0.4509 top1 0.362 | npex 0.5131 np 0.2669 tims 0.4884
+cont2              all 0.4679 top1 0.380 | npex 0.5742 np 0.2392 tims 0.5045
+  cont2 - start +0.0072 [-0.0229, +0.0370] | npex +0.0257 [-0.0629, +0.1140] np +0.0106 [-0.0463, +0.0672] tims -0.0003 [-0.0346, +0.0344]
+== A+B (800)
+start              all 0.4702 top1 0.386 | npex 0.5394 np 0.2210 tims 0.5263
+noisy+timsTOF 10k  all 0.4730 top1 0.391 | npex 0.5711 np 0.2590 tims 0.5078
+cont2              all 0.4859 top1 0.395 | npex 0.6185 np 0.2524 tims 0.5149
+  cont2 - start +0.0157 [-0.0047, +0.0371] | npex +0.0791 [+0.0163, +0.1457] np +0.0314 [-0.0116, +0.0759] tims -0.0113 [-0.0366, +0.0131]
+11-26 11:09:57 all done

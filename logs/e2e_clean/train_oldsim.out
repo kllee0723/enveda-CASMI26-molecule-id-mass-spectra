@@ -1,0 +1,6 @@
+11-23 06:44:18 1 small_vocab2 verify
+special tokens old -> new id: {'<|im_start|>': (248045, 839), '<|im_end|>': (248046, 840), '<think>': (248068, 862), '</think>': (248069, 863), '<|vision_start|>': (248053, 847), '<|vision_end|>': (248054, 848), '<|image_pad|>': (248056, 850)}
+eos / pad: ('<|im_end|>', '<|endoftext|>') (840, 838) | new vocab size 871
+chat template identical: True
+11-23 06:44:42 2 wait for the FPNet production run
+11-23 08:23:12 stopped (PID 505733) before training: replaced by train_oldsim2.sh (epoch 1 now, epoch 2 with extra real draws)

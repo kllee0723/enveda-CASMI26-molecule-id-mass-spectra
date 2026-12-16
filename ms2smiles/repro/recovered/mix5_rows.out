@@ -1,0 +1,30 @@
+11-17 10:04:40 exclusion list
+exclude keys 2091 -> 2577
+11-17 10:04:41 sim rows (4 stores x 4 parts, cores 8-23)
+npex: 1210469 rows | done: {'excluded (eval structure)': 147, 'rows': 302359, 'spectra': 936218, 'merged spectra': 314840, 'dropped (no usable spectrum)': 779}
+coconut: 389594 rows | done: {'rows': 97863, 'spectra': 303021, 'merged spectra': 100026, 'dropped (no usable spectrum)': 230}
+ext2m: 930591 rows | done: {'rows': 232337, 'spectra': 717399, 'merged spectra': 237920, 'excluded (eval structure)': 35, 'dropped (no usable spectrum)': 554}
+ext3m: 868824 rows | done: {'rows': 216829, 'spectra': 683298, 'merged spectra': 230565, 'dropped (no usable spectrum)': 574, 'excluded (eval structure)': 49}
+11-17 10:09:11 heavy cut + instrument line
+1,210,469 rows, 0.377 above 500 Da, keep fraction 0.363 -> 919,339 rows, 0.180 above 500 Da
+919,339 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix5/npex_i.jsonl: {'GLACIER': 919339}
+389,594 rows, 0.320 above 500 Da, keep fraction 0.467 -> 322,925 rows, 0.179 above 500 Da
+322,925 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix5/coconut_i.jsonl: {'GLACIER': 322925}
+930,591 rows, 0.608 above 500 Da, keep fraction 0.141 -> 444,216 rows, 0.179 above 500 Da
+444,216 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix5/ext2m_i.jsonl: {'GLACIER': 444216}
+868,824 rows, 0.547 above 500 Da, keep fraction 0.182 -> 479,849 rows, 0.180 above 500 Da
+479,849 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix5/ext3m_i.jsonl: {'GLACIER': 479849}
+11-17 10:10:38 real rows + 80 eV
+80 eV blocks available 232,745
+80 eV blocks available 232,745
+80 eV blocks available 232,745
+80 eV blocks available 232,745
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix4/real_v4i.jsonl {'rows': 63556, 'eligible': 8640, 'rows with an added 80 eV block': 8237, 'eligible, no CE-fill spectrum': 403}
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix4/real_v4j.jsonl {'rows': 63554, 'eligible': 8640, 'rows with an added 80 eV block': 8237, 'eligible, no CE-fill spectrum': 403}
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix4/real_v4g.jsonl {'rows': 257930, 'eligible': 43492, 'rows with an added 80 eV block': 41113, 'eligible, no CE-fill spectrum': 2379}
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix4/real_v4h.jsonl {'rows': 257927, 'eligible': 43492, 'rows with an added 80 eV block': 41113, 'eligible, no CE-fill spectrum': 2379}
+11-17 10:11:06 formula-first
+2,809,296 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix5/ff.jsonl (1,405,396 formula-first, 0 dropped)
+2809296 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix5/train.jsonl (canonical share 0.500, dropped 0)
+11-17 10:31:36 rows 2809296 | merged-spectrum rows 1804345 | 80 eV blocks 486035 | steps at bs 24 117054
+11-17 10:31:36 all done

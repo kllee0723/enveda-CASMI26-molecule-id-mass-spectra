@@ -1,0 +1,20 @@
+{
+  "file": "20250828_targetmol_hts_np_pos_msn.json",
+  "source": "MSnLib",
+  "collection": "20250828_targetmol_hts_np_pos_msn.json",
+  "source_version": "21105617",
+  "published_utc": "2026-07-01",
+  "retrieved_utc": "2026-10-20T07:44:34.666774+00:00",
+  "bytes": "131466271",
+  "url": "https://zenodo.org/api/records/21105617/files/20250828_targetmol_hts_np_pos_msn.json/content",
+  "resolved_url": "",
+  "md5": "e57e38241356e1eb14be31a55d131e09",
+  "sha256": "b1982fa285ecfb17ae2082257451684a4839450cd9ee3c8829a996cd9473846f",
+  "eligibility": "Per-record licence/provenance/quality and duplicate screens; MSnLib explicit MS2 only, pooled MSn pseudo-MS2 excluded per record.",
+  "attempt_utc": "2026-12-12T00:14:35Z",
+  "client": "curl (no redirects)",
+  "http_status": "200",
+  "actual_sha256": "b1982fa285ecfb17ae2082257451684a4839450cd9ee3c8829a996cd9473846f",
+  "actual_bytes": 131466271,
+  "status": "match"
+}

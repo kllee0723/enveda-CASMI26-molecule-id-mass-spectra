@@ -1,0 +1,515 @@
+[
+{
+"fn": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+"key": [
+16,
+128,
+128,
+64,
+"torch.float16",
+"torch.float16",
+"torch.float16",
+"torch.float16",
+"torch.float32",
+"torch.float16",
+"torch.float16",
+"torch.float32",
+"torch.int32",
+"torch.int64"
+],
+"best": {
+"kwargs": {
+"BV": 32
+},
+"num_warps": 4,
+"num_ctas": 1,
+"num_stages": 2,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 12,
+"dir": "cache"
+},
+{
+"fn": "recompute_w_u_fwd_kernel",
+"key": [
+16,
+128,
+128,
+64,
+64,
+64,
+true,
+"torch.float16",
+"torch.float16",
+"torch.float32",
+"torch.float16",
+"torch.float16",
+"torch.float16",
+"torch.float32",
+"torch.int32",
+"torch.int32"
+],
+"best": {
+"kwargs": {},
+"num_warps": 8,
+"num_ctas": 1,
+"num_stages": 2,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 9,
+"dir": "cache"
+},
+{
+"fn": "chunk_local_cumsum_scalar_kernel",
+"key": [
+1,
+16,
+64,
+true,
+false,
+"torch.float32",
+"torch.float32",
+"torch.int32",
+"torch.int32"
+],
+"best": {
+"kwargs": {},
+"num_warps": 8,
+"num_ctas": 1,
+"num_stages": 3,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 4,
+"dir": "cache"
+},
+{
+"fn": "chunk_fwd_kernel_o",
+"key": [
+16,
+128,
+128,
+64,
+"torch.float16",
+"torch.float16",
+"torch.float16",
+"torch.float16",
+"torch.float32",
+"torch.float16",
+"torch.int32",
+"torch.int32"
+],
+"best": {
+"kwargs": {
+"BK": 32,
+"BV": 64
+},
+"num_warps": 8,
+"num_ctas": 1,
+"num_stages": 4,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 36,
+"dir": "cache"
+},
+{
+"fn": "merge_16x16_to_64x64_inverse_kernel",
+"key": [
+16,
+64,
+true,
+"torch.float32",
+"torch.float16",
+"torch.int32",
+"torch.int32"
+],
+"best": {
+"kwargs": {},
+"num_warps": 4,
+"num_ctas": 1,
+"num_stages": 2,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 12,
+"dir": "cache"
+},
+{
+"fn": "chunk_scaled_dot_kkt_fwd_kernel",
+"key": [
+16,
+128,
+64,
+true,
+"torch.float16",
+"torch.float32",
+"torch.float32",
+"torch.float32",
+"torch.int32",
+"torch.int32"
+],
+"best": {
+"kwargs": {
+"BK": 32
+},
+"num_warps": 4,
+"num_ctas": 1,
+"num_stages": 4,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 27,
+"dir": "cache"
+},
+{
+"fn": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+"key": [
+16,
+128,
+128,
+64,
+"torch.float16",
+"torch.float16",
+"torch.float16",
+"torch.float16",
+"torch.float32",
+"torch.float16",
+"torch.float16",
+"torch.float32",
+"torch.int32",
+"torch.int64"
+],
+"best": {
+"kwargs": {
+"BV": 32
+},
+"num_warps": 4,
+"num_ctas": 1,
+"num_stages": 4,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 12,
+"dir": "vllm"
+},
+{
+"fn": "recompute_w_u_fwd_kernel",
+"key": [
+16,
+128,
+128,
+64,
+64,
+64,
+true,
+"torch.float16",
+"torch.float16",
+"torch.float32",
+"torch.float16",
+"torch.float16",
+"torch.float16",
+"torch.float32",
+"torch.int32",
+"torch.int32"
+],
+"best": {
+"kwargs": {},
+"num_warps": 8,
+"num_ctas": 1,
+"num_stages": 4,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 9,
+"dir": "vllm"
+},
+{
+"fn": "chunk_local_cumsum_scalar_kernel",
+"key": [
+1,
+16,
+64,
+true,
+false,
+"torch.float32",
+"torch.float32",
+"torch.int32",
+"torch.int32"
+],
+"best": {
+"kwargs": {},
+"num_warps": 8,
+"num_ctas": 1,
+"num_stages": 3,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 4,
+"dir": "vllm"
+},
+{
+"fn": "chunk_fwd_kernel_o",
+"key": [
+16,
+128,
+128,
+64,
+"torch.float16",
+"torch.float16",
+"torch.float16",
+"torch.float16",
+"torch.float32",
+"torch.float16",
+"torch.int32",
+"torch.int32"
+],
+"best": {
+"kwargs": {
+"BK": 32,
+"BV": 64
+},
+"num_warps": 8,
+"num_ctas": 1,
+"num_stages": 4,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 36,
+"dir": "vllm"
+},
+{
+"fn": "merge_16x16_to_64x64_inverse_kernel",
+"key": [
+16,
+64,
+true,
+"torch.float32",
+"torch.float16",
+"torch.int32",
+"torch.int32"
+],
+"best": {
+"kwargs": {},
+"num_warps": 8,
+"num_ctas": 1,
+"num_stages": 5,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 12,
+"dir": "vllm"
+},
+{
+"fn": "chunk_scaled_dot_kkt_fwd_kernel",
+"key": [
+16,
+128,
+64,
+true,
+"torch.float16",
+"torch.float32",
+"torch.float32",
+"torch.float32",
+"torch.int32",
+"torch.int32"
+],
+"best": {
+"kwargs": {
+"BK": 32
+},
+"num_warps": 4,
+"num_ctas": 1,
+"num_stages": 4,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 27,
+"dir": "vllm"
+},
+{
+"fn": "chunk_gated_delta_rule_fwd_kernel_h_blockdim64",
+"key": [
+16,
+128,
+128,
+64,
+"torch.float16",
+"torch.float16",
+"torch.float16",
+"torch.float16",
+"torch.float32",
+"torch.float16",
+"torch.float16",
+"torch.float32",
+"torch.int32",
+"torch.int64"
+],
+"best": {
+"kwargs": {
+"BV": 32
+},
+"num_warps": 4,
+"num_ctas": 1,
+"num_stages": 2,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 12,
+"dir": "vllm"
+},
+{
+"fn": "recompute_w_u_fwd_kernel",
+"key": [
+16,
+128,
+128,
+64,
+64,
+64,
+true,
+"torch.float16",
+"torch.float16",
+"torch.float32",
+"torch.float16",
+"torch.float16",
+"torch.float16",
+"torch.float32",
+"torch.int32",
+"torch.int32"
+],
+"best": {
+"kwargs": {},
+"num_warps": 8,
+"num_ctas": 1,
+"num_stages": 4,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 9,
+"dir": "vllm"
+},
+{
+"fn": "chunk_local_cumsum_scalar_kernel",
+"key": [
+1,
+16,
+64,
+true,
+false,
+"torch.float32",
+"torch.float32",
+"torch.int32",
+"torch.int32"
+],
+"best": {
+"kwargs": {},
+"num_warps": 8,
+"num_ctas": 1,
+"num_stages": 3,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 4,
+"dir": "vllm"
+},
+{
+"fn": "chunk_fwd_kernel_o",
+"key": [
+16,
+128,
+128,
+64,
+"torch.float16",
+"torch.float16",
+"torch.float16",
+"torch.float16",
+"torch.float32",
+"torch.float16",
+"torch.int32",
+"torch.int32"
+],
+"best": {
+"kwargs": {
+"BK": 32,
+"BV": 64
+},
+"num_warps": 8,
+"num_ctas": 1,
+"num_stages": 4,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 36,
+"dir": "vllm"
+},
+{
+"fn": "merge_16x16_to_64x64_inverse_kernel",
+"key": [
+16,
+64,
+true,
+"torch.float32",
+"torch.float16",
+"torch.int32",
+"torch.int32"
+],
+"best": {
+"kwargs": {},
+"num_warps": 8,
+"num_ctas": 1,
+"num_stages": 3,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 12,
+"dir": "vllm"
+},
+{
+"fn": "chunk_scaled_dot_kkt_fwd_kernel",
+"key": [
+16,
+128,
+64,
+true,
+"torch.float16",
+"torch.float32",
+"torch.float32",
+"torch.float32",
+"torch.int32",
+"torch.int32"
+],
+"best": {
+"kwargs": {
+"BK": 32
+},
+"num_warps": 4,
+"num_ctas": 1,
+"num_stages": 3,
+"maxnreg": null,
+"pre_hook": null,
+"ir_override": null
+},
+"n": 27,
+"dir": "vllm"
+}
+]

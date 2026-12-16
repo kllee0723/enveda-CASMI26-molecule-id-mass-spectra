@@ -1,0 +1,15 @@
+[package]
+name = "eng2_ana"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.22", features = ["extension-module"] }
+numpy = "0.22"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

@@ -1,0 +1,12 @@
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/pubchem_np/sim2_rows_adp.jsonl: 931,828 rows
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/pubchem_np/sim1raw_rows_adp.jsonl: 509,612 rows
+1,441,440 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v9_data/sims_ff.jsonl (721,110 formula-first, 0 dropped)
+   1441440 /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v9_data/sims_ff.jsonl
+   2118201 /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v9_data/all_ff.jsonl
+   3559641 total
+2118201 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/train_v9_mix.jsonl (canonical share 0.500, dropped 0)
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/train_v9_mix.jsonl: 120000 texts (messages, rendered conversations, generation prompts), 2 tokenized differently
+special tokens old -> new id: {'<|im_start|>': (248045, 839), '<|im_end|>': (248046, 840), '<think>': (248068, 862), '</think>': (248069, 863), '<|vision_start|>': (248053, 847), '<|vision_end|>': (248054, 848), '<|image_pad|>': (248056, 850)}
+eos / pad: ('<|im_end|>', '<|endoftext|>') (840, 838) | new vocab size 871
+chat template identical: True
+build done 01:40:55

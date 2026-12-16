@@ -1,0 +1,125 @@
+12-12 18:56:47 3-4 mix
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/nb_nt_701.jsonl: 13,485 rows
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/nb_nt_702.jsonl: 13,485 rows
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/nb_nt_703.jsonl: 13,485 rows
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/rp_nt.jsonl: 389,599 rows
+430,054 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/ff_sim.jsonl (215,022 formula-first, 0 dropped)
+430054 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/sim_prod.jsonl (canonical share 0.499, dropped 0)
+rows 1398890 | Instrument GLACIER rows 0 | formula-first 0.501 | A/B rows (by ik14 field) 0
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/transformers/utils/hub.py", line 422, in cached_files
+    hf_hub_download(
+    ~~~~~~~~~~~~~~~^
+        path_or_repo_id,
+        ^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+        tqdm_class=tqdm_class,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/huggingface_hub/utils/_validators.py", line 84, in _inner_fn
+    validate_repo_id(arg_value)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/huggingface_hub/utils/_validators.py", line 132, in validate_repo_id
+    raise HFValidationError(
+    ...<2 lines>...
+    )
+huggingface_hub.errors.HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/eval_ckpts/q08b_v7ff_fold0_56397'. Use `repo_type` argument if needed.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/transformers/models/auto/tokenization_auto.py", line 692, in from_pretrained
+    config = AutoConfig.from_pretrained(
+        pretrained_model_name_or_path, trust_remote_code=trust_remote_code, **kwargs
+    )
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/transformers/models/auto/configuration_auto.py", line 374, in from_pretrained
+    config_dict, unused_kwargs = PreTrainedConfig.get_config_dict(pretrained_model_name_or_path, **kwargs)
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/transformers/configuration_utils.py", line 682, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+                          ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/transformers/configuration_utils.py", line 737, in _get_config_dict
+    resolved_config_file = cached_file(
+        pretrained_model_name_or_path,
+    ...<9 lines>...
+        _commit_hash=commit_hash,
+    )
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/transformers/utils/hub.py", line 278, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/transformers/utils/hub.py", line 473, in cached_files
+    raise OSError(f"{e}") from e
+OSError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/eval_ckpts/q08b_v7ff_fold0_56397'. Use `repo_type` argument if needed.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/transformers/utils/hub.py", line 422, in cached_files
+    hf_hub_download(
+    ~~~~~~~~~~~~~~~^
+        path_or_repo_id,
+        ^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+        tqdm_class=tqdm_class,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/huggingface_hub/utils/_validators.py", line 84, in _inner_fn
+    validate_repo_id(arg_value)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/huggingface_hub/utils/_validators.py", line 132, in validate_repo_id
+    raise HFValidationError(
+    ...<2 lines>...
+    )
+huggingface_hub.errors.HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/eval_ckpts/q08b_v7ff_fold0_56397'. Use `repo_type` argument if needed.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/ri/.local/share/uv/python/cpython-3.13.13-linux-x86_64-gnu/lib/python3.13/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "/home/ri/.local/share/uv/python/cpython-3.13.13-linux-x86_64-gnu/lib/python3.13/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+  File "/home/ri/Dev/CASMI/ms2smiles/small_vocab.py", line 116, in _cmp
+    _tok = AutoTokenizer.from_pretrained(TOK); _new = AutoTokenizer.from_pretrained(str(OUT / 'tokenizer'))
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/transformers/models/auto/tokenization_auto.py", line 696, in from_pretrained
+    config = PreTrainedConfig.from_pretrained(pretrained_model_name_or_path, **kwargs)
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/transformers/configuration_utils.py", line 641, in from_pretrained
+    config_dict, kwargs = cls.get_config_dict(pretrained_model_name_or_path, **kwargs)
+                          ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/transformers/configuration_utils.py", line 682, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+                          ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/transformers/configuration_utils.py", line 737, in _get_config_dict
+    resolved_config_file = cached_file(
+        pretrained_model_name_or_path,
+    ...<9 lines>...
+        _commit_hash=commit_hash,
+    )
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/transformers/utils/hub.py", line 278, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+  File "/home/ri/Dev/CASMI/.venv/lib/python3.13/site-packages/transformers/utils/hub.py", line 473, in cached_files
+    raise OSError(f"{e}") from e
+OSError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/eval_ckpts/q08b_v7ff_fold0_56397'. Use `repo_type` argument if needed.
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/ri/Dev/CASMI/ms2smiles/small_vocab.py", line 247, in <module>
+    main()
+    ~~~~^^
+  File "/home/ri/Dev/CASMI/ms2smiles/small_vocab.py", line 243, in main
+    {'census': census, 'tokenizer': tokenizer, 'verify': verify, 'convert': convert, 'expand': expand}[a.cmd](a)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/home/ri/Dev/CASMI/ms2smiles/small_vocab.py", line 134, in verify
+    res = p.map(_cmp, [lines[i:i + 1000] for i in range(0, len(lines), 1000)])
+  File "/home/ri/.local/share/uv/python/cpython-3.13.13-linux-x86_64-gnu/lib/python3.13/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ri/.local/share/uv/python/cpython-3.13.13-linux-x86_64-gnu/lib/python3.13/multiprocessing/pool.py", line 774, in get
+    raise self._value
+OSError: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/eval_ckpts/q08b_v7ff_fold0_56397'. Use `repo_type` argument if needed.

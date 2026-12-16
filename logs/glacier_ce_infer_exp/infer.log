@@ -1,0 +1,18 @@
+q2 0/160000 1s
+q2 48000/160000 69s
+q2 96000/160000 135s
+q2 144000/160000 203s
+q2: 9999 of 10000 rows with a full grid, 225s; inferred CE 5/25/50/75/95% [10.0, 25.0, 35.0, 45.0, 60.0] mean cos at inferred 0.7224
+  nominal 5/50/95% [10.3, 25.4, 53.4] | inferred - nominal: median 7.5 mean 8.3 | |diff| > 10 eV 0.489 | cos at nominal 0.6332 at inferred 0.7224
+  nominal 0-15 eV n=1947: inferred median 20 (25-75% 15-25), cos nominal 0.688 inferred 0.788
+  nominal 15-25 eV n=2883: inferred median 30 (25-75% 20-40), cos nominal 0.653 inferred 0.752
+  nominal 25-35 eV n=2346: inferred median 40 (25-75% 30-50), cos nominal 0.600 inferred 0.704
+  nominal 35-50 eV n=2097: inferred median 45 (25-75% 40-55), cos nominal 0.626 inferred 0.681
+  nominal 50-200 eV n=721: inferred median 60 (25-75% 45-70), cos nominal 0.536 inferred 0.609
+  [M+H]+ n=7218: inferred - nominal median 6.9
+  [M-H]- n=2781: inferred - nominal median 9.8
+q1 0/160000 0s
+q1 48000/160000 94s
+q1 96000/160000 194s
+q1 144000/160000 299s
+q1: 9993 of 10000 rows with a full grid, 332s; inferred CE 5/25/50/75/95% [5.0, 25.0, 35.0, 50.0, 70.0] mean cos at inferred 0.7443

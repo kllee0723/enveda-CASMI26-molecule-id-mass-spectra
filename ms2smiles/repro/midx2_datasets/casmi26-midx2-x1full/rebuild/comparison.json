@@ -1,0 +1,14 @@
+{
+  "queries": 2000,
+  "scores": 512000,
+  "pearson": 0.8874949216842651,
+  "spearman": 0.8756790178231,
+  "rank1_agreement": 0.4745,
+  "mean_within_query_spearman": 0.7969464271599457,
+  "median_within_query_spearman": 0.8086182136526223,
+  "rebuilt_mrr25": 0.5730857296274193,
+  "published_mrr25": 0.5723755951417975,
+  "rebuilt_top1": 0.453,
+  "published_top1": 0.448,
+  "seconds": 73.12555085297208
+}

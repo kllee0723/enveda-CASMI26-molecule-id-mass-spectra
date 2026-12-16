@@ -1,0 +1,41 @@
+12-12 18:40:33 build_data p41
+ce_list: merged spectra 495496 of 2539608
+mass contract: 51,813 spectra > 50 ppm dropped, 17,258 spectra 20-50 ppm get the theoretical mass, 2,470,746 kept
+test adducts only: 2,125,259 of 2,522,559 spectra kept
+groups: train 322,992 | val 2,250 ({'tims': 1000, 'np': 1000, 'npex': 250})
+train: 322,944 rows, ~62 peaks per example
+322,944 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/real_p41.jsonl: {'timsTOF': 179944, 'Orbitrap': 92497, 'QTOF': 35329, 'unknown': 10748, 'triple quadrupole': 2675, 'ion trap': 1712, 'other': 39}
+80 eV blocks available 232,745
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/real_p41.jsonl {'rows': 322944, 'eligible': 52262, 'rows with an added 80 eV block': 49476, 'eligible, no CE-fill spectrum': 2786}
+rows 322944 | dropped (empty) 0 | peaks > precursor + 2 Da removed 0
+322944 /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/real_p41_r13.jsonl
+12-12 18:41:42 build_data p42
+ce_list: merged spectra 495496 of 2539608
+mass contract: 51,813 spectra > 50 ppm dropped, 17,258 spectra 20-50 ppm get the theoretical mass, 2,470,746 kept
+test adducts only: 2,125,259 of 2,522,559 spectra kept
+groups: train 322,992 | val 2,250 ({'tims': 1000, 'np': 1000, 'npex': 250})
+train: 322,946 rows, ~61 peaks per example
+322,946 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/real_p42.jsonl: {'timsTOF': 179944, 'Orbitrap': 92497, 'QTOF': 35331, 'unknown': 10748, 'triple quadrupole': 2675, 'ion trap': 1712, 'other': 39}
+80 eV blocks available 232,745
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/real_p42.jsonl {'rows': 322946, 'eligible': 52262, 'eligible, no CE-fill spectrum': 2786, 'rows with an added 80 eV block': 49476}
+rows 322946 | dropped (empty) 0 | peaks > precursor + 2 Da removed 0
+322946 /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/real_p42_r13.jsonl
+12-12 18:42:49 build_data p43
+ce_list: merged spectra 495496 of 2539608
+mass contract: 51,813 spectra > 50 ppm dropped, 17,258 spectra 20-50 ppm get the theoretical mass, 2,470,746 kept
+test adducts only: 2,125,259 of 2,522,559 spectra kept
+groups: train 322,992 | val 2,250 ({'tims': 1000, 'np': 1000, 'npex': 250})
+train: 322,946 rows, ~61 peaks per example
+322,946 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/real_p43.jsonl: {'timsTOF': 179944, 'Orbitrap': 92496, 'QTOF': 35332, 'unknown': 10748, 'triple quadrupole': 2675, 'ion trap': 1712, 'other': 39}
+80 eV blocks available 232,745
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/real_p43.jsonl {'rows': 322946, 'eligible': 52262, 'rows with an added 80 eV block': 49476, 'eligible, no CE-fill spectrum': 2786}
+rows 322946 | dropped (empty) 0 | peaks > precursor + 2 Da removed 0
+322946 /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/real_p43_r13.jsonl
+12-12 18:43:57 formula_first + canon_mix
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/real_p41_r13.jsonl: 322,944 rows
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/real_p42_r13.jsonl: 322,946 rows
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/real_p43_r13.jsonl: 322,946 rows
+968,836 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/ff_real.jsonl (485,341 formula-first, 0 dropped)
+968836 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/real_prod.jsonl (canonical share 0.501, dropped 0)
+968836 /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/real_prod.jsonl
+12-12 18:47:31 3-1 DONE

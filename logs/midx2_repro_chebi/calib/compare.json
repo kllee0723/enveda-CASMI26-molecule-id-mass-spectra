@@ -1,0 +1,11 @@
+{
+ "orig": 1963,
+ "rebuilt": 2977,
+ "shared": 1963,
+ "only_orig": 0,
+ "only_rebuilt": 1014,
+ "smiles_equal": 1.0,
+ "fp_equal": 1.0,
+ "source_id_equal": 1.0,
+ "mass_maxdiff": 0.0
+}

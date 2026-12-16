@@ -1,0 +1,53 @@
+{
+ "id": "wuliaokaola/casmi26-fusion-midx2-ownnmr9",
+ "title": "casmi26-fusion-midx2-ownnmr9",
+ "code_file": "casmi26-fusion-midx2-ownnmr9.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": false,
+ "keywords": [
+  "gpu"
+ ],
+ "dataset_sources": [
+  "wuliaokaola/casmi26-midx2-massbankharmonized",
+  "wuliaokaola/casmi26-midx2-spectrum-model-v1",
+  "wuliaokaola/casmi26-midx2-extlib-gnps-full",
+  "wuliaokaola/casmi26-midx2-fold-safe-fpnet",
+  "wuliaokaola/casmi26-midx2-np-knowledge-table",
+  "wuliaokaola/casmi26-pubchem-popularity-prior",
+  "wuliaokaola/casmi26-midx2-v4g",
+  "wuliaokaola/casmi26-e2e-cont2-08b",
+  "wuliaokaola/casmi26-e2e-dreams12v10",
+  "wuliaokaola/casmi26-e2e-mix4",
+  "wuliaokaola/casmi26-e2e-mix5",
+  "wuliaokaola/casmi26-fp-libsearch",
+  "wuliaokaola/casmi26-fpnet-prodreal",
+  "wuliaokaola/casmi26-fpnet-rank",
+  "wuliaokaola/casmi26-pubchem-formula-count",
+  "wuliaokaola/casmi26-tt-assets",
+  "wuliaokaola/casmi26-tt-glc",
+  "wuliaokaola/casmi26-vllm-compile-cache",
+  "wuliaokaola/casmi26-rdkit-2026-3-3-wheel",
+  "wuliaokaola/casmi26-eng2-fast",
+  "wuliaokaola/casmi26-e2e-cont2prod-08b",
+  "wuliaokaola/casmi26-midx2-glacier",
+  "wuliaokaola/casmi26-midx2-iceberg",
+  "wuliaokaola/casmi26-eng2-rs",
+  "wuliaokaola/casmi26-midx2-ranktrain",
+  "wuliaokaola/casmi26-midx2-scorer-v2",
+  "wuliaokaola/casmi26-e2e-dreams08b-r5lprod",
+  "wuliaokaola/casmi26-e2e-mix4prod"
+ ],
+ "kernel_sources": [
+  "wuliaokaola/casmi26-vllm-wheels"
+ ],
+ "competition_sources": [
+  "enveda-CASMI26-molecule-id-mass-spectra"
+ ],
+ "model_sources": [],
+ "docker_image": "gcr.io/kaggle-private-byod/python@sha256:9a6bcfda6d03b2cd9aa347ee8c1bae62043328ed0f4afe9bda014e4f8bbf9435",
+ "machine_shape": "NvidiaTeslaT4"
+}

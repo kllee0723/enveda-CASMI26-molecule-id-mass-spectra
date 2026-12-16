@@ -1,0 +1,66 @@
+site ready (marker matches): /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/iceberg/ice_site
+stubbed (absent) modules: []
+GLACIER loaded: 15,108,154 params 
+init /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/magma_smoke/mce4/ft_C.pt <All keys matched successfully>
+train rows 46920 (npex C once) | extra rows 0
+EVAL start tims merged 20,40 | Asum-of-C-singles w_fixed 0.4686 (n=2) | tims merged 20,40 | C w_fixed 0.4615 (n=2) | tims merged 20,40 | mean CE 0.4509 (n=2) | tims merged 20,40,60 | Asum-of-C-singles w_fixed 0.8025 (n=284) | tims merged 20,40,60 | C w_fixed 0.8083 (n=284) | tims merged 20,40,60 | mean CE 0.7407 (n=284) | tims single 0.7849 (n=819) | tims single 20 eV 0.8357 (n=191) | tims single 40 eV 0.7761 (n=325) | tims single 60 eV 0.7622 (n=303)
+step 50/2932 loss 0.3110 lr 5.10e-06 6s skipped 0 mem 3.4G
+step 100/2932 loss 0.2993 lr 9.99e-06 12s skipped 0 mem 3.4G
+step 150/2932 loss 0.3116 lr 9.97e-06 17s skipped 0 mem 3.4G
+step 200/2932 loss 0.2947 lr 9.94e-06 23s skipped 0 mem 3.4G
+step 250/2932 loss 0.3065 lr 9.91e-06 29s skipped 0 mem 3.4G
+step 300/2932 loss 0.3055 lr 9.87e-06 34s skipped 0 mem 3.4G
+step 350/2932 loss 0.3074 lr 9.82e-06 40s skipped 0 mem 3.4G
+step 400/2932 loss 0.2973 lr 9.77e-06 45s skipped 0 mem 3.4G
+step 450/2932 loss 0.3009 lr 9.71e-06 51s skipped 0 mem 3.4G
+step 500/2932 loss 0.3000 lr 9.64e-06 56s skipped 0 mem 3.4G
+step 550/2932 loss 0.2958 lr 9.57e-06 62s skipped 0 mem 3.4G
+step 600/2932 loss 0.2889 lr 9.49e-06 67s skipped 0 mem 3.4G
+step 650/2932 loss 0.3048 lr 9.40e-06 73s skipped 0 mem 3.4G
+step 700/2932 loss 0.2925 lr 9.31e-06 79s skipped 0 mem 3.4G
+step 750/2932 loss 0.2883 lr 9.20e-06 85s skipped 0 mem 3.4G
+step 800/2932 loss 0.2722 lr 9.10e-06 90s skipped 0 mem 3.4G
+step 850/2932 loss 0.3012 lr 8.98e-06 96s skipped 0 mem 3.4G
+step 900/2932 loss 0.3021 lr 8.86e-06 101s skipped 0 mem 3.4G
+step 950/2932 loss 0.2793 lr 8.73e-06 107s skipped 0 mem 3.4G
+step 1000/2932 loss 0.3047 lr 8.60e-06 113s skipped 0 mem 3.4G
+step 1050/2932 loss 0.2938 lr 8.46e-06 118s skipped 0 mem 3.4G
+step 1100/2932 loss 0.2885 lr 8.31e-06 124s skipped 0 mem 3.4G
+step 1150/2932 loss 0.3022 lr 8.16e-06 130s skipped 0 mem 3.4G
+step 1200/2932 loss 0.2903 lr 8.00e-06 135s skipped 0 mem 3.4G
+step 1250/2932 loss 0.2828 lr 7.84e-06 141s skipped 0 mem 3.4G
+step 1300/2932 loss 0.2955 lr 7.67e-06 146s skipped 0 mem 3.4G
+step 1350/2932 loss 0.3006 lr 7.50e-06 152s skipped 0 mem 3.4G
+step 1400/2932 loss 0.3034 lr 7.32e-06 158s skipped 0 mem 3.4G
+step 1450/2932 loss 0.2852 lr 7.13e-06 163s skipped 0 mem 3.4G
+step 1500/2932 loss 0.2930 lr 6.94e-06 169s skipped 0 mem 3.4G
+step 1550/2932 loss 0.2835 lr 6.75e-06 175s skipped 0 mem 3.4G
+step 1600/2932 loss 0.2876 lr 6.55e-06 180s skipped 0 mem 3.4G
+step 1650/2932 loss 0.2813 lr 6.34e-06 186s skipped 0 mem 3.4G
+step 1700/2932 loss 0.2864 lr 6.13e-06 191s skipped 0 mem 3.4G
+step 1750/2932 loss 0.2922 lr 5.92e-06 197s skipped 0 mem 3.7G
+step 1800/2932 loss 0.2831 lr 5.70e-06 203s skipped 0 mem 3.7G
+step 1850/2932 loss 0.2796 lr 5.48e-06 208s skipped 0 mem 3.7G
+step 1900/2932 loss 0.2835 lr 5.25e-06 214s skipped 0 mem 3.7G
+step 1950/2932 loss 0.2809 lr 5.02e-06 219s skipped 0 mem 3.7G
+step 2000/2932 loss 0.3075 lr 4.79e-06 225s skipped 0 mem 3.7G
+step 2050/2932 loss 0.2865 lr 4.55e-06 231s skipped 0 mem 3.7G
+step 2100/2932 loss 0.2835 lr 4.31e-06 236s skipped 0 mem 3.7G
+step 2150/2932 loss 0.2893 lr 4.07e-06 242s skipped 0 mem 3.7G
+step 2200/2932 loss 0.2814 lr 3.82e-06 248s skipped 0 mem 3.7G
+step 2250/2932 loss 0.2866 lr 3.57e-06 253s skipped 0 mem 3.7G
+step 2300/2932 loss 0.2875 lr 3.32e-06 259s skipped 0 mem 3.7G
+step 2350/2932 loss 0.2729 lr 3.07e-06 265s skipped 0 mem 4.1G
+step 2400/2932 loss 0.2864 lr 2.81e-06 270s skipped 0 mem 4.1G
+step 2450/2932 loss 0.2816 lr 2.55e-06 276s skipped 0 mem 4.1G
+step 2500/2932 loss 0.2824 lr 2.29e-06 282s skipped 0 mem 4.1G
+step 2550/2932 loss 0.2899 lr 2.03e-06 287s skipped 0 mem 4.1G
+step 2600/2932 loss 0.2884 lr 1.77e-06 293s skipped 0 mem 4.1G
+step 2650/2932 loss 0.2886 lr 1.51e-06 299s skipped 0 mem 4.1G
+step 2700/2932 loss 0.2860 lr 1.24e-06 305s skipped 0 mem 4.1G
+step 2750/2932 loss 0.2979 lr 9.74e-07 310s skipped 0 mem 4.1G
+step 2800/2932 loss 0.2850 lr 7.07e-07 316s skipped 0 mem 4.1G
+step 2850/2932 loss 0.2906 lr 4.39e-07 321s skipped 0 mem 4.1G
+step 2900/2932 loss 0.2828 lr 1.71e-07 327s skipped 0 mem 4.1G
+EVAL step2932 tims merged 20,40 | Asum-of-C-singles w_fixed 0.4759 (n=2) | tims merged 20,40 | C w_fixed 0.4602 (n=2) | tims merged 20,40 | mean CE 0.4569 (n=2) | tims merged 20,40,60 | Asum-of-C-singles w_fixed 0.8019 (n=284) | tims merged 20,40,60 | C w_fixed 0.8075 (n=284) | tims merged 20,40,60 | mean CE 0.7393 (n=284) | tims single 0.7849 (n=819) | tims single 20 eV 0.8352 (n=191) | tims single 40 eV 0.7776 (n=325) | tims single 60 eV 0.7611 (n=303)
+saved

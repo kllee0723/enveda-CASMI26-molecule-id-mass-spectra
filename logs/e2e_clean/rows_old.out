@@ -1,0 +1,33 @@
+11-22 18:30:14 sim rows (7 stores x 2 parts + PubChem-NP 4 x 1), cores 8-23
+npex: 1205502 rows
+ext2m: 929483 rows
+coconut: 389594 rows
+nbr: 311380 rows
+nbr07: 252524 rows
+nbr50: 640826 rows
+ext3m: 777606 rows
+pcnp: 1505424 rows
+11-23 00:14:30 heavy cut 0.18 + instrument line
+1,205,502 rows, 0.375 above 500 Da, keep fraction 0.366 -> 918,498 rows, 0.180 above 500 Da
+918,498 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/npex_i.jsonl: {'GLACIER': 918498}
+929,483 rows, 0.608 above 500 Da, keep fraction 0.142 -> 444,878 rows, 0.180 above 500 Da
+444,878 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/ext2m_i.jsonl: {'GLACIER': 444878}
+389,594 rows, 0.320 above 500 Da, keep fraction 0.467 -> 323,207 rows, 0.180 above 500 Da
+323,207 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/coconut_i.jsonl: {'GLACIER': 323207}
+311,380 rows, 0.162 above 500 Da, keep fraction 1.000 -> 311,380 rows, 0.162 above 500 Da
+311,380 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/nbr_i.jsonl: {'GLACIER': 311380}
+252,524 rows, 0.110 above 500 Da, keep fraction 1.000 -> 252,524 rows, 0.110 above 500 Da
+252,524 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/nbr07_i.jsonl: {'GLACIER': 252524}
+640,826 rows, 0.126 above 500 Da, keep fraction 1.000 -> 640,826 rows, 0.126 above 500 Da
+640,826 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/nbr50_i.jsonl: {'GLACIER': 640826}
+777,606 rows, 0.562 above 500 Da, keep fraction 0.171 -> 414,270 rows, 0.179 above 500 Da
+414,270 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/ext3m_i.jsonl: {'GLACIER': 414270}
+1,505,424 rows, 0.119 above 500 Da, keep fraction 1.000 -> 1,505,424 rows, 0.119 above 500 Da
+1,505,424 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/pcnp_i.jsonl: {'GLACIER': 1505424}
+11-23 00:19:24 formula-first (8 sim stores + real)
+5,428,197 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/ff.jsonl (2,712,812 formula-first, 0 dropped)
+5428197 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/train.jsonl (canonical share 0.500, dropped 0)
+11-23 00:58:43 rows 5428197 | merged-spectrum rows 3510688 | 80 eV blocks 1061153 | steps at bs 24 226174
+11-23 00:58:43 rule 15 check
+OK train.jsonl (rows / structures): structures 5,054,162 | A/B molecules 0 | exclude_ab_v1 hits 0 | C molecules kept 390 / 400 | C neighbours kept 20,498 / 29,766
+11-23 01:00:57 all done

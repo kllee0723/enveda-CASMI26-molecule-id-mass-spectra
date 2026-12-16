@@ -1,0 +1,247 @@
+12-12 18:48:26 plan
+pattern entries 1091 | (struct, adduct, mean CE) with more than one CE list: 90
+250 npex molecules, 118 with nitrogen
+structures 13547 -> used 13505 | added small ones after line n: 0
+v5 weights: spectra per structure 4.73 (npex 4.74) | npex patterns in use: perplexity 84 of 250
+v5 weights: spectra whose CE list contains {35: 'target 0.210 got 0.210 npex 0.105', 50: 'target 0.140 got 0.140 npex 0.186', 80: 'target 0.140 got 0.140 npex 0.191'}
+v5 weights: adduct {'[M+CH2O2-H]-': 'target 0.089 got 0.089', '[M+H]+': 'target 0.481 got 0.481', '[M+K]+': 'target 0.014 got 0.014', '[M+NH4]+': 'target 0.083 got 0.083', '[M+Na]+': 'target 0.068 got 0.068', '[M-H2O+H]+': 'target 0.020 got 0.020', '[M-H]-': 'target 0.233 got 0.233'} | pattern weight range 1.26e-21..1
+nitrogen 8868 structures, pool 118 distance to nearest: median 1.578
+no nitrogen 4637 structures, pool 132 distance to nearest: median 2.629
+                                npex   plan v2
+n                                250     13505
+spectra_per_structure           4.74      4.69
+20/40/60 only                   0.06     0.056
+35 only                        0.384     0.465
+gradient with 50/80            0.332     0.222
+has 35 + others                0.224     0.257
+CE 20                          0.096     0.085
+CE 35                          0.281     0.345
+CE 40                          0.262     0.262
+CE 50                          0.094     0.072
+CE 60                          0.169     0.165
+CE 80                          0.093     0.068
+[M+H]+                         0.481     0.481
+[M-H]-                         0.233     0.233
+[M+CH2O2-H]-                   0.089     0.088
+[M+NH4]+                       0.083     0.084
+[M+Na]+                        0.068     0.067
+[M-H2O+H]+                      0.02      0.02
+mass_lt235                     0.156     0.027
+mass_235_500                    0.66     0.455
+mass_gt500                     0.184     0.518
+13505 plan_singles.jsonl
+12-12 18:48:32 predict
+12-12 18:50:29 assemble
+ab13547 plan v5 structures 13505 | sources 4
+partition singles/shard_0.jsonl {'lines kept': 3377, 'predictions kept': 17488}
+partition singles/shard_2.jsonl {'lines kept': 3376, 'predictions kept': 17186}
+partition singles/shard_1.jsonl {'lines kept': 3376, 'predictions kept': 17414}
+partition singles/shard_3.jsonl {'lines kept': 3376, 'predictions kept': 17115}
+partition total {'lines kept': 13505, 'predictions kept': 69203}
+join total {'single': 44725, 'merged': 18658, 'structures': 13505}
+final_0.jsonl.gz {'rows': 201, 'spectra': 600, 'merged spectra': 203}
+final_1.jsonl.gz {'rows': 425, 'spectra': 1263, 'merged spectra': 412}
+final_2.jsonl.gz {'rows': 627, 'spectra': 1859, 'merged spectra': 614, 'dropped (no usable spectrum)': 1}
+final_3.jsonl.gz {'rows': 862, 'spectra': 2579, 'merged spectra': 878, 'dropped (no usable spectrum)': 1}
+final_4.jsonl.gz {'rows': 1070, 'spectra': 3221, 'merged spectra': 1115, 'dropped (no usable spectrum)': 1}
+final_5.jsonl.gz {'rows': 1270, 'spectra': 3859, 'merged spectra': 1341, 'dropped (no usable spectrum)': 1}
+final_6.jsonl.gz {'rows': 1473, 'spectra': 4469, 'merged spectra': 1575, 'dropped (no usable spectrum)': 1}
+final_7.jsonl.gz {'rows': 1692, 'spectra': 5136, 'merged spectra': 1812, 'dropped (no usable spectrum)': 2}
+final_8.jsonl.gz {'rows': 1896, 'spectra': 5759, 'merged spectra': 2020, 'dropped (no usable spectrum)': 2}
+final_9.jsonl.gz {'rows': 2086, 'spectra': 6351, 'merged spectra': 2207, 'dropped (no usable spectrum)': 2}
+final_10.jsonl.gz {'rows': 2314, 'spectra': 7048, 'merged spectra': 2462, 'dropped (no usable spectrum)': 2}
+final_11.jsonl.gz {'rows': 2522, 'spectra': 7698, 'merged spectra': 2680, 'dropped (no usable spectrum)': 2}
+final_12.jsonl.gz {'rows': 2734, 'spectra': 8314, 'merged spectra': 2909, 'dropped (no usable spectrum)': 3}
+final_13.jsonl.gz {'rows': 2958, 'spectra': 9016, 'merged spectra': 3149, 'dropped (no usable spectrum)': 3}
+final_14.jsonl.gz {'rows': 3164, 'spectra': 9642, 'merged spectra': 3344, 'dropped (no usable spectrum)': 3}
+final_15.jsonl.gz {'rows': 3400, 'spectra': 10361, 'merged spectra': 3583, 'dropped (no usable spectrum)': 4}
+final_16.jsonl.gz {'rows': 3603, 'spectra': 10973, 'merged spectra': 3799, 'dropped (no usable spectrum)': 4}
+final_17.jsonl.gz {'rows': 3799, 'spectra': 11529, 'merged spectra': 3989, 'dropped (no usable spectrum)': 5}
+final_18.jsonl.gz {'rows': 3995, 'spectra': 12097, 'merged spectra': 4136, 'dropped (no usable spectrum)': 5}
+final_19.jsonl.gz {'rows': 4234, 'spectra': 12840, 'merged spectra': 4362, 'dropped (no usable spectrum)': 5}
+final_20.jsonl.gz {'rows': 4462, 'spectra': 13535, 'merged spectra': 4580, 'dropped (no usable spectrum)': 5}
+final_21.jsonl.gz {'rows': 4666, 'spectra': 14132, 'merged spectra': 4775, 'dropped (no usable spectrum)': 5}
+final_22.jsonl.gz {'rows': 4869, 'spectra': 14751, 'merged spectra': 5000, 'dropped (no usable spectrum)': 5}
+final_23.jsonl.gz {'rows': 5075, 'spectra': 15364, 'merged spectra': 5210, 'dropped (no usable spectrum)': 5}
+final_24.jsonl.gz {'rows': 5304, 'spectra': 16062, 'merged spectra': 5449, 'dropped (no usable spectrum)': 5}
+final_25.jsonl.gz {'rows': 5502, 'spectra': 16647, 'merged spectra': 5642, 'dropped (no usable spectrum)': 5}
+final_26.jsonl.gz {'rows': 5726, 'spectra': 17308, 'merged spectra': 5875, 'dropped (no usable spectrum)': 5}
+final_27.jsonl.gz {'rows': 5931, 'spectra': 17926, 'merged spectra': 6078, 'dropped (no usable spectrum)': 6}
+final_28.jsonl.gz {'rows': 6143, 'spectra': 18566, 'merged spectra': 6292, 'dropped (no usable spectrum)': 6}
+final_29.jsonl.gz {'rows': 6343, 'spectra': 19185, 'merged spectra': 6497, 'dropped (no usable spectrum)': 6}
+final_30.jsonl.gz {'rows': 6571, 'spectra': 19855, 'merged spectra': 6738, 'dropped (no usable spectrum)': 6}
+final_31.jsonl.gz {'rows': 6775, 'spectra': 20490, 'merged spectra': 6914, 'dropped (no usable spectrum)': 7}
+final_32.jsonl.gz {'rows': 6982, 'spectra': 21143, 'merged spectra': 7136, 'dropped (no usable spectrum)': 9}
+final_33.jsonl.gz {'rows': 7214, 'spectra': 21837, 'merged spectra': 7374, 'dropped (no usable spectrum)': 9}
+final_34.jsonl.gz {'rows': 7442, 'spectra': 22506, 'merged spectra': 7597, 'dropped (no usable spectrum)': 9}
+final_35.jsonl.gz {'rows': 7683, 'spectra': 23249, 'merged spectra': 7867, 'dropped (no usable spectrum)': 9}
+final_36.jsonl.gz {'rows': 7883, 'spectra': 23835, 'merged spectra': 8063, 'dropped (no usable spectrum)': 9}
+final_37.jsonl.gz {'rows': 8096, 'spectra': 24486, 'merged spectra': 8268, 'dropped (no usable spectrum)': 10}
+final_38.jsonl.gz {'rows': 8318, 'spectra': 25148, 'merged spectra': 8497, 'dropped (no usable spectrum)': 10}
+final_39.jsonl.gz {'rows': 8515, 'spectra': 25741, 'merged spectra': 8693, 'dropped (no usable spectrum)': 10}
+final_40.jsonl.gz {'rows': 8726, 'spectra': 26382, 'merged spectra': 8902, 'dropped (no usable spectrum)': 11}
+final_41.jsonl.gz {'rows': 8932, 'spectra': 27018, 'merged spectra': 9099, 'dropped (no usable spectrum)': 12}
+final_42.jsonl.gz {'rows': 9138, 'spectra': 27626, 'merged spectra': 9302, 'dropped (no usable spectrum)': 12}
+final_43.jsonl.gz {'rows': 9359, 'spectra': 28325, 'merged spectra': 9534, 'dropped (no usable spectrum)': 12}
+final_44.jsonl.gz {'rows': 9568, 'spectra': 28950, 'merged spectra': 9754, 'dropped (no usable spectrum)': 12}
+final_45.jsonl.gz {'rows': 9775, 'spectra': 29578, 'merged spectra': 9968, 'dropped (no usable spectrum)': 12}
+final_46.jsonl.gz {'rows': 9982, 'spectra': 30221, 'merged spectra': 10193, 'dropped (no usable spectrum)': 13}
+final_47.jsonl.gz {'rows': 10194, 'spectra': 30849, 'merged spectra': 10413, 'dropped (no usable spectrum)': 16}
+final_48.jsonl.gz {'rows': 10414, 'spectra': 31518, 'merged spectra': 10632, 'dropped (no usable spectrum)': 16}
+final_49.jsonl.gz {'rows': 10614, 'spectra': 32136, 'merged spectra': 10837, 'dropped (no usable spectrum)': 16}
+final_50.jsonl.gz {'rows': 10826, 'spectra': 32771, 'merged spectra': 11051, 'dropped (no usable spectrum)': 17}
+final_51.jsonl.gz {'rows': 11012, 'spectra': 33315, 'merged spectra': 11243, 'dropped (no usable spectrum)': 17}
+final_52.jsonl.gz {'rows': 11228, 'spectra': 33964, 'merged spectra': 11427, 'dropped (no usable spectrum)': 17}
+final_53.jsonl.gz {'rows': 11429, 'spectra': 34560, 'merged spectra': 11624, 'dropped (no usable spectrum)': 17}
+final_54.jsonl.gz {'rows': 11630, 'spectra': 35165, 'merged spectra': 11797, 'dropped (no usable spectrum)': 18}
+final_55.jsonl.gz {'rows': 11814, 'spectra': 35714, 'merged spectra': 11961, 'dropped (no usable spectrum)': 19}
+final_56.jsonl.gz {'rows': 12015, 'spectra': 36307, 'merged spectra': 12147, 'dropped (no usable spectrum)': 19}
+final_57.jsonl.gz {'rows': 12219, 'spectra': 36916, 'merged spectra': 12352, 'dropped (no usable spectrum)': 19}
+final_58.jsonl.gz {'rows': 12424, 'spectra': 37528, 'merged spectra': 12543, 'dropped (no usable spectrum)': 19}
+final_59.jsonl.gz {'rows': 12655, 'spectra': 38207, 'merged spectra': 12767, 'dropped (no usable spectrum)': 19}
+final_60.jsonl.gz {'rows': 12846, 'spectra': 38777, 'merged spectra': 12979, 'dropped (no usable spectrum)': 19}
+final_61.jsonl.gz {'rows': 13046, 'spectra': 39387, 'merged spectra': 13166, 'dropped (no usable spectrum)': 19}
+final_62.jsonl.gz {'rows': 13272, 'spectra': 40063, 'merged spectra': 13394, 'dropped (no usable spectrum)': 20}
+final_63.jsonl.gz {'rows': 13485, 'spectra': 40709, 'merged spectra': 13593, 'dropped (no usable spectrum)': 20}
+done: {'rows': 13485, 'spectra': 40709, 'merged spectra': 13593, 'dropped (no usable spectrum)': 20}
+13,485 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/nb_i_701.jsonl: {'GLACIER': 13485}
+{'rows': 13485, 'sim': 13485, 'blocks': 40709, 'empty_after': 0}
+final_0.jsonl.gz {'rows': 201, 'spectra': 600, 'merged spectra': 204}
+final_1.jsonl.gz {'rows': 425, 'spectra': 1263, 'merged spectra': 419}
+final_2.jsonl.gz {'rows': 627, 'spectra': 1859, 'merged spectra': 628, 'dropped (no usable spectrum)': 1}
+final_3.jsonl.gz {'rows': 862, 'spectra': 2579, 'merged spectra': 896, 'dropped (no usable spectrum)': 1}
+final_4.jsonl.gz {'rows': 1070, 'spectra': 3221, 'merged spectra': 1115, 'dropped (no usable spectrum)': 1}
+final_5.jsonl.gz {'rows': 1270, 'spectra': 3859, 'merged spectra': 1336, 'dropped (no usable spectrum)': 1}
+final_6.jsonl.gz {'rows': 1473, 'spectra': 4469, 'merged spectra': 1570, 'dropped (no usable spectrum)': 1}
+final_7.jsonl.gz {'rows': 1692, 'spectra': 5136, 'merged spectra': 1809, 'dropped (no usable spectrum)': 2}
+final_8.jsonl.gz {'rows': 1896, 'spectra': 5759, 'merged spectra': 2011, 'dropped (no usable spectrum)': 2}
+final_9.jsonl.gz {'rows': 2086, 'spectra': 6351, 'merged spectra': 2207, 'dropped (no usable spectrum)': 2}
+final_10.jsonl.gz {'rows': 2314, 'spectra': 7048, 'merged spectra': 2458, 'dropped (no usable spectrum)': 2}
+final_11.jsonl.gz {'rows': 2522, 'spectra': 7698, 'merged spectra': 2660, 'dropped (no usable spectrum)': 2}
+final_12.jsonl.gz {'rows': 2734, 'spectra': 8314, 'merged spectra': 2885, 'dropped (no usable spectrum)': 3}
+final_13.jsonl.gz {'rows': 2958, 'spectra': 9016, 'merged spectra': 3117, 'dropped (no usable spectrum)': 3}
+final_14.jsonl.gz {'rows': 3164, 'spectra': 9642, 'merged spectra': 3311, 'dropped (no usable spectrum)': 3}
+final_15.jsonl.gz {'rows': 3400, 'spectra': 10361, 'merged spectra': 3553, 'dropped (no usable spectrum)': 4}
+final_16.jsonl.gz {'rows': 3603, 'spectra': 10973, 'merged spectra': 3766, 'dropped (no usable spectrum)': 4}
+final_17.jsonl.gz {'rows': 3799, 'spectra': 11529, 'merged spectra': 3964, 'dropped (no usable spectrum)': 5}
+final_18.jsonl.gz {'rows': 3995, 'spectra': 12097, 'merged spectra': 4126, 'dropped (no usable spectrum)': 5}
+final_19.jsonl.gz {'rows': 4234, 'spectra': 12840, 'merged spectra': 4340, 'dropped (no usable spectrum)': 5}
+final_20.jsonl.gz {'rows': 4462, 'spectra': 13535, 'merged spectra': 4550, 'dropped (no usable spectrum)': 5}
+final_21.jsonl.gz {'rows': 4666, 'spectra': 14132, 'merged spectra': 4759, 'dropped (no usable spectrum)': 5}
+final_22.jsonl.gz {'rows': 4869, 'spectra': 14751, 'merged spectra': 4974, 'dropped (no usable spectrum)': 5}
+final_23.jsonl.gz {'rows': 5075, 'spectra': 15364, 'merged spectra': 5186, 'dropped (no usable spectrum)': 5}
+final_24.jsonl.gz {'rows': 5304, 'spectra': 16062, 'merged spectra': 5427, 'dropped (no usable spectrum)': 5}
+final_25.jsonl.gz {'rows': 5502, 'spectra': 16647, 'merged spectra': 5620, 'dropped (no usable spectrum)': 5}
+final_26.jsonl.gz {'rows': 5726, 'spectra': 17308, 'merged spectra': 5852, 'dropped (no usable spectrum)': 5}
+final_27.jsonl.gz {'rows': 5931, 'spectra': 17926, 'merged spectra': 6057, 'dropped (no usable spectrum)': 6}
+final_28.jsonl.gz {'rows': 6143, 'spectra': 18566, 'merged spectra': 6270, 'dropped (no usable spectrum)': 6}
+final_29.jsonl.gz {'rows': 6343, 'spectra': 19185, 'merged spectra': 6459, 'dropped (no usable spectrum)': 6}
+final_30.jsonl.gz {'rows': 6571, 'spectra': 19855, 'merged spectra': 6690, 'dropped (no usable spectrum)': 6}
+final_31.jsonl.gz {'rows': 6775, 'spectra': 20490, 'merged spectra': 6871, 'dropped (no usable spectrum)': 7}
+final_32.jsonl.gz {'rows': 6982, 'spectra': 21143, 'merged spectra': 7095, 'dropped (no usable spectrum)': 9}
+final_33.jsonl.gz {'rows': 7214, 'spectra': 21837, 'merged spectra': 7323, 'dropped (no usable spectrum)': 9}
+final_34.jsonl.gz {'rows': 7442, 'spectra': 22506, 'merged spectra': 7548, 'dropped (no usable spectrum)': 9}
+final_35.jsonl.gz {'rows': 7683, 'spectra': 23249, 'merged spectra': 7817, 'dropped (no usable spectrum)': 9}
+final_36.jsonl.gz {'rows': 7883, 'spectra': 23835, 'merged spectra': 8023, 'dropped (no usable spectrum)': 9}
+final_37.jsonl.gz {'rows': 8096, 'spectra': 24486, 'merged spectra': 8227, 'dropped (no usable spectrum)': 10}
+final_38.jsonl.gz {'rows': 8318, 'spectra': 25148, 'merged spectra': 8458, 'dropped (no usable spectrum)': 10}
+final_39.jsonl.gz {'rows': 8515, 'spectra': 25741, 'merged spectra': 8651, 'dropped (no usable spectrum)': 10}
+final_40.jsonl.gz {'rows': 8726, 'spectra': 26382, 'merged spectra': 8871, 'dropped (no usable spectrum)': 11}
+final_41.jsonl.gz {'rows': 8932, 'spectra': 27018, 'merged spectra': 9073, 'dropped (no usable spectrum)': 12}
+final_42.jsonl.gz {'rows': 9138, 'spectra': 27626, 'merged spectra': 9284, 'dropped (no usable spectrum)': 12}
+final_43.jsonl.gz {'rows': 9359, 'spectra': 28325, 'merged spectra': 9520, 'dropped (no usable spectrum)': 12}
+final_44.jsonl.gz {'rows': 9568, 'spectra': 28950, 'merged spectra': 9747, 'dropped (no usable spectrum)': 12}
+final_45.jsonl.gz {'rows': 9775, 'spectra': 29578, 'merged spectra': 9958, 'dropped (no usable spectrum)': 12}
+final_46.jsonl.gz {'rows': 9982, 'spectra': 30221, 'merged spectra': 10172, 'dropped (no usable spectrum)': 13}
+final_47.jsonl.gz {'rows': 10194, 'spectra': 30849, 'merged spectra': 10396, 'dropped (no usable spectrum)': 16}
+final_48.jsonl.gz {'rows': 10414, 'spectra': 31518, 'merged spectra': 10615, 'dropped (no usable spectrum)': 16}
+final_49.jsonl.gz {'rows': 10614, 'spectra': 32136, 'merged spectra': 10828, 'dropped (no usable spectrum)': 16}
+final_50.jsonl.gz {'rows': 10826, 'spectra': 32771, 'merged spectra': 11035, 'dropped (no usable spectrum)': 17}
+final_51.jsonl.gz {'rows': 11012, 'spectra': 33315, 'merged spectra': 11221, 'dropped (no usable spectrum)': 17}
+final_52.jsonl.gz {'rows': 11228, 'spectra': 33964, 'merged spectra': 11414, 'dropped (no usable spectrum)': 17}
+final_53.jsonl.gz {'rows': 11429, 'spectra': 34560, 'merged spectra': 11615, 'dropped (no usable spectrum)': 17}
+final_54.jsonl.gz {'rows': 11630, 'spectra': 35165, 'merged spectra': 11792, 'dropped (no usable spectrum)': 18}
+final_55.jsonl.gz {'rows': 11814, 'spectra': 35714, 'merged spectra': 11958, 'dropped (no usable spectrum)': 19}
+final_56.jsonl.gz {'rows': 12015, 'spectra': 36307, 'merged spectra': 12146, 'dropped (no usable spectrum)': 19}
+final_57.jsonl.gz {'rows': 12219, 'spectra': 36916, 'merged spectra': 12346, 'dropped (no usable spectrum)': 19}
+final_58.jsonl.gz {'rows': 12424, 'spectra': 37528, 'merged spectra': 12549, 'dropped (no usable spectrum)': 19}
+final_59.jsonl.gz {'rows': 12655, 'spectra': 38207, 'merged spectra': 12776, 'dropped (no usable spectrum)': 19}
+final_60.jsonl.gz {'rows': 12846, 'spectra': 38777, 'merged spectra': 12987, 'dropped (no usable spectrum)': 19}
+final_61.jsonl.gz {'rows': 13046, 'spectra': 39387, 'merged spectra': 13190, 'dropped (no usable spectrum)': 19}
+final_62.jsonl.gz {'rows': 13272, 'spectra': 40063, 'merged spectra': 13411, 'dropped (no usable spectrum)': 20}
+final_63.jsonl.gz {'rows': 13485, 'spectra': 40709, 'merged spectra': 13615, 'dropped (no usable spectrum)': 20}
+done: {'rows': 13485, 'spectra': 40709, 'merged spectra': 13615, 'dropped (no usable spectrum)': 20}
+13,485 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/nb_i_702.jsonl: {'GLACIER': 13485}
+{'rows': 13485, 'sim': 13485, 'blocks': 40709, 'empty_after': 0}
+final_0.jsonl.gz {'rows': 201, 'spectra': 600, 'merged spectra': 204}
+final_1.jsonl.gz {'rows': 425, 'spectra': 1263, 'merged spectra': 412}
+final_2.jsonl.gz {'rows': 627, 'spectra': 1859, 'merged spectra': 620, 'dropped (no usable spectrum)': 1}
+final_3.jsonl.gz {'rows': 862, 'spectra': 2579, 'merged spectra': 880, 'dropped (no usable spectrum)': 1}
+final_4.jsonl.gz {'rows': 1070, 'spectra': 3221, 'merged spectra': 1119, 'dropped (no usable spectrum)': 1}
+final_5.jsonl.gz {'rows': 1270, 'spectra': 3859, 'merged spectra': 1343, 'dropped (no usable spectrum)': 1}
+final_6.jsonl.gz {'rows': 1473, 'spectra': 4469, 'merged spectra': 1562, 'dropped (no usable spectrum)': 1}
+final_7.jsonl.gz {'rows': 1692, 'spectra': 5136, 'merged spectra': 1794, 'dropped (no usable spectrum)': 2}
+final_8.jsonl.gz {'rows': 1896, 'spectra': 5759, 'merged spectra': 1995, 'dropped (no usable spectrum)': 2}
+final_9.jsonl.gz {'rows': 2086, 'spectra': 6351, 'merged spectra': 2183, 'dropped (no usable spectrum)': 2}
+final_10.jsonl.gz {'rows': 2314, 'spectra': 7048, 'merged spectra': 2435, 'dropped (no usable spectrum)': 2}
+final_11.jsonl.gz {'rows': 2522, 'spectra': 7698, 'merged spectra': 2644, 'dropped (no usable spectrum)': 2}
+final_12.jsonl.gz {'rows': 2734, 'spectra': 8314, 'merged spectra': 2879, 'dropped (no usable spectrum)': 3}
+final_13.jsonl.gz {'rows': 2958, 'spectra': 9016, 'merged spectra': 3117, 'dropped (no usable spectrum)': 3}
+final_14.jsonl.gz {'rows': 3164, 'spectra': 9642, 'merged spectra': 3304, 'dropped (no usable spectrum)': 3}
+final_15.jsonl.gz {'rows': 3400, 'spectra': 10361, 'merged spectra': 3539, 'dropped (no usable spectrum)': 4}
+final_16.jsonl.gz {'rows': 3603, 'spectra': 10973, 'merged spectra': 3751, 'dropped (no usable spectrum)': 4}
+final_17.jsonl.gz {'rows': 3799, 'spectra': 11529, 'merged spectra': 3943, 'dropped (no usable spectrum)': 5}
+final_18.jsonl.gz {'rows': 3995, 'spectra': 12097, 'merged spectra': 4097, 'dropped (no usable spectrum)': 5}
+final_19.jsonl.gz {'rows': 4234, 'spectra': 12840, 'merged spectra': 4315, 'dropped (no usable spectrum)': 5}
+final_20.jsonl.gz {'rows': 4462, 'spectra': 13535, 'merged spectra': 4535, 'dropped (no usable spectrum)': 5}
+final_21.jsonl.gz {'rows': 4666, 'spectra': 14132, 'merged spectra': 4742, 'dropped (no usable spectrum)': 5}
+final_22.jsonl.gz {'rows': 4869, 'spectra': 14751, 'merged spectra': 4952, 'dropped (no usable spectrum)': 5}
+final_23.jsonl.gz {'rows': 5075, 'spectra': 15364, 'merged spectra': 5157, 'dropped (no usable spectrum)': 5}
+final_24.jsonl.gz {'rows': 5304, 'spectra': 16062, 'merged spectra': 5398, 'dropped (no usable spectrum)': 5}
+final_25.jsonl.gz {'rows': 5502, 'spectra': 16647, 'merged spectra': 5598, 'dropped (no usable spectrum)': 5}
+final_26.jsonl.gz {'rows': 5726, 'spectra': 17308, 'merged spectra': 5826, 'dropped (no usable spectrum)': 5}
+final_27.jsonl.gz {'rows': 5931, 'spectra': 17926, 'merged spectra': 6032, 'dropped (no usable spectrum)': 6}
+final_28.jsonl.gz {'rows': 6143, 'spectra': 18566, 'merged spectra': 6239, 'dropped (no usable spectrum)': 6}
+final_29.jsonl.gz {'rows': 6343, 'spectra': 19185, 'merged spectra': 6433, 'dropped (no usable spectrum)': 6}
+final_30.jsonl.gz {'rows': 6571, 'spectra': 19855, 'merged spectra': 6669, 'dropped (no usable spectrum)': 6}
+final_31.jsonl.gz {'rows': 6775, 'spectra': 20490, 'merged spectra': 6843, 'dropped (no usable spectrum)': 7}
+final_32.jsonl.gz {'rows': 6982, 'spectra': 21143, 'merged spectra': 7064, 'dropped (no usable spectrum)': 9}
+final_33.jsonl.gz {'rows': 7214, 'spectra': 21837, 'merged spectra': 7298, 'dropped (no usable spectrum)': 9}
+final_34.jsonl.gz {'rows': 7442, 'spectra': 22506, 'merged spectra': 7526, 'dropped (no usable spectrum)': 9}
+final_35.jsonl.gz {'rows': 7683, 'spectra': 23249, 'merged spectra': 7800, 'dropped (no usable spectrum)': 9}
+final_36.jsonl.gz {'rows': 7883, 'spectra': 23835, 'merged spectra': 8009, 'dropped (no usable spectrum)': 9}
+final_37.jsonl.gz {'rows': 8096, 'spectra': 24486, 'merged spectra': 8213, 'dropped (no usable spectrum)': 10}
+final_38.jsonl.gz {'rows': 8318, 'spectra': 25148, 'merged spectra': 8449, 'dropped (no usable spectrum)': 10}
+final_39.jsonl.gz {'rows': 8515, 'spectra': 25741, 'merged spectra': 8635, 'dropped (no usable spectrum)': 10}
+final_40.jsonl.gz {'rows': 8726, 'spectra': 26382, 'merged spectra': 8844, 'dropped (no usable spectrum)': 11}
+final_41.jsonl.gz {'rows': 8932, 'spectra': 27018, 'merged spectra': 9038, 'dropped (no usable spectrum)': 12}
+final_42.jsonl.gz {'rows': 9138, 'spectra': 27626, 'merged spectra': 9236, 'dropped (no usable spectrum)': 12}
+final_43.jsonl.gz {'rows': 9359, 'spectra': 28325, 'merged spectra': 9475, 'dropped (no usable spectrum)': 12}
+final_44.jsonl.gz {'rows': 9568, 'spectra': 28950, 'merged spectra': 9699, 'dropped (no usable spectrum)': 12}
+final_45.jsonl.gz {'rows': 9775, 'spectra': 29578, 'merged spectra': 9905, 'dropped (no usable spectrum)': 12}
+final_46.jsonl.gz {'rows': 9982, 'spectra': 30221, 'merged spectra': 10115, 'dropped (no usable spectrum)': 13}
+final_47.jsonl.gz {'rows': 10194, 'spectra': 30849, 'merged spectra': 10350, 'dropped (no usable spectrum)': 16}
+final_48.jsonl.gz {'rows': 10414, 'spectra': 31518, 'merged spectra': 10554, 'dropped (no usable spectrum)': 16}
+final_49.jsonl.gz {'rows': 10614, 'spectra': 32136, 'merged spectra': 10766, 'dropped (no usable spectrum)': 16}
+final_50.jsonl.gz {'rows': 10826, 'spectra': 32771, 'merged spectra': 10972, 'dropped (no usable spectrum)': 17}
+final_51.jsonl.gz {'rows': 11012, 'spectra': 33315, 'merged spectra': 11160, 'dropped (no usable spectrum)': 17}
+final_52.jsonl.gz {'rows': 11228, 'spectra': 33964, 'merged spectra': 11350, 'dropped (no usable spectrum)': 17}
+final_53.jsonl.gz {'rows': 11429, 'spectra': 34560, 'merged spectra': 11547, 'dropped (no usable spectrum)': 17}
+final_54.jsonl.gz {'rows': 11630, 'spectra': 35165, 'merged spectra': 11728, 'dropped (no usable spectrum)': 18}
+final_55.jsonl.gz {'rows': 11814, 'spectra': 35714, 'merged spectra': 11914, 'dropped (no usable spectrum)': 19}
+final_56.jsonl.gz {'rows': 12015, 'spectra': 36307, 'merged spectra': 12106, 'dropped (no usable spectrum)': 19}
+final_57.jsonl.gz {'rows': 12219, 'spectra': 36916, 'merged spectra': 12310, 'dropped (no usable spectrum)': 19}
+final_58.jsonl.gz {'rows': 12424, 'spectra': 37528, 'merged spectra': 12511, 'dropped (no usable spectrum)': 19}
+final_59.jsonl.gz {'rows': 12655, 'spectra': 38207, 'merged spectra': 12744, 'dropped (no usable spectrum)': 19}
+final_60.jsonl.gz {'rows': 12846, 'spectra': 38777, 'merged spectra': 12950, 'dropped (no usable spectrum)': 19}
+final_61.jsonl.gz {'rows': 13046, 'spectra': 39387, 'merged spectra': 13137, 'dropped (no usable spectrum)': 19}
+final_62.jsonl.gz {'rows': 13272, 'spectra': 40063, 'merged spectra': 13361, 'dropped (no usable spectrum)': 20}
+final_63.jsonl.gz {'rows': 13485, 'spectra': 40709, 'merged spectra': 13559, 'dropped (no usable spectrum)': 20}
+done: {'rows': 13485, 'spectra': 40709, 'merged spectra': 13559, 'dropped (no usable spectrum)': 20}
+13,485 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/nb_i_703.jsonl: {'GLACIER': 13485}
+{'rows': 13485, 'sim': 13485, 'blocks': 40709, 'empty_after': 0}
+   13485 /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/nb_nt_701.jsonl
+   13485 /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/nb_nt_702.jsonl
+   13485 /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/nb_nt_703.jsonl
+   40455 total
+12-12 18:51:06 3-2 DONE

@@ -1,0 +1,14 @@
+11-17 14:49:41 heavy cut 0.30 + instrument line
+1,210,469 rows, 0.377 above 500 Da, keep fraction 0.708 -> 1,077,481 rows, 0.300 above 500 Da
+1,077,481 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix5/npex_i30.jsonl: {'GLACIER': 1077481}
+389,594 rows, 0.320 above 500 Da, keep fraction 0.912 -> 378,640 rows, 0.300 above 500 Da
+378,640 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix5/coconut_i30.jsonl: {'GLACIER': 378640}
+930,591 rows, 0.608 above 500 Da, keep fraction 0.276 -> 520,294 rows, 0.299 above 500 Da
+520,294 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix5/ext2m_i30.jsonl: {'GLACIER': 520294}
+868,824 rows, 0.547 above 500 Da, keep fraction 0.355 -> 562,032 rows, 0.300 above 500 Da
+562,032 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix5/ext3m_i30.jsonl: {'GLACIER': 562032}
+11-17 14:52:45 formula-first
+3,181,414 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix5/ff30.jsonl (1,591,683 formula-first, 0 dropped)
+3181414 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix5/train30.jsonl (canonical share 0.500, dropped 0)
+11-17 15:15:48 rows 3181414 | merged-spectrum rows 2029945 | 80 eV blocks 577033 | steps at bs 24 132558
+11-17 15:15:48 all done

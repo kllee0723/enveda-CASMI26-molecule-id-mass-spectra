@@ -1,0 +1,15 @@
+{
+ "dummy/R-group": 100,
+ "ok": 5871,
+ "no carbon": 7,
+ "no inchikey": 4,
+ "isotope": 18,
+ "standardised_chebi": 2888,
+ "standardised_lmsd": 2983,
+ "unique": 5203,
+ "new_vs_coconut": 2977,
+ "new_chebi": 1438,
+ "new_lmsd": 1539,
+ "rdkit": "2026.03.3",
+ "seconds": 2
+}

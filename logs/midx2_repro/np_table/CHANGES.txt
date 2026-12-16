@@ -1,0 +1,59 @@
+build_np.py — changes made to the published script
+===================================================
+
+src/build_np.py is a byte-identical copy of
+kaggle_input/datasets/dmitriigluzdov/casmi26-natural-product-knowledge-table/build_np.py
+(md5 f35196f025795c45a818c9219c28ca76).
+
+No code changes were necessary.  All inputs are command-line arguments:
+
+  python src/build_np.py <lotus_csv_gz> <npatlas_tsv> <pool_meta.parquet> \
+      <folds_structures.parquet> <pop_tmp_dir> <out_dir> 4
+
+Adaptations are therefore limited to the invocation:
+
+1. Input paths (all read-only, passed as argv):
+   - LOTUS:   /media/.../casmi/external/lotus/260413_frozen_metadata.csv.gz
+   - NPAtlas: /media/.../casmi/midx2_repro/fr3to25/raw/NPAtlas_download.tsv
+   - pool:    /media/.../casmi/midx2_repro/v2pool/work/pool_meta.parquet (our rebuild)
+   - folds:   raw/folds_structures.parquet (built by src/build_folds.py from
+              /home/ri/Dev/CASMI/data/train.parquet)
+   - pop_tmp: raw/pop_tmp (arrays built by src/build_cid_arrays.py)
+   - out:     out/
+2. processes = 4 (per task rules; the script defaults to min(32, BRIDGE_JOBS)).
+3. The optional 8th argument (retained_knowledge.parquet) is deliberately NOT
+   passed, so the PubChem columns are built from fresh public counts instead of
+   being copied from the original table.
+
+The script additionally writes out/natural_products.csv and
+out/lotus_structure_genus.parquet/.csv; those extra outputs are not part of the
+deliverable comparison.
+
+Memory note: the unmodified script peaks at 13.7 GB RSS because of one
+np.isin over the full 200 M-row CID array.  A runtime-only shim
+(src/lowmem/sitecustomize.py, activated with PYTHONPATH, not imported by the
+script) chunks that call.  The shim changes no output: both runs produced
+byte-identical natural_products.parquet/CSV/SUMMARY/lotus_structure_genus files
+(sha256 832390eb..., eb53fdbe..., 50295300..., fdf7b888...).  The reported run
+used the shim and peaked at 8.18 GB.
+
+
+Helper scripts (no published generator existed)
+===============================================
+
+- src/build_cid_arrays.py builds cid_ik14/cid_sid/cid_pmid/cid_patent from the
+  three permitted PubChem files plus the pre-existing CID-SID.gz.
+  cid_pmid counts distinct PubChem literature IDs (pclid), because CID-PMID.gz
+  has been retired; see REPORT.md section 7.
+- src/build_tier_map.py reconstructs the raw-ik14 -> tier-row join for the
+  rebuilt tier by matching final mass-sorted tier rows back to the intermediate
+  (cid, mass, flat smiles) bins.  The published tier has no generator either;
+  this reproduces pc_ik14 = cid_ik14[pc_cid] semantics (verified on the original
+  tier: 105,872,344/105,873,462 non-zero rows equal, 99.999%).
+- src/build_candidate_joins.py is a re-implementation from TECHNICAL_NOTES.md /
+  JOIN_NOTES.json.  Its CLI is
+    <natural_products.parquet> <pool_meta.parquet> <tier_map.npz>
+    <pubchemlite_meta.pkl> <out.parquet>
+  (earlier draft took the tier build directory and cid_ik14.npy directly).
+- src/compare.py, src/extra_stats.py, src/record_downloads.py: comparison and
+  provenance helpers.

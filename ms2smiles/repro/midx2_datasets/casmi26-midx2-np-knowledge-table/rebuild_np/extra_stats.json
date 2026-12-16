@@ -1,0 +1,103 @@
+{
+ "pubchem_cid": {
+  "exact": 153028,
+  "orig_zero": 2853,
+  "new_zero": 2851,
+  "median_ratio_new_over_old_nonzero": 1.0,
+  "share_new_gt_old": 0.003832064638486919,
+  "share_new_lt_old": 0.0022472785846041933,
+  "sum_old": 10360204386932,
+  "sum_new": 10371287881353,
+  "log1p_abs_gt_0.1": 751,
+  "log1p_abs_gt_0.5": 506,
+  "pearson": 0.9975718021511083
+ },
+ "pubchem_substances": {
+  "exact": 117605,
+  "orig_zero": 2853,
+  "new_zero": 2851,
+  "median_ratio_new_over_old_nonzero": 1.0,
+  "share_new_gt_old": 0.23539268920007275,
+  "share_new_lt_old": 0.0007599179028863891,
+  "sum_old": 24122760,
+  "sum_new": 24453848,
+  "log1p_abs_gt_0.1": 4859,
+  "log1p_abs_gt_0.5": 5,
+  "pearson": 0.9999915379596014
+ },
+ "pubmed_articles": {
+  "exact": 7390,
+  "orig_zero": 94781,
+  "new_zero": 4900,
+  "median_ratio_new_over_old_nonzero": 3.0,
+  "share_new_gt_old": 0.9413434309319062,
+  "share_new_lt_old": 0.010658335714842431,
+  "sum_old": 19625210,
+  "sum_new": 35419668,
+  "log1p_abs_gt_0.1": 145993,
+  "log1p_abs_gt_0.5": 132885,
+  "pearson": 0.7557672639759851
+ },
+ "patents": {
+  "exact": 138777,
+  "orig_zero": 100531,
+  "new_zero": 100409,
+  "median_ratio_new_over_old_nonzero": 1.0,
+  "share_new_gt_old": 0.09841911096100388,
+  "share_new_lt_old": 0.00022083084357382246,
+  "sum_old": 280609969,
+  "sum_new": 282335632,
+  "log1p_abs_gt_0.1": 1734,
+  "log1p_abs_gt_0.5": 171,
+  "pearson": 0.9999377858126915
+ },
+ "examples": {
+  "RYYVLZVUVIJVGH": {
+   "orig": {
+    "pubchem_cid": 2519,
+    "pubchem_substances": 2966,
+    "pubmed_articles": 33846,
+    "patents": 30792
+   },
+   "new": {
+    "pubchem_cid": 2519,
+    "pubchem_substances": 3003,
+    "pubmed_articles": 73748,
+    "patents": 31202
+   }
+  },
+  "MXXWOMGUGJBKIW": {
+   "orig": {
+    "pubchem_cid": 638024,
+    "pubchem_substances": 739,
+    "pubmed_articles": 1201,
+    "patents": 29285
+   },
+   "new": {
+    "pubchem_cid": 638024,
+    "pubchem_substances": 748,
+    "pubmed_articles": 3112,
+    "patents": 29750
+   }
+  },
+  "REFJWTPEDVJJIY": {
+   "orig": {
+    "pubchem_cid": 5280343,
+    "pubchem_substances": 1650,
+    "pubmed_articles": 18205,
+    "patents": 103174
+   },
+   "new": {
+    "pubchem_cid": 5280343,
+    "pubchem_substances": 1662,
+    "pubmed_articles": 50578,
+    "patents": 104646
+   }
+  }
+ },
+ "pool_flag_original_pool": {
+  "orig_true": 151115,
+  "rebuilt_true": 151115,
+  "rows_changed": 0
+ }
+}

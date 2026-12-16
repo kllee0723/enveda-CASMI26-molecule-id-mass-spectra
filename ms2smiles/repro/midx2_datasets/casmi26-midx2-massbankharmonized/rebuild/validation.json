@@ -1,0 +1,11 @@
+{
+  "all_rows_columns_peaks_exact": true,
+  "row_order_and_types_match": true,
+  "target_unchanged": true,
+  "independent_build_given_nonexistent_target": true,
+  "independent_output_sha256": "6bb22c8bde46464dcaeb8e5d351f74d453549ecd0e251ea36770da7309f7c752",
+  "independent_matches_compared_build_bytes": true,
+  "download_watchdog_terminated_successfully": true,
+  "peak_rss_kib_compared_build": 2241744,
+  "peak_rss_kib_independent_build": 1276772
+}

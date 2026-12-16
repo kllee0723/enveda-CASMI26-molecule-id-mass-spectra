@@ -1,0 +1,18 @@
+11-25 21:19:13 1 real draws v4y (seed 32) / v4z (seed 33)
+train: 257,932 rows, ~62 peaks per example
+train: 257,935 rows, ~62 peaks per example
+11-25 21:19:37 2 instrument line + 80 eV blocks + rule 13 / exclude_ab_v1
+257,932 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/redraw/real_v4y.jsonl: {'timsTOF': 150654, 'Orbitrap': 72532, 'QTOF': 23689, 'unknown': 8462, 'triple quadrupole': 1702, 'ion trap': 870, 'other': 23}
+257,935 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/redraw/real_v4z.jsonl: {'timsTOF': 150654, 'Orbitrap': 72532, 'QTOF': 23692, 'unknown': 8462, 'triple quadrupole': 1702, 'ion trap': 870, 'other': 23}
+80 eV blocks available 232,745
+80 eV blocks available 232,745
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/redraw/real_v4y.jsonl {'rows': 257932, 'eligible': 43492, 'rows with an added 80 eV block': 41113, 'eligible, no CE-fill spectrum': 2379}
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/redraw/real_v4z.jsonl {'rows': 257935, 'eligible': 43492, 'rows with an added 80 eV block': 41113, 'eligible, no CE-fill spectrum': 2379}
+v4y rows 247931 | dropped 10001 | peaks > precursor + 2 Da removed 0
+v4z rows 247935 | dropped 10000 | peaks > precursor + 2 Da removed 0
+11-25 21:21:37 3 splice (v4x / v4y / v4z)
+real draws ['v4x', 'v4y', 'v4z']
+{'sim re-drawn': 135222, 'sim same spectra': 201503, 'real same spectra': 77416, 'real re-drawn': 58152, 'real kept (no new draw)': 8423}
+11-25 21:22:29 4 rule 15
+OK redraw.jsonl (rows / structures): structures 443,019 | A/B molecules 0 | exclude_ab_v1 hits 0 | C molecules kept 199 / 400 | C neighbours kept 6,766 / 29,766
+11-25 21:22:41 all done

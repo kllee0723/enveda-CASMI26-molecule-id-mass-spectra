@@ -1,0 +1,234 @@
+{
+  "pc": {
+    "np_bits": {
+      "coconut": {
+        "added": 0,
+        "removed": 2
+      },
+      "lotus": {
+        "added": 0,
+        "removed": 1
+      },
+      "npatlas": {
+        "added": 0,
+        "removed": 0
+      }
+    },
+    "source_bits": {
+      "spectral_library": {
+        "added": 364609,
+        "removed": 465
+      },
+      "metabolite_pathway": {
+        "added": 75,
+        "removed": 0
+      },
+      "natural_product": {
+        "added": 0,
+        "removed": 0
+      },
+      "chebi": {
+        "added": 0,
+        "removed": 0
+      },
+      "lipidmaps": {
+        "added": 0,
+        "removed": 0
+      },
+      "drug": {
+        "added": 0,
+        "removed": 0
+      },
+      "food": {
+        "added": 0,
+        "removed": 0
+      },
+      "toxicology": {
+        "added": 0,
+        "removed": 0
+      },
+      "chemical_vendor": {
+        "added": 17387,
+        "removed": 1295
+      },
+      "wikidata": {
+        "added": 0,
+        "removed": 0
+      }
+    },
+    "counts": {
+      "lsid": {
+        "increased_rows": 3129039,
+        "decreased_rows": 148218
+      },
+      "lpmid": {
+        "increased_rows": 1176056,
+        "decreased_rows": 981343
+      },
+      "lsynonyms": {
+        "increased_rows": 3715044,
+        "decreased_rows": 514888
+      },
+      "lotus_refs": {
+        "increased_rows": 0,
+        "decreased_rows": 1
+      }
+    },
+    "base_cid_official_key_agreement": {
+      "equal_rows": 105874371,
+      "rows": 105875489,
+      "fraction": 0.999989440426575,
+      "example_changed_rows": [
+        215964,
+        442211,
+        483189,
+        679018,
+        741975,
+        1259665,
+        1404442,
+        1458165,
+        2616859,
+        2677517,
+        3095105,
+        3173324,
+        3173325,
+        3210684,
+        3660421,
+        3660480,
+        3893331,
+        4045660,
+        4211130,
+        4271553
+      ]
+    }
+  },
+  "pool": {
+    "np_bits": {
+      "coconut": {
+        "added": 0,
+        "removed": 0
+      },
+      "lotus": {
+        "added": 0,
+        "removed": 0
+      },
+      "npatlas": {
+        "added": 0,
+        "removed": 0
+      }
+    },
+    "source_bits": {
+      "spectral_library": {
+        "added": 205907,
+        "removed": 44
+      },
+      "metabolite_pathway": {
+        "added": 7,
+        "removed": 0
+      },
+      "natural_product": {
+        "added": 0,
+        "removed": 0
+      },
+      "chebi": {
+        "added": 0,
+        "removed": 0
+      },
+      "lipidmaps": {
+        "added": 0,
+        "removed": 0
+      },
+      "drug": {
+        "added": 0,
+        "removed": 0
+      },
+      "food": {
+        "added": 0,
+        "removed": 0
+      },
+      "toxicology": {
+        "added": 0,
+        "removed": 0
+      },
+      "chemical_vendor": {
+        "added": 584,
+        "removed": 5
+      },
+      "wikidata": {
+        "added": 0,
+        "removed": 0
+      }
+    },
+    "counts": {
+      "lsid": {
+        "increased_rows": 289377,
+        "decreased_rows": 1232
+      },
+      "lpmid": {
+        "increased_rows": 158768,
+        "decreased_rows": 28361
+      },
+      "lsynonyms": {
+        "increased_rows": 288455,
+        "decreased_rows": 7432
+      },
+      "lotus_refs": {
+        "increased_rows": 0,
+        "decreased_rows": 0
+      }
+    }
+  },
+  "source_group_table": {
+    "added": [
+      [
+        "Anant ",
+        "chemical_vendor"
+      ],
+      [
+        "CHIRALEN",
+        "chemical_vendor"
+      ],
+      [
+        "Chirial Biomaterial Co., Ltd.",
+        "chemical_vendor"
+      ],
+      [
+        "EuroAsia RND",
+        "chemical_vendor"
+      ],
+      [
+        "KiloBio",
+        "chemical_vendor"
+      ],
+      [
+        "Molekula Group",
+        "chemical_vendor"
+      ],
+      [
+        "PEGLink Bio",
+        "chemical_vendor"
+      ],
+      [
+        "PerformChem",
+        "chemical_vendor"
+      ]
+    ],
+    "removed": [
+      [
+        "Chirial Bio-material Co., Ltd.",
+        "chemical_vendor"
+      ],
+      [
+        "Kilo Biotech",
+        "chemical_vendor"
+      ]
+    ]
+  },
+  "target_csv_vs_target_array_mismatches": {
+    "np_coconut": 0,
+    "np_lotus": 0,
+    "np_npatlas": 0,
+    "log1p_substances": 0,
+    "log1p_pubmed": 0
+  }
+}

@@ -1,0 +1,27 @@
+layer 1: rows 1802622 -> 1710098 | non-enveda 985683 -> 893159
+dropped by layer 1, per library: {'riken': 37577, 'spectraverse': 15358, 'pluskal_ms2': 12447, 'gnps': 12356, 'mona': 5487, 'msdial': 4919, 'massbank': 4220, 'drug_plus': 160}
+
+threshold grid on the decoy sample (layer-1 sources only): true pass / decoy pass / decoy:true
+-- 10 ppm sets (n=11100)
+  ex>=0.5 nex>=3: 0.693 / 0.058 / 0.08   nex>=4: 0.651 / 0.049 / 0.08   nex>=5: 0.615 / 0.042 / 0.07   nex>=6: 0.581 / 0.037 / 0.06
+  ex>=0.6 nex>=3: 0.653 / 0.037 / 0.06   nex>=4: 0.613 / 0.030 / 0.05   nex>=5: 0.579 / 0.024 / 0.04   nex>=6: 0.548 / 0.020 / 0.04
+  ex>=0.7 nex>=3: 0.591 / 0.023 / 0.04   nex>=4: 0.555 / 0.018 / 0.03   nex>=5: 0.524 / 0.014 / 0.03   nex>=6: 0.495 / 0.011 / 0.02
+  ex>=0.8 nex>=3: 0.508 / 0.013 / 0.03   nex>=4: 0.476 / 0.010 / 0.02   nex>=5: 0.448 / 0.007 / 0.02   nex>=6: 0.423 / 0.005 / 0.01
+-- 50 ppm sets (n=3600)
+  ex>=0.5 nex>=3: 0.777 / 0.095 / 0.12   nex>=4: 0.721 / 0.078 / 0.11   nex>=5: 0.676 / 0.067 / 0.10   nex>=6: 0.627 / 0.061 / 0.10
+  ex>=0.6 nex>=3: 0.755 / 0.064 / 0.08   nex>=4: 0.703 / 0.050 / 0.07   nex>=5: 0.659 / 0.040 / 0.06   nex>=6: 0.611 / 0.036 / 0.06
+  ex>=0.7 nex>=3: 0.714 / 0.043 / 0.06   nex>=4: 0.663 / 0.033 / 0.05   nex>=5: 0.622 / 0.025 / 0.04   nex>=6: 0.576 / 0.021 / 0.04
+  ex>=0.8 nex>=3: 0.662 / 0.027 / 0.04   nex>=4: 0.614 / 0.021 / 0.03   nex>=5: 0.574 / 0.016 / 0.03   nex>=6: 0.531 / 0.013 / 0.02
+-- [M+Na]+ only
+  ex>=0.6 nex>=3: 0.445 / 0.046
+  ex>=0.7 nex>=3: 0.367 / 0.032
+  ex>=0.6 nex>=5: 0.391 / 0.028
+
+final counts on all labels (layer 1 + per-spectrum + eval molecules out + cap 8 per structure x adduct)
+ex>=0.6 nex>=3: pass 1445895 keep 1281626 (252443 molecules) | non-enveda keep 525167 (78785 molecules) | 50 ppm rows 35525 | m/z >500: 66006  <235: 43650
+ex>=0.6 nex>=4: pass 1394347 keep 1243103 (251132 molecules) | non-enveda keep 500470 (78045 molecules) | 50 ppm rows 33363 | m/z >500: 63744  <235: 40340
+ex>=0.7 nex>=3: pass 1391200 keep 1237187 (248660 molecules) | non-enveda keep 507429 (76778 molecules) | 50 ppm rows 34465 | m/z >500: 61492  <235: 42455
+ex>=0.7 nex>=4: pass 1342384 keep 1200670 (247365 molecules) | non-enveda keep 483725 (76050 molecules) | 50 ppm rows 32329 | m/z >500: 59386  <235: 39232
+ex>=0.6 nex>=5: pass 1341048 keep 1202644 (249686 molecules) | non-enveda keep 476178 (77248 molecules) | 50 ppm rows 31483 | m/z >500: 61620  <235: 37322
+
+rows lost to the cap of 8: 164269 | by library: {'gnps': 50143, 'pluskal_ms2': 41132, 'massbank': 27047, 'mona': 20784, 'riken': 13315}

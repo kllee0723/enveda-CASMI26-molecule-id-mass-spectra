@@ -1,0 +1,11 @@
+[build-system]
+requires = ["maturin>=1.4,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "magma_fast"
+requires-python = ">=3.9"
+dynamic = ["version"]
+
+[tool.maturin]
+module-name = "magma_fast"

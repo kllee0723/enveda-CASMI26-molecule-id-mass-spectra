@@ -1,0 +1,4 @@
+11-11 06:30:05 e2e train: 1889848 rows
+11-11 10:49:45 final eval /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/v13g_mix3/out/v0-20261111-063013/checkpoint-78744
+11-11 10:55:59 mix3 final [eval v3]: plain 64 MRR 0.3486 (tims 0.3374 np 0.3113 npex 0.6294) | canonical 32 MRR 0.3605 (tims 0.3718 np 0.2917 npex 0.6912) | plain 32 + canonical 32 MRR 0.3875 (tims 0.4038 np 0.3136 npex 0.7175)
+11-11 10:55:59 chain3 all done

@@ -1,0 +1,340 @@
+{
+ "own2": {
+  "id": "wuliaokaola/casmi26-e2e-r18r-r5m4pgfc-own2",
+  "kernel_sources": [
+   "wuliaokaola/casmi26-vllm-wheels"
+  ],
+  "datasets": [
+   {
+    "ref": "wuliaokaola/casmi26-midx2-v4g",
+    "ver": 5,
+    "updated": "2026-12-13 00:27:14.650000",
+    "public": true,
+    "size": 4384689732
+   },
+   {
+    "ref": "wuliaokaola/casmi26-pubchem-popularity-prior",
+    "ver": 1,
+    "updated": "2026-12-12 20:17:28.547000",
+    "public": true,
+    "size": 43851534004
+   },
+   {
+    "ref": "wuliaokaola/casmi26-rdkit-2026-3-3-wheel",
+    "ver": 1,
+    "updated": "2026-12-12 23:21:32.943000",
+    "public": false,
+    "size": 147227791
+   },
+   {
+    "ref": "wuliaokaola/casmi26-midx2-massbankharmonized",
+    "ver": 1,
+    "updated": "2026-12-12 00:20:22.750000",
+    "public": true,
+    "size": 36687436
+   },
+   {
+    "ref": "wuliaokaola/casmi26-e2e-cont2prod-08b",
+    "ver": 1,
+    "updated": "2026-12-12 15:12:04.383000",
+    "public": false,
+    "size": 1879881697
+   },
+   {
+    "ref": "wuliaokaola/casmi26-e2e-dreams08b-r5lprod",
+    "ver": 1,
+    "updated": "2026-12-10 12:35:13.057000",
+    "public": false,
+    "size": 2211923622
+   },
+   {
+    "ref": "wuliaokaola/casmi26-e2e-mix4",
+    "ver": 1,
+    "updated": "2026-11-13 00:00:42.907000",
+    "public": false,
+    "size": 1877758368
+   },
+   {
+    "ref": "wuliaokaola/casmi26-e2e-mix5",
+    "ver": 1,
+    "updated": "2026-11-17 22:53:40.590000",
+    "public": false,
+    "size": 1878117505
+   },
+   {
+    "ref": "wuliaokaola/casmi26-fp-libsearch",
+    "ver": 3,
+    "updated": "2026-10-27 12:56:41.687000",
+    "public": false,
+    "size": 1151200916
+   },
+   {
+    "ref": "wuliaokaola/casmi26-fpnet-prodreal",
+    "ver": 2,
+    "updated": "2026-11-26 10:25:13.507000",
+    "public": false,
+    "size": 292180405
+   },
+   {
+    "ref": "wuliaokaola/casmi26-fpnet-rank",
+    "ver": 2,
+    "updated": "2026-11-20 19:04:15.303000",
+    "public": false,
+    "size": 476981155
+   },
+   {
+    "ref": "wuliaokaola/casmi26-pubchem-formula-count",
+    "ver": 1,
+    "updated": "2026-11-17 14:17:20.363000",
+    "public": false,
+    "size": 15888129
+   },
+   {
+    "ref": "wuliaokaola/casmi26-tt-assets",
+    "ver": 9,
+    "updated": "2026-11-08 04:13:43.173000",
+    "public": false,
+    "size": 212458047
+   },
+   {
+    "ref": "wuliaokaola/casmi26-tt-glc",
+    "ver": 2,
+    "updated": "2026-11-13 16:37:44.140000",
+    "public": false,
+    "size": 58693715
+   },
+   {
+    "ref": "wuliaokaola/casmi26-e2e-mix4prod",
+    "ver": 1,
+    "updated": "2026-12-10 22:03:52.193000",
+    "public": false,
+    "size": 1854245955
+   },
+   {
+    "ref": "wuliaokaola/casmi26-midx2-extlib-gnps-full",
+    "ver": 2,
+    "updated": "2026-12-12 00:59:34.670000",
+    "public": false,
+    "size": 32654179
+   },
+   {
+    "ref": "wuliaokaola/casmi26-vllm-compile-cache",
+    "ver": 2,
+    "updated": "2026-12-11 04:12:33.003000",
+    "public": false,
+    "size": 285738442
+   },
+   {
+    "ref": "wuliaokaola/casmi26-midx2-glacier",
+    "ver": 1,
+    "updated": "2026-12-12 00:22:14.393000",
+    "public": true,
+    "size": 56266677
+   }
+  ]
+ },
+ "ownnmr9": {
+  "id": "wuliaokaola/casmi26-fusion-midx2-ownnmr9",
+  "kernel_sources": [
+   "wuliaokaola/casmi26-vllm-wheels"
+  ],
+  "datasets": [
+   {
+    "ref": "wuliaokaola/casmi26-midx2-massbankharmonized",
+    "ver": 1,
+    "updated": "2026-12-12 00:20:22.750000",
+    "public": true,
+    "size": 36687436
+   },
+   {
+    "ref": "wuliaokaola/casmi26-midx2-spectrum-model-v1",
+    "ver": 1,
+    "updated": "2026-12-12 00:21:18.327000",
+    "public": true,
+    "size": 11080449
+   },
+   {
+    "ref": "wuliaokaola/casmi26-midx2-extlib-gnps-full",
+    "ver": 2,
+    "updated": "2026-12-12 00:59:34.670000",
+    "public": false,
+    "size": 32654179
+   },
+   {
+    "ref": "wuliaokaola/casmi26-midx2-fold-safe-fpnet",
+    "ver": 3,
+    "updated": "2026-12-12 06:47:12.473000",
+    "public": true,
+    "size": 184360064
+   },
+   {
+    "ref": "wuliaokaola/casmi26-midx2-np-knowledge-table",
+    "ver": 3,
+    "updated": "2026-12-12 06:17:20.680000",
+    "public": true,
+    "size": 24427841
+   },
+   {
+    "ref": "wuliaokaola/casmi26-pubchem-popularity-prior",
+    "ver": 1,
+    "updated": "2026-12-12 20:17:28.547000",
+    "public": true,
+    "size": 43851534004
+   },
+   {
+    "ref": "wuliaokaola/casmi26-midx2-v4g",
+    "ver": 5,
+    "updated": "2026-12-13 00:27:14.650000",
+    "public": true,
+    "size": 4384689732
+   },
+   {
+    "ref": "wuliaokaola/casmi26-e2e-cont2-08b",
+    "ver": 1,
+    "updated": "2026-11-26 07:22:12.343000",
+    "public": false,
+    "size": 1879338436
+   },
+   {
+    "ref": "wuliaokaola/casmi26-e2e-dreams12v10",
+    "ver": 1,
+    "updated": "2026-11-20 17:19:04.453000",
+    "public": false,
+    "size": 1310735910
+   },
+   {
+    "ref": "wuliaokaola/casmi26-e2e-mix4",
+    "ver": 1,
+    "updated": "2026-11-13 00:00:42.907000",
+    "public": false,
+    "size": 1877758368
+   },
+   {
+    "ref": "wuliaokaola/casmi26-e2e-mix5",
+    "ver": 1,
+    "updated": "2026-11-17 22:53:40.590000",
+    "public": false,
+    "size": 1878117505
+   },
+   {
+    "ref": "wuliaokaola/casmi26-fp-libsearch",
+    "ver": 3,
+    "updated": "2026-10-27 12:56:41.687000",
+    "public": false,
+    "size": 1151200916
+   },
+   {
+    "ref": "wuliaokaola/casmi26-fpnet-prodreal",
+    "ver": 2,
+    "updated": "2026-11-26 10:25:13.507000",
+    "public": false,
+    "size": 292180405
+   },
+   {
+    "ref": "wuliaokaola/casmi26-fpnet-rank",
+    "ver": 2,
+    "updated": "2026-11-20 19:04:15.303000",
+    "public": false,
+    "size": 476981155
+   },
+   {
+    "ref": "wuliaokaola/casmi26-pubchem-formula-count",
+    "ver": 1,
+    "updated": "2026-11-17 14:17:20.363000",
+    "public": false,
+    "size": 15888129
+   },
+   {
+    "ref": "wuliaokaola/casmi26-tt-assets",
+    "ver": 9,
+    "updated": "2026-11-08 04:13:43.173000",
+    "public": false,
+    "size": 212458047
+   },
+   {
+    "ref": "wuliaokaola/casmi26-tt-glc",
+    "ver": 2,
+    "updated": "2026-11-13 16:37:44.140000",
+    "public": false,
+    "size": 58693715
+   },
+   {
+    "ref": "wuliaokaola/casmi26-vllm-compile-cache",
+    "ver": 2,
+    "updated": "2026-12-11 04:12:33.003000",
+    "public": false,
+    "size": 285738442
+   },
+   {
+    "ref": "wuliaokaola/casmi26-rdkit-2026-3-3-wheel",
+    "ver": 1,
+    "updated": "2026-12-12 23:21:32.943000",
+    "public": false,
+    "size": 147227791
+   },
+   {
+    "ref": "wuliaokaola/casmi26-eng2-fast",
+    "ver": 1,
+    "updated": "2026-11-12 11:56:43.300000",
+    "public": false,
+    "size": 119556507
+   },
+   {
+    "ref": "wuliaokaola/casmi26-e2e-cont2prod-08b",
+    "ver": 1,
+    "updated": "2026-12-12 15:12:04.383000",
+    "public": false,
+    "size": 1879881697
+   },
+   {
+    "ref": "wuliaokaola/casmi26-midx2-glacier",
+    "ver": 1,
+    "updated": "2026-12-12 00:22:14.393000",
+    "public": true,
+    "size": 56266677
+   },
+   {
+    "ref": "wuliaokaola/casmi26-midx2-iceberg",
+    "ver": 1,
+    "updated": "2026-12-12 00:22:28.057000",
+    "public": true,
+    "size": 64197767
+   },
+   {
+    "ref": "wuliaokaola/casmi26-eng2-rs",
+    "ver": 1,
+    "updated": "2026-12-11 10:44:41.813000",
+    "public": false,
+    "size": 275346
+   },
+   {
+    "ref": "wuliaokaola/casmi26-midx2-ranktrain",
+    "ver": 1,
+    "updated": "2026-12-11 22:45:51.170000",
+    "public": true,
+    "size": 9838693
+   },
+   {
+    "ref": "wuliaokaola/casmi26-midx2-scorer-v2",
+    "ver": 1,
+    "updated": "2026-12-12 00:21:28.993000",
+    "public": true,
+    "size": 11082314
+   },
+   {
+    "ref": "wuliaokaola/casmi26-e2e-dreams08b-r5lprod",
+    "ver": 1,
+    "updated": "2026-12-10 12:35:13.057000",
+    "public": false,
+    "size": 2211923622
+   },
+   {
+    "ref": "wuliaokaola/casmi26-e2e-mix4prod",
+    "ver": 1,
+    "updated": "2026-12-10 22:03:52.193000",
+    "public": false,
+    "size": 1854245955
+   }
+  ]
+ }
+}

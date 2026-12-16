@@ -1,0 +1,21 @@
+11-23 08:23:29 1 draws v4k (seed 10) / v4l (seed 11)
+train: 257,933 rows, ~61 peaks per example
+train: 257,934 rows, ~61 peaks per example
+11-23 08:24:08 2 instrument lines + 80 eV blocks
+257,933 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/real_v4k.jsonl: {'timsTOF': 150654, 'Orbitrap': 72532, 'QTOF': 23690, 'unknown': 8462, 'triple quadrupole': 1702, 'ion trap': 870, 'other': 23}
+257,934 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/real_v4l.jsonl: {'timsTOF': 150654, 'Orbitrap': 72532, 'QTOF': 23691, 'unknown': 8462, 'triple quadrupole': 1702, 'ion trap': 870, 'other': 23}
+80 eV blocks available 232,745
+80 eV blocks available 232,745
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/real_v4k.jsonl {'rows': 257933, 'eligible': 43492, 'rows with an added 80 eV block': 41113, 'eligible, no CE-fill spectrum': 2379}
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/real_v4l.jsonl {'rows': 257934, 'eligible': 43492, 'rows with an added 80 eV block': 41113, 'eligible, no CE-fill spectrum': 2379}
+11-23 08:25:24 3 rule 13 + exclude_ab_v1
+v4k rows 247933 | dropped (exclude_ab_v1 / no key / empty) 10000 | peaks > precursor + 2 Da removed 0
+v4l rows 247933 | dropped (exclude_ab_v1 / no key / empty) 10001 | peaks > precursor + 2 Da removed 0
+11-23 08:26:15 4 formula-first + canonical / random
+495,866 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/ff_more.jsonl (247,321 formula-first, 0 dropped)
+495866 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/more.jsonl (canonical share 0.499, dropped 0)
+11-23 08:28:05 5 rule 15
+OK more.jsonl (rows / structures): structures 210,575 | A/B molecules 0 | exclude_ab_v1 hits 0 | C molecules kept 327 / 400 | C neighbours kept 12,504 / 29,766
+11-23 08:28:20 6 epoch-2 data
+11-23 08:33:58 rows: epoch 1 5428197 | added 495866 | epoch 2 5924063
+11-23 08:33:58 all done

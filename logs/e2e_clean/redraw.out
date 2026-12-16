@@ -1,0 +1,28 @@
+11-25 21:03:13 1 prep
+{'sim_rows': 336725, 'sim_keys': {'npex': 63917, 'ext2m': 31305, 'coconut': 22813, 'nbr': 21783, 'nbr07': 17836, 'nbr50': 45016, 'ext3m': 29199, 'pcnp': 104856}, 'sim_without_store': 0, 'real_groups': 117346}
+11-25 21:03:31 2 real draw v4x (seed 31) + sim re-draws (seed 161), in parallel
+npex: 63917 rows
+ext2m: 31305 rows
+coconut: 22813 rows
+nbr: 21783 rows
+nbr07: 17836 rows
+nbr50: 45016 rows
+ext3m: 29199 rows
+pcnp: 104857 rows
+train: 257,930 rows, ~62 peaks per example
+11-25 21:15:03 3 real: instrument line + 80 eV blocks + rule 13 / exclude_ab_v1
+257,930 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/redraw/real_v4x.jsonl: {'timsTOF': 150654, 'Orbitrap': 72532, 'QTOF': 23687, 'unknown': 8462, 'triple quadrupole': 1702, 'ion trap': 870, 'other': 23}
+80 eV blocks available 232,745
+/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/redraw/real_v4x.jsonl {'rows': 257930, 'eligible': 43492, 'rows with an added 80 eV block': 41113, 'eligible, no CE-fill spectrum': 2379}
+v4x rows 247929 | dropped (exclude_ab_v1 / no key / empty) 10001 | peaks > precursor + 2 Da removed 0
+11-25 21:16:08 4 splice
+real draws ['v4x']
+Traceback (most recent call last):
+  File "/home/ri/Dev/CASMI/ms2smiles/redraw_splice.py", line 71, in <module>
+    d = json.loads(l); u = d['messages'][1]['content']; head, old, tail = spec_lines(u)
+                                                                          ~~~~~~~~~~^^^
+  File "/home/ri/Dev/CASMI/ms2smiles/redraw_splice.py", line 29, in spec_lines
+    L = u.split('\n'); i = L.index('Spectra:'); j = L.index('SMILES of the molecule:'); return L[:i + 1], L[i + 1:j], L[j:]
+                                                    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: 'SMILES of the molecule:' is not in list
+11-25 21:16:37 FAILED at line 51

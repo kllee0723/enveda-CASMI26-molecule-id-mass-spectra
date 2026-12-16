@@ -1,0 +1,19 @@
+{
+  "peak_rss_kib": 946040,
+  "rdkit": "2026.03.3",
+  "rebuilt_rows": 1384,
+  "source_ids_found": 1384,
+  "target_ids": 1384,
+  "errors": [],
+  "limitations": [
+    "Identifier-guided reconstruction, not independent discovery/selection",
+    "Near-duplicate thresholds, peak matching and entropy definitions are not specified; training similarity scores not reconstructed for trained structures; context flags independently scanned from training metadata",
+    "Spectrum hash encoding unavailable; quality threshold max(0.02 Da,50 ppm) inferred, not documented or uniquely identifiable",
+    "SID candidates use mass within 1e-5 Da, verified scorer standardization and pool reachability",
+    "Only records from successfully downloaded sources can be tested"
+  ],
+  "base_sha256": {
+    "train_structs.parquet": "f20aa1cac23af42e430a6633707fda34e48dea97114bdc3e443897f692df3656",
+    "pool_meta.parquet": "82b8c40315611289b9a4004b3af18d6d3402b3cd5baa4ee5723da07b7e2f6bb0"
+  }
+}

@@ -1,0 +1,5 @@
+18:01:07 GPU free (v3 e2e done)
+18:01:07 train C production: 2932 steps
+18:06:53 exit 0
+-rw-rw-r-- 1 ri ri 60739531 Nov 12 18:06 /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/magma_smoke/mce4/prod/ft_C_prod.pt
+4f347c4e1580e8c3bb3dc13bd22fbb8e1e8cb0c1237379a8b1ab2f2ddd087e7b  /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/magma_smoke/mce4/prod/ft_C_prod.pt

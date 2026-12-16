@@ -1,0 +1,1 @@
+{"records": 250, "median_spearman": 0.9618346039510429, "top1_agreement": 0.724, "mrr25_published": 0.4842349864145516, "mrr25_retrained": 0.48424860558519867}

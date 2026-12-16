@@ -1,0 +1,89 @@
+2539608 275810
+== train: precursor m/z per library
+                            n    min    p50    p90     p99    p999        max   gt1000  gt1200  molecules
+ingest_lib                                                                                               
+ALL                 2539608.0    2.0  350.1  699.5   976.3  1384.5  2430333.0  21892.0  8225.0   275810.0
+enveda-180          1153785.0  235.1  347.2  705.3   809.4   869.5      999.4      0.0     0.0   182941.0
+pluskal_ms2          527581.0  115.0  343.1  488.2   886.5  1270.4     1807.8   3045.0  1128.0    46821.0
+riken                347171.0   46.0  399.1  785.2  1147.6  1595.7     2679.5   7891.0  2942.0    15892.0
+gnps                 220849.0    2.0  363.1  606.3  1189.6  1579.7     3355.6   5983.0  2137.0    45750.0
+massbank             101727.0   46.0  297.1  575.3   959.5  1505.3     1978.0    833.0   331.0     9180.0
+mona                  92416.0   46.0  334.2  690.4  1216.6  1756.3  2430333.0   2210.0   982.0    11681.0
+spectraverse          50933.0   82.1  748.5  918.4   982.9   998.8      999.8      0.0     0.0     9631.0
+msdial                40765.0   46.1  374.2  821.4  1298.0  1639.7     2679.5   1890.0   697.0     9127.0
+drug_plus              2545.0   32.0  322.2  537.3   907.9  1434.5     1736.0     14.0     8.0     2539.0
+enveda-np-examples     1184.0  132.0  387.7  677.2  1096.6  1126.6     1153.6     26.0     0.0      250.0
+masaryk                 652.0   74.1  295.2  460.4   741.3   886.5      886.5      0.0     0.0      416.0
+== test columns ['molecule_id', 'spectrum_id', 'base_peak_intensity', 'adduct', 'ionization_mode', 'instrument_type', 'precursor_mz', 'collision_energy_orig', 'collision_energy_ev', 'collision_energy_orig_units']
+[one raw test-row record removed before publishing (competition data)]
+== test (local placeholder file): 1213 spectra, 400 molecules
+{'n': 1213.0, 'min': 245.1, 'p50': 329.2, 'p90': 379.1, 'p99': 429.2, 'p999': 455.9, 'max': 460.2, 'gt1000': 0.0, 'gt1200': 0.0}
+adduct {'[M+H]+': 959, '[M-H]-': 193, '[M+CH2O2-H]-': 31, '[M+Na]+': 22, '[M+NH4]+': 4, '[M+K]+': 2, '[M+Cl]-': 2}
+CE {'-20': 30, '-40': 81, '-60': 74, '-60,-40,-20': 41, '20': 160, '20,40,60': 257, '40': 281, '60': 289}
+ionization_mode {'positive': 987, 'negative': 226}
+instrument_type {'timsTOF': 1213}
+Traceback (most recent call last):
+  File "<stdin>", line 11, in <module>
+  File "/home/ri/Dev/arc26/.venv/lib/python3.12/site-packages/pandas/core/base.py", line 1198, in nunique
+    uniqs = self.unique()
+            ^^^^^^^^^^^^^
+  File "/home/ri/Dev/arc26/.venv/lib/python3.12/site-packages/pandas/core/series.py", line 2228, in unique
+    return super().unique()
+           ^^^^^^^^^^^^^^^^
+  File "/home/ri/Dev/arc26/.venv/lib/python3.12/site-packages/pandas/core/base.py", line 1159, in unique
+    result = algorithms.unique1d(values)  # type: ignore[assignment]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ri/Dev/arc26/.venv/lib/python3.12/site-packages/pandas/core/algorithms.py", line 433, in unique
+    return unique_with_mask(values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ri/Dev/arc26/.venv/lib/python3.12/site-packages/pandas/core/algorithms.py", line 476, in unique_with_mask
+    uniques = table.unique(values)
+              ^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7840, in pandas._libs.hashtable.PyObjectHashTable.unique
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7783, in pandas._libs.hashtable.PyObjectHashTable._unique
+TypeError: unhashable type: 'numpy.ndarray'
+test spectra per molecule {1: 55, 2: 97, 3: 99, 4: 106, 5: 24, 6: 14, 7: 2, 8: 2, 9: 1}
+test m/z histogram (50 wide) {200: 12, 250: 285, 300: 645, 350: 223, 400: 46, 450: 2}
+
+== enveda-np-examples: 1184 spectra, 250 molecules
+m/z {'n': 1184, 'min': np.float64(132.0), 'p1': np.float64(150.1), 'p50': np.float64(387.7), 'p90': np.float64(677.2), 'p99': np.float64(1096.6), 'max': np.float64(1153.6), 'gt1000': 26}
+m/z histogram (100 wide) {100: 62, 200: 262, 300: 315, 400: 262, 500: 105, 600: 68, 700: 27, 800: 38, 900: 19, 1000: 15, 1100: 11}
+adduct {'[M+H]+': 569, '[M-H]-': 276, '[M+CH2O2-H]-': 105, '[M+NH4]+': 98, '[M+Na]+': 80, '[M-H2O+H]+': 24, '[M+K]+': 16, '[M-2H2O+H]+': 8, '[M+Cl]-': 7, '[M-H2O-H]-': 1}
+instrument {'timsTOF': 1184}
+mode {'positive': 795, 'negative': 389}
+CE (-1 = none) {15: 1, 20: 114, 30: 4, 35: 333, 40: 310, 47: 1, 50: 111, 60: 200, 80: 110}
+ce            15  20  30   35   40  47  50   60  80
+adduct                                             
+[M+H]+         0  58   1  137  160   0  50  104  59
+[M-H]-         0  24   2   68   79   0  28   53  22
+[M+CH2O2-H]-   0  13   0   16   28   0  17   18  13
+[M+NH4]+       1  15   0   20   25   0  10   17  10
+[M+Na]+        0   3   1   43   15   0   5    7   6
+[M-H2O+H]+     0   1   0   22    0   0   1    0   0
+[M+K]+         0   0   0   15    0   1   0    0   0
+[M-2H2O+H]+    0   0   0    8    0   0   0    0   0
+spectra per molecule {'count': 250.0, 'mean': 4.7, 'std': 3.2, 'min': 1.0, '25%': 2.0, '50%': 4.0, '75%': 6.0, 'max': 17.0}
+adducts per molecule {1: 90, 2: 95, 3: 41, 4: 11, 5: 9, 6: 3, 9: 1}
+
+== enveda-180: 1153785 spectra, 182941 molecules
+m/z {'n': 1153785, 'min': np.float64(235.1), 'p1': np.float64(254.1), 'p50': np.float64(347.2), 'p90': np.float64(705.3), 'p99': np.float64(809.4), 'max': np.float64(999.4), 'gt1000': 0}
+m/z histogram (100 wide) {200: 161370, 300: 627895, 400: 33493, 500: 36730, 600: 169687, 700: 109406, 800: 14967, 900: 237}
+adduct {'[M+H]+': 588507, '[2M+Na]+': 188158, '[M-H]-': 184747, '[2M+H]+': 89487, '[2M-H]-': 52933, '[M+CH2O2-H]-': 24556, '[M+Na]+': 15957, '[M+NH4]+': 4702, '[M+Cl]-': 2407, '[M+K]+': 1084, '[2M+CH2O2-H]-': 659, '[M+C2H4O2-H]-': 376, '[2M+C2H4O2-H]-': 187, '[M+Br]-': 25}
+instrument {'timsTOF': 1153785}
+mode {'positive': 887895, 'negative': 265890}
+CE (-1 = none) {20: 220130, 30: 1776, 40: 632364, 50: 50, 60: 299465}
+ce               20   30      40  50      60
+adduct                                      
+[M+H]+        99123   63  323935   9  165377
+[2M+Na]+      49073  739  100239  12   38095
+[M-H]-        29186  504  102513   2   52542
+[2M+H]+       22074  132   46562  11   20708
+[2M-H]-       12896   58   28050   2   11927
+[M+CH2O2-H]-   4201  150   15147   3    5055
+[M+Na]+        1926   77   10300   7    3647
+[M+NH4]+        821   16    2681   2    1182
+spectra per molecule {'count': 182941.0, 'mean': 6.3, 'std': 3.3, 'min': 1.0, '25%': 4.0, '50%': 6.0, '75%': 8.0, 'max': 46.0}
+adducts per molecule {1: 72389, 2: 68402, 3: 30145, 4: 9739, 5: 2072, 6: 187, 7: 7}
+enveda-180 monomer adducts 822361 [235.1, 251.1, 332.2, 429.2, 467.1, 544.1]
+[M+H]+ [236.1, 250.2, 330.2, 419.1, 500.2] 7
+npex [M+H]+ [134.0, 150.1, 341.1, 595.1, 967.4, 1109.6] share > 460: 0.206 share < 245: 0.153

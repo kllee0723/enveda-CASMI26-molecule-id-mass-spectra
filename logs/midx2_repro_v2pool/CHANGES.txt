@@ -1,0 +1,2 @@
+data/external/coconut/coconut_csv_lite-09-2026.csv holds the COCONUT 10-2026 export (the 09-2026 CSV is no longer downloadable); columns as 02_build_coconut.py reads them
+scripts/05_build_pool_core.py = 05_build_pool.py minus the PubChemLite block (diff in 05_core.diff); the published v2-pool has no PCL columns

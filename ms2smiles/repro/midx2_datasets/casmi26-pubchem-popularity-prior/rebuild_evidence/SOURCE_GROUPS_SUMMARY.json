@@ -1,0 +1,60 @@
+{
+  "source_catalogue_rows": 943,
+  "vendor_catalogue_rows": 550,
+  "groups": {
+    "spectral_library": {
+      "bit": 1,
+      "exact_names": 3,
+      "depositor_ids": 3
+    },
+    "metabolite_pathway": {
+      "bit": 2,
+      "exact_names": 6,
+      "depositor_ids": 6
+    },
+    "natural_product": {
+      "bit": 4,
+      "exact_names": 2,
+      "depositor_ids": 2
+    },
+    "chebi": {
+      "bit": 8,
+      "exact_names": 1,
+      "depositor_ids": 1
+    },
+    "lipidmaps": {
+      "bit": 16,
+      "exact_names": 1,
+      "depositor_ids": 1
+    },
+    "drug": {
+      "bit": 32,
+      "exact_names": 2,
+      "depositor_ids": 2
+    },
+    "food": {
+      "bit": 64,
+      "exact_names": 0,
+      "depositor_ids": 0
+    },
+    "toxicology": {
+      "bit": 128,
+      "exact_names": 2,
+      "depositor_ids": 2
+    },
+    "chemical_vendor": {
+      "bit": 256,
+      "exact_names": 550,
+      "depositor_ids": 550
+    },
+    "wikidata": {
+      "bit": 512,
+      "exact_names": 1,
+      "depositor_ids": 1
+    }
+  },
+  "source_catalogue_url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/sourcetable/substance/JSON",
+  "source_catalogue_sha256": "b6a2ca6b3d205c7788347fe070016437674cfed1b3413216edfe9f442553b83d",
+  "source_names_sha256": "0ab327dc2dfbd1fd1b3ffd551d1850a07a643dc84002fc9e5c956faa45b514fe",
+  "inventory_filtered": true
+}

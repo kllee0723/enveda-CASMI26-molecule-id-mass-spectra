@@ -1,0 +1,9 @@
+12-12 18:51:23 rows npex
+1204997 /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/rp_npex_all.jsonl
+12-12 18:54:07 rows coconut
+389584 /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/rp_coconut_all.jsonl
+500,000 rows, 0.361 above 500 Da, keep fraction 0.388 -> 389,599 rows, 0.180 above 500 Da
+389,599 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/rp_i.jsonl: {'GLACIER': 389599}
+{'rows': 389599, 'sim': 389599, 'blocks': 1238996, 'empty_after': 0}
+389599 /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/cont2prod_own/rp_nt.jsonl
+12-12 18:56:37 3-3 DONE

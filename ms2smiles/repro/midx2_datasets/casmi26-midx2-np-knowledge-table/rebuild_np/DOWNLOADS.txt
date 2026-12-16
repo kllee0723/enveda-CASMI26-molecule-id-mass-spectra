@@ -1,0 +1,6 @@
+# PubChem downloads into raw/ (streamed, never loaded whole)
+# url	bytes	md5	sha256	utc
+# pre-existing CID-SID.gz is read from ../pubchem_annot/raw; url https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/Extras/CID-SID.gz
+https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/Extras/CID-InChI-Key.gz	7395212971	d2c9e4b0be2f3e8900b0027c58b3f523	99b454c6f8e1c1942b684e78895657f2c59fa6a781d0b37505b98c8e908fa64e	2026-12-12T03:17:40Z
+https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/Extras/CID-Patent.gz	6598443543	b10431911b26907a3b772fb8c8fec59b	474a3f11cf532a6f2cfdd4ec968ee92d25524345b5ea930890008045b5890872	2026-12-12T03:27:47Z
+https://ftp.ncbi.nlm.nih.gov/pubchem/Literature/cid_literature.tsv.gz	289325298	b8c057467c57c93a03671f02afe2e001	85117ef47e6b41d9f03eb651e2d61238f8767eff5b3ebdfb72ce31e3c82be10d	2026-12-12T03:28:33Z

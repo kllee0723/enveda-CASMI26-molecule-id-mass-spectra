@@ -1,0 +1,8 @@
+11-26 00:41:57 formula-first
+743,795 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/cont2/ff_real.jsonl (371,666 formula-first, 0 dropped)
+11-26 00:42:19 canonical / random (743795 rows)
+743795 rows -> /media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi/ms2smiles/e2e_oldsim_v1/cont2/real_xyz.jsonl (canonical share 0.499, dropped 0)
+11-26 00:46:03 rule 15
+OK real_xyz.jsonl (rows / structures): structures 210,575 | A/B molecules 0 | exclude_ab_v1 hits 0 | C molecules kept 327 / 400 | C neighbours kept 12,504 / 29,766
+11-26 00:46:23 rows 743795 | instrument lines:  442704 Instrument: timsTOF  206865 Instrument: Orbitrap   64814 Instrument: QTOF   22746 Instrument: unknown 
+11-26 00:46:23 all done

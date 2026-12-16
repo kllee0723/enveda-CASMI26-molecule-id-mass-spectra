@@ -1,0 +1,23 @@
+import numpy as np, pickle, time
+import libsearch, casmi_core as cc, eval_c2
+
+L = libsearch.Lib(); AMZ=np.ascontiguousarray(L.mz); AIN=np.ascontiguousarray(L.it)
+pool = cc.Pool('.')
+print('pool', len(pool.mass), 'nbits', pool.nbits, flush=True)
+keys, bykey = eval_c2.build_val_queries(L, 'np')
+print('np val molecules', len(keys), flush=True)
+recs = eval_c2.collect(L, AMZ, AIN, keys, bykey, pool, ppm=10.0, do_analog=False)
+pickle.dump({'recs':[{k:v for k,v in r.items() if k!='spec'} for r in recs]}, open('data/c2_np_recs_light.pkl','wb'))
+pickle.dump(recs, open('data/c2_np_recs.pkl','wb'), protocol=4)
+print('collected', len(recs), flush=True)
+nc = np.array([len(r['cand']) for r in recs])
+tf = np.array([r['truth']>=0 for r in recs])
+print('candidates: median %d mean %.1f p90 %d'%(np.median(nc), nc.mean(), np.percentile(nc,90)))
+print('truth present in pool window: %.3f (%d/%d)'%(tf.mean(), tf.sum(), len(tf)))
+rng=np.random.default_rng(0)
+rr,_ = eval_c2.mrr_from_scores(recs, lambda r: rng.random(len(r['cand'])))
+print('RANDOM order  MRR@25 = %.4f'%rr.mean())
+rr,_ = eval_c2.mrr_from_scores(recs, lambda r: np.nan_to_num(pool.npl[r['cand']], nan=-1.0))
+print('NP-likeness   MRR@25 = %.4f'%rr.mean())
+rr,_ = eval_c2.mrr_from_scores(recs, lambda r: -np.abs(pool.mass[r['cand']]-r['target']))
+print('mass-error    MRR@25 = %.4f  <-- what public notebooks do'%rr.mean())

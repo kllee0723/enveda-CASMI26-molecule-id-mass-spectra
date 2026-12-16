@@ -1,0 +1,27 @@
+{
+  "file": "MoNA-export-LC-MS-MS_Spectra-json.zip",
+  "source": "MoNA",
+  "collection": "LC-MS/MS",
+  "source_version": "2026-10-20T00:56:39.961000+00:00",
+  "published_utc": "2026-10-20T00:56:39.961000+00:00",
+  "retrieved_utc": "2026-10-20T07:44:03.389568+00:00",
+  "bytes": "3239645927",
+  "url": "https://mona.fiehnlab.ucdavis.edu/rest/downloads/retrieve/00c877c2-1d32-44d2-be1f-a870e3c0115c",
+  "resolved_url": "https://mona.fiehnlab.ucdavis.edu/rest/downloads/retrieve/00c877c2-1d32-44d2-be1f-a870e3c0115c",
+  "md5": "574ef77e6b71d0d07db2f6c46358af98",
+  "sha256": "0b36e4addcfb8975aa370e9b69463cf547e89cd5afefc285b546838c440bf494",
+  "eligibility": "Per-record licence/provenance/quality and duplicate screens; MSnLib explicit MS2 only, pooled MSn pseudo-MS2 excluded per record.",
+  "attempt_utc": "2026-12-12T00:06:09Z",
+  "http_status": 200,
+  "headers": {
+    "Server": "nginx",
+    "Date": "Sat, 12 Dec 2026 00:06:12 GMT",
+    "Content-Type": "application/octet-stream",
+    "Content-Length": "3239621199",
+    "Connection": "close",
+    "Content-Disposition": "attachment; filename=MoNA-export-LC-MS-MS_Spectra-json.zip"
+  },
+  "actual_sha256": "c13525d00159ea7f915622a9ca50ab9c9bf0fd1e87d587f40694e518365cb2f8",
+  "actual_bytes": 3239621199,
+  "status": "expected_live_drift"
+}

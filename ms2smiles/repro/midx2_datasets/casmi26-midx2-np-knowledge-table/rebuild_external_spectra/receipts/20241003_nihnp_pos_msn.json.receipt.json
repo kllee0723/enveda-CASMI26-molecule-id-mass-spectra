@@ -1,0 +1,20 @@
+{
+  "file": "20241003_nihnp_pos_msn.json",
+  "source": "MSnLib",
+  "collection": "20241003_nihnp_pos_msn.json",
+  "source_version": "21105617",
+  "published_utc": "2026-07-01",
+  "retrieved_utc": "2026-10-20T07:45:06.901033+00:00",
+  "bytes": "253779835",
+  "url": "https://zenodo.org/api/records/21105617/files/20241003_nihnp_pos_msn.json/content",
+  "resolved_url": "",
+  "md5": "6c05900c0b29230cc63f004fefd26eaa",
+  "sha256": "2d7940310f3bcf8d8367f300e359d272b47f1b5cadca9ae1b7e1fab11e528fba",
+  "eligibility": "Per-record licence/provenance/quality and duplicate screens; MSnLib explicit MS2 only, pooled MSn pseudo-MS2 excluded per record.",
+  "attempt_utc": "2026-12-12T00:20:31Z",
+  "client": "curl (no redirects)",
+  "http_status": "200",
+  "actual_sha256": "2d7940310f3bcf8d8367f300e359d272b47f1b5cadca9ae1b7e1fab11e528fba",
+  "actual_bytes": 253779835,
+  "status": "match"
+}

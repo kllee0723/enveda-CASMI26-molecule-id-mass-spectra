@@ -1,0 +1,577 @@
+resource,group,status,matched_names
+MassBank Europe,spectral_library,observed_in_SID_Map,MassBank Europe
+MassBank of North America (MoNA),spectral_library,observed_in_SID_Map,MassBank of North America (MoNA)
+NIST Mass Spectrometry Data Center,spectral_library,observed_in_SID_Map,NIST Mass Spectrometry Data Center
+Human Metabolome Database (HMDB),metabolite_pathway,observed_in_SID_Map,Human Metabolome Database (HMDB)
+KEGG,metabolite_pathway,observed_in_SID_Map,KEGG
+BioCyc,metabolite_pathway,observed_in_SID_Map,BioCyc
+Metabolomics Workbench,metabolite_pathway,observed_in_SID_Map,Metabolomics Workbench
+WikiPathways,metabolite_pathway,observed_in_SID_Map,WikiPathways
+"Golm Metabolome Database (GMD), Max Planck Institute of Molecular Plant Physiology",metabolite_pathway,observed_in_SID_Map,"Golm Metabolome Database (GMD), Max Planck Institute of Molecular Plant Physiology"
+The Natural Products Atlas,natural_product,observed_in_SID_Map,The Natural Products Atlas
+RIKEN Natural Products Depository (RIKEN NPDepo),natural_product,observed_in_SID_Map,RIKEN Natural Products Depository (RIKEN NPDepo)
+ChEBI,chebi,observed_in_SID_Map,ChEBI
+LIPID MAPS,lipidmaps,observed_in_SID_Map,LIPID MAPS
+DrugBank,drug,observed_in_SID_Map,DrugBank
+ChEMBL,drug,observed_in_SID_Map,ChEMBL
+FooDB,food,absent_from_live_substance_source_table,
+EPA DSSTox,toxicology,observed_in_SID_Map,EPA DSSTox
+EPA ToxCast,toxicology,observed_in_SID_Map,EPA ToxCast
+Wikidata,wikidata,observed_in_SID_Map,Wikidata
+001Chemical,chemical_vendor,observed_in_SID_Map,001Chemical
+10X CHEM,chemical_vendor,observed_in_SID_Map,10X CHEM
+1st Scientific,chemical_vendor,observed_in_SID_Map,1st Scientific
+3A SpeedChemical Inc,chemical_vendor,observed_in_SID_Map,3A SpeedChemical Inc
+3ASenrise,chemical_vendor,observed_in_SID_Map,3ASenrise
+3WAY PHARM INC,chemical_vendor,observed_in_SID_Map,3WAY PHARM INC
+4C Pharma Scientific Inc,chemical_vendor,observed_in_SID_Map,4C Pharma Scientific Inc
+"A&J Pharmtech CO., LTD.",chemical_vendor,observed_in_SID_Map,"A&J Pharmtech CO., LTD."
+A1 BioChem Labs,chemical_vendor,observed_in_SID_Map,A1 BioChem Labs
+A2B Chem,chemical_vendor,observed_in_SID_Map,A2B Chem
+A2Z Chemical,chemical_vendor,observed_in_SID_Map,A2Z Chemical
+AA BLOCKS,chemical_vendor,observed_in_SID_Map,AA BLOCKS
+AAA Chemistry,chemical_vendor,observed_in_SID_Map,AAA Chemistry
+AAPharmaSyn,chemical_vendor,observed_in_SID_Map,AAPharmaSyn
+Aaron Chemicals LLC,chemical_vendor,observed_in_SID_Map,Aaron Chemicals LLC
+AAT Bioquest,chemical_vendor,observed_in_SID_Map,AAT Bioquest
+AbaChemScene,chemical_vendor,observed_in_SID_Map,AbaChemScene
+Abacipharm Corp,chemical_vendor,observed_in_SID_Map,Abacipharm Corp
+ABBLIS Chemicals,chemical_vendor,observed_in_SID_Map,ABBLIS Chemicals
+abcr GmbH,chemical_vendor,observed_in_SID_Map,abcr GmbH
+ABI Chem,chemical_vendor,observed_in_SID_Map,ABI Chem
+AbMole Bioscience,chemical_vendor,observed_in_SID_Map,AbMole Bioscience
+AbovChem LLC,chemical_vendor,observed_in_SID_Map,AbovChem LLC
+Acadechem,chemical_vendor,observed_in_SID_Map,Acadechem
+ACBlock-Lab,chemical_vendor,observed_in_SID_Map,ACBlock-Lab
+Accel Scientific,chemical_vendor,observed_in_SID_Map,Accel Scientific
+Accela ChemBio Inc.,chemical_vendor,observed_in_SID_Map,Accela ChemBio Inc.
+Acemol,chemical_vendor,observed_in_SID_Map,Acemol
+Aceschem Inc,chemical_vendor,observed_in_SID_Map,Aceschem Inc
+Acesobio,chemical_vendor,observed_in_SID_Map,Acesobio
+AChemBlock,chemical_vendor,observed_in_SID_Map,AChemBlock
+Achemica,chemical_vendor,observed_in_SID_Map,Achemica
+Achemo Scientific Limited,chemical_vendor,observed_in_SID_Map,Achemo Scientific Limited
+Achemtek,chemical_vendor,observed_in_SID_Map,Achemtek
+Acmec Biochemical,chemical_vendor,observed_in_SID_Map,Acmec Biochemical
+ACO Pharm Screening Compound,chemical_vendor,observed_in_SID_Map,ACO Pharm Screening Compound
+Acorn PharmaTech Product List,chemical_vendor,observed_in_SID_Map,Acorn PharmaTech Product List
+ACT Chemical,chemical_vendor,observed_in_SID_Map,ACT Chemical
+Activate Scientific,chemical_vendor,observed_in_SID_Map,Activate Scientific
+Active Biopharma,chemical_vendor,observed_in_SID_Map,Active Biopharma
+Adooq BioScience,chemical_vendor,observed_in_SID_Map,Adooq BioScience
+"Advanced Technology & Industrial Co., Ltd.",chemical_vendor,observed_in_SID_Map,"Advanced Technology & Industrial Co., Ltd."
+"AEchem Scientific Corp., USA",chemical_vendor,observed_in_SID_Map,"AEchem Scientific Corp., USA"
+Aestus Biotechnology,chemical_vendor,observed_in_SID_Map,Aestus Biotechnology
+AEZ Kimya,chemical_vendor,observed_in_SID_Map,AEZ Kimya
+AgroIntelBioScan.com,chemical_vendor,observed_in_SID_Map,AgroIntelBioScan.com
+"AHH Chemical co.,ltd",chemical_vendor,observed_in_SID_Map,"AHH Chemical co.,ltd"
+"AIBioTech, LLC",chemical_vendor,observed_in_SID_Map,"AIBioTech, LLC"
+"AiFChem, an XtalPi Company",chemical_vendor,observed_in_SID_Map,"AiFChem, an XtalPi Company"
+"AK Scientific, Inc. (AKSCI)",chemical_vendor,observed_in_SID_Map,"AK Scientific, Inc. (AKSCI)"
+AKos Consulting & Solutions,chemical_vendor,observed_in_SID_Map,AKos Consulting & Solutions
+Aladdin Scientific,chemical_vendor,observed_in_SID_Map,Aladdin Scientific
+Alcatraz Chemicals,chemical_vendor,observed_in_SID_Map,Alcatraz Chemicals
+AlchemyPharm,chemical_vendor,observed_in_SID_Map,AlchemyPharm
+Alfa Chemistry,chemical_vendor,observed_in_SID_Map,Alfa Chemistry
+AlfaChemInvent LLC,chemical_vendor,observed_in_SID_Map,AlfaChemInvent LLC
+Alichem,chemical_vendor,observed_in_SID_Map,Alichem
+Alinda Chemical Trade Company Ltd,chemical_vendor,observed_in_SID_Map,Alinda Chemical Trade Company Ltd
+ALKEMIX,chemical_vendor,observed_in_SID_Map,ALKEMIX
+"Allbio Pharm Co., Ltd",chemical_vendor,observed_in_SID_Map,"Allbio Pharm Co., Ltd"
+Alomone Labs,chemical_vendor,observed_in_SID_Map,Alomone Labs
+Alsachim,chemical_vendor,observed_in_SID_Map,Alsachim
+Amadis Chemical,chemical_vendor,observed_in_SID_Map,Amadis Chemical
+Amatye,chemical_vendor,observed_in_SID_Map,Amatye
+Ambeed,chemical_vendor,observed_in_SID_Map,Ambeed
+Ambinter,chemical_vendor,observed_in_SID_Map,Ambinter
+Ambit Biosciences,chemical_vendor,observed_in_SID_Map,Ambit Biosciences
+Amerigo Scientific,chemical_vendor,observed_in_SID_Map,Amerigo Scientific
+Amfluoro,chemical_vendor,observed_in_SID_Map,Amfluoro
+AmicBase - Antimicrobial Activities,chemical_vendor,observed_in_SID_Map,AmicBase - Antimicrobial Activities
+"Ampyridine Co.,Ltd",chemical_vendor,observed_in_SID_Map,"Ampyridine Co.,Ltd"
+AN PharmaTech,chemical_vendor,observed_in_SID_Map,AN PharmaTech
+Anant ,chemical_vendor,observed_in_SID_Map,Anant 
+Angel Pharmatech Ltd.,chemical_vendor,observed_in_SID_Map,Angel Pharmatech Ltd.
+Angene Chemical,chemical_vendor,observed_in_SID_Map,Angene Chemical
+Annker Organics,chemical_vendor,observed_in_SID_Map,Annker Organics
+Ansion Pharma,chemical_vendor,observed_in_SID_Map,Ansion Pharma
+Anten Chemical,chemical_vendor,observed_in_SID_Map,Anten Chemical
+Anward,chemical_vendor,observed_in_SID_Map,Anward
+AOBChem USA,chemical_vendor,observed_in_SID_Map,AOBChem USA
+AOBIOUS INC,chemical_vendor,observed_in_SID_Map,AOBIOUS INC
+Apeiron Synthesis,chemical_vendor,observed_in_SID_Map,Apeiron Synthesis
+ApexBio Technology,chemical_vendor,observed_in_SID_Map,ApexBio Technology
+Apexmol,chemical_vendor,observed_in_SID_Map,Apexmol
+APICDMO,chemical_vendor,observed_in_SID_Map,APICDMO
+Apollo Scientific,chemical_vendor,observed_in_SID_Map,Apollo Scientific
+AppChem,chemical_vendor,observed_in_SID_Map,AppChem
+Appretech,chemical_vendor,observed_in_SID_Map,Appretech
+April Scientific Inc.,chemical_vendor,observed_in_SID_Map,April Scientific Inc.
+Aqueus,chemical_vendor,observed_in_SID_Map,Aqueus
+Aribo Reagent,chemical_vendor,observed_in_SID_Map,Aribo Reagent
+"Ark Pharm, Inc.",chemical_vendor,observed_in_SID_Map,"Ark Pharm, Inc."
+Ark Pharma Scientific Limited,chemical_vendor,observed_in_SID_Map,Ark Pharma Scientific Limited
+Aromalake Chemical,chemical_vendor,observed_in_SID_Map,Aromalake Chemical
+Aromsyn catalogue,chemical_vendor,observed_in_SID_Map,Aromsyn catalogue
+Aronis,chemical_vendor,observed_in_SID_Map,Aronis
+"Arromax Pharmatech Co., Ltd",chemical_vendor,observed_in_SID_Map,"Arromax Pharmatech Co., Ltd"
+ASAS Labor GmbH,chemical_vendor,observed_in_SID_Map,ASAS Labor GmbH
+ASCA GmbH - Angewandte Synthesechemie Adlershof,chemical_vendor,observed_in_SID_Map,ASCA GmbH - Angewandte Synthesechemie Adlershof
+ASINEX,chemical_vendor,observed_in_SID_Map,ASINEX
+Assembly Blocks Pvt. Ltd.,chemical_vendor,observed_in_SID_Map,Assembly Blocks Pvt. Ltd.
+"AstaTech, Inc.",chemical_vendor,observed_in_SID_Map,"AstaTech, Inc."
+Aurora Fine Chemicals LLC,chemical_vendor,observed_in_SID_Map,Aurora Fine Chemicals LLC
+Aurum Pharmatech LLC,chemical_vendor,observed_in_SID_Map,Aurum Pharmatech LLC
+AVA Biochem Switzerland,chemical_vendor,observed_in_SID_Map,AVA Biochem Switzerland
+AvaChem Scientific,chemical_vendor,observed_in_SID_Map,AvaChem Scientific
+Avanti Polar Lipids,chemical_vendor,observed_in_SID_Map,Avanti Polar Lipids
+Avantor Inc,chemical_vendor,observed_in_SID_Map,Avantor Inc
+AX Molecules Inc,chemical_vendor,observed_in_SID_Map,AX Molecules Inc
+Axispharm,chemical_vendor,observed_in_SID_Map,Axispharm
+Axon Medchem,chemical_vendor,observed_in_SID_Map,Axon Medchem
+AZEPINE,chemical_vendor,observed_in_SID_Map,AZEPINE
+B&C Chemical,chemical_vendor,observed_in_SID_Map,B&C Chemical
+B. J. Corporation,chemical_vendor,observed_in_SID_Map,B. J. Corporation
+"Bangyong Technology  Co., Ltd.",chemical_vendor,observed_in_SID_Map,"Bangyong Technology  Co., Ltd."
+Baynoe Chem,chemical_vendor,observed_in_SID_Map,Baynoe Chem
+Be-Medicine,chemical_vendor,observed_in_SID_Map,Be-Medicine
+"Beijing Advanced Technology Co, Ltd",chemical_vendor,observed_in_SID_Map,"Beijing Advanced Technology Co, Ltd"
+BenchChem,chemical_vendor,observed_in_SID_Map,BenchChem
+BePharm Ltd.,chemical_vendor,observed_in_SID_Map,BePharm Ltd.
+BerrChemical,chemical_vendor,observed_in_SID_Map,BerrChemical
+Bertin Pharma,chemical_vendor,observed_in_SID_Map,Bertin Pharma
+Bestdo Inc,chemical_vendor,observed_in_SID_Map,Bestdo Inc
+Bic Biotech,chemical_vendor,observed_in_SID_Map,Bic Biotech
+BioAustralis Fine Chemicals,chemical_vendor,observed_in_SID_Map,BioAustralis Fine Chemicals
+Biochem Technologies,chemical_vendor,observed_in_SID_Map,Biochem Technologies
+BioChemPartner,chemical_vendor,observed_in_SID_Map,BioChemPartner
+Biocore,chemical_vendor,observed_in_SID_Map,Biocore
+BioCrick,chemical_vendor,observed_in_SID_Map,BioCrick
+Biomatrik Inc. (Monodispersed PEG Manufacturer),chemical_vendor,observed_in_SID_Map,Biomatrik Inc. (Monodispersed PEG Manufacturer)
+Biopharma PEG Scientific Inc,chemical_vendor,observed_in_SID_Map,Biopharma PEG Scientific Inc
+Biopurify Phytochemicals,chemical_vendor,observed_in_SID_Map,Biopurify Phytochemicals
+Biorbyt,chemical_vendor,observed_in_SID_Map,Biorbyt
+Biosynce Pharmatech,chemical_vendor,observed_in_SID_Map,Biosynce Pharmatech
+Biosynth,chemical_vendor,observed_in_SID_Map,Biosynth
+BLD Pharm,chemical_vendor,observed_in_SID_Map,BLD Pharm
+BOC Sciences,chemical_vendor,observed_in_SID_Map,BOC Sciences
+Boerchem,chemical_vendor,observed_in_SID_Map,Boerchem
+Boroncore,chemical_vendor,observed_in_SID_Map,Boroncore
+Boronpharm,chemical_vendor,observed_in_SID_Map,Boronpharm
+Brenntag Connect,chemical_vendor,observed_in_SID_Map,Brenntag Connect
+"Bright Pigments, Inc",chemical_vendor,observed_in_SID_Map,"Bright Pigments, Inc"
+BroadPharm,chemical_vendor,observed_in_SID_Map,BroadPharm
+Calbiochem,chemical_vendor,observed_in_SID_Map,Calbiochem
+"California Peptide Research, Inc.",chemical_vendor,observed_in_SID_Map,"California Peptide Research, Inc."
+"Cangzhou Enke Pharma Tech Co.,Ltd.",chemical_vendor,observed_in_SID_Map,"Cangzhou Enke Pharma Tech Co.,Ltd."
+CAPOT,chemical_vendor,observed_in_SID_Map,CAPOT
+Carbott PharmTech Inc.,chemical_vendor,observed_in_SID_Map,Carbott PharmTech Inc.
+Career Henan Chemical Co,chemical_vendor,observed_in_SID_Map,Career Henan Chemical Co
+CATO Research Chemicals Inc.,chemical_vendor,observed_in_SID_Map,CATO Research Chemicals Inc.
+Cayman Chemical,chemical_vendor,observed_in_SID_Map,Cayman Chemical
+CD Biosynsis,chemical_vendor,observed_in_SID_Map,CD Biosynsis
+CD Formulation,chemical_vendor,observed_in_SID_Map,CD Formulation
+CEGChem,chemical_vendor,observed_in_SID_Map,CEGChem
+CF Plus Chemicals,chemical_vendor,observed_in_SID_Map,CF Plus Chemicals
+ChangChem,chemical_vendor,observed_in_SID_Map,ChangChem
+"Changzhou Highassay Chemical Co., Ltd",chemical_vendor,observed_in_SID_Map,"Changzhou Highassay Chemical Co., Ltd"
+Changzhou Naide Chemical,chemical_vendor,observed_in_SID_Map,Changzhou Naide Chemical
+Chem-Impex,chemical_vendor,observed_in_SID_Map,Chem-Impex
+Chem-Space.com Database,chemical_vendor,observed_in_SID_Map,Chem-Space.com Database
+Chemaphor Chemical Services,chemical_vendor,observed_in_SID_Map,Chemaphor Chemical Services
+Chembase.cn,chemical_vendor,observed_in_SID_Map,Chembase.cn
+ChemBioBank,chemical_vendor,observed_in_SID_Map,ChemBioBank
+ChemBlock,chemical_vendor,observed_in_SID_Map,ChemBlock
+ChemBridge,chemical_vendor,observed_in_SID_Map,ChemBridge
+Chemchart,chemical_vendor,observed_in_SID_Map,Chemchart
+ChemDiv,chemical_vendor,observed_in_SID_Map,ChemDiv
+Chemenu Inc.,chemical_vendor,observed_in_SID_Map,Chemenu Inc.
+ChemExper Chemical Directory,chemical_vendor,observed_in_SID_Map,ChemExper Chemical Directory
+ChemFaces,chemical_vendor,observed_in_SID_Map,ChemFaces
+"ChemFish Tokyo Co., Ltd.",chemical_vendor,observed_in_SID_Map,"ChemFish Tokyo Co., Ltd."
+Chemhere,chemical_vendor,observed_in_SID_Map,Chemhere
+Chemical Bull,chemical_vendor,observed_in_SID_Map,Chemical Bull
+"Chemieliva Pharmaceutical Co., Ltd",chemical_vendor,observed_in_SID_Map,"Chemieliva Pharmaceutical Co., Ltd"
+ChemieTek,chemical_vendor,observed_in_SID_Map,ChemieTek
+ChemLabIndex,chemical_vendor,observed_in_SID_Map,ChemLabIndex
+ChemMol,chemical_vendor,observed_in_SID_Map,ChemMol
+Chemodex Ltd.,chemical_vendor,observed_in_SID_Map,Chemodex Ltd.
+ChemoSapiens,chemical_vendor,observed_in_SID_Map,ChemoSapiens
+ChemProbes,chemical_vendor,observed_in_SID_Map,ChemProbes
+ChemShuttle,chemical_vendor,observed_in_SID_Map,ChemShuttle
+Chemsoon,chemical_vendor,observed_in_SID_Map,Chemsoon
+ChemTik,chemical_vendor,observed_in_SID_Map,ChemTik
+ChemWise,chemical_vendor,observed_in_SID_Map,ChemWise
+Chengdu Artis Biotech Co. Ltd.,chemical_vendor,observed_in_SID_Map,Chengdu Artis Biotech Co. Ltd.
+CHESS fine organics,chemical_vendor,observed_in_SID_Map,CHESS fine organics
+"China MainChem Co., Ltd",chemical_vendor,observed_in_SID_Map,"China MainChem Co., Ltd"
+Chiralblock Biosciences,chemical_vendor,observed_in_SID_Map,Chiralblock Biosciences
+CHIRALEN,chemical_vendor,observed_in_SID_Map,CHIRALEN
+"Chirial Biomaterial Co., Ltd.",chemical_vendor,observed_in_SID_Map,"Chirial Biomaterial Co., Ltd."
+Chiron AS,chemical_vendor,observed_in_SID_Map,Chiron AS
+Clearsynth,chemical_vendor,observed_in_SID_Map,Clearsynth
+Clinivex,chemical_vendor,observed_in_SID_Map,Clinivex
+Coenza,chemical_vendor,observed_in_SID_Map,Coenza
+Combi-Blocks,chemical_vendor,observed_in_SID_Map,Combi-Blocks
+Compass Remediation Chemicals,chemical_vendor,observed_in_SID_Map,Compass Remediation Chemicals
+"Cooke Chemical Co., Ltd",chemical_vendor,observed_in_SID_Map,"Cooke Chemical Co., Ltd"
+CoreSyn,chemical_vendor,observed_in_SID_Map,CoreSyn
+Cosutin Industrial,chemical_vendor,observed_in_SID_Map,Cosutin Industrial
+Creasyn Finechem,chemical_vendor,observed_in_SID_Map,Creasyn Finechem
+Creative Enzymes,chemical_vendor,observed_in_SID_Map,Creative Enzymes
+Creative Proteomics,chemical_vendor,observed_in_SID_Map,Creative Proteomics
+CSNpharm,chemical_vendor,observed_in_SID_Map,CSNpharm
+cyandye llc,chemical_vendor,observed_in_SID_Map,cyandye llc
+Cyclic PharmaTech,chemical_vendor,observed_in_SID_Map,Cyclic PharmaTech
+CYH Pharma,chemical_vendor,observed_in_SID_Map,CYH Pharma
+CymitQuimica,chemical_vendor,observed_in_SID_Map,CymitQuimica
+Dao Fu Chemical,chemical_vendor,observed_in_SID_Map,Dao Fu Chemical
+DAOGE BIOPHARMA,chemical_vendor,observed_in_SID_Map,DAOGE BIOPHARMA
+Day Biochem,chemical_vendor,observed_in_SID_Map,Day Biochem
+DC Chemicals,chemical_vendor,observed_in_SID_Map,DC Chemicals
+"Debye Scientific Co., Ltd",chemical_vendor,observed_in_SID_Map,"Debye Scientific Co., Ltd"
+DempoChem,chemical_vendor,observed_in_SID_Map,DempoChem
+"Dong Lab, School of Life Science and Biotechnology, Dalian University of Technology",chemical_vendor,observed_in_SID_Map,"Dong Lab, School of Life Science and Biotechnology, Dalian University of Technology"
+DSL Chemicals,chemical_vendor,observed_in_SID_Map,DSL Chemicals
+EDASA Scientific,chemical_vendor,observed_in_SID_Map,EDASA Scientific
+eHeterocycles Ltd,chemical_vendor,observed_in_SID_Map,eHeterocycles Ltd
+eInhibitors,chemical_vendor,observed_in_SID_Map,eInhibitors
+Elsa Biotechnology,chemical_vendor,observed_in_SID_Map,Elsa Biotechnology
+EMD Biosciences,chemical_vendor,observed_in_SID_Map,EMD Biosciences
+EMD Millipore,chemical_vendor,observed_in_SID_Map,EMD Millipore
+Eminent Biosciences,chemical_vendor,observed_in_SID_Map,Eminent Biosciences
+eMolecules,chemical_vendor,observed_in_SID_Map,eMolecules
+Enamine,chemical_vendor,observed_in_SID_Map,Enamine
+Ennopharm,chemical_vendor,observed_in_SID_Map,Ennopharm
+eNovation Chemicals,chemical_vendor,observed_in_SID_Map,eNovation Chemicals
+Ereztech,chemical_vendor,observed_in_SID_Map,Ereztech
+"ET Co.,Ltd.",chemical_vendor,observed_in_SID_Map,"ET Co.,Ltd."
+EuroAsia RND,chemical_vendor,observed_in_SID_Map,EuroAsia RND
+EvitaChem,chemical_vendor,observed_in_SID_Map,EvitaChem
+Excel-Asia,chemical_vendor,observed_in_SID_Map,Excel-Asia
+Excenen Pharmatech,chemical_vendor,observed_in_SID_Map,Excenen Pharmatech
+Exclusive Chemistry Ltd,chemical_vendor,observed_in_SID_Map,Exclusive Chemistry Ltd
+Eximed Laboratory,chemical_vendor,observed_in_SID_Map,Eximed Laboratory
+Expert Synthesis Solutions,chemical_vendor,observed_in_SID_Map,Expert Synthesis Solutions
+FChemicals,chemical_vendor,observed_in_SID_Map,FChemicals
+Fermalogic,chemical_vendor,observed_in_SID_Map,Fermalogic
+Finetech Industry Limited,chemical_vendor,observed_in_SID_Map,Finetech Industry Limited
+Fisher Chemical,chemical_vendor,observed_in_SID_Map,Fisher Chemical
+FivePhoton/Pacific Ion,chemical_vendor,observed_in_SID_Map,FivePhoton/Pacific Ion
+Fluor-Probes,chemical_vendor,observed_in_SID_Map,Fluor-Probes
+Fluorochem,chemical_vendor,observed_in_SID_Map,Fluorochem
+"Fluoropharm Co.,Ltd",chemical_vendor,observed_in_SID_Map,"Fluoropharm Co.,Ltd"
+Focus Biomolecules,chemical_vendor,observed_in_SID_Map,Focus Biomolecules
+Fondchemical Limited,chemical_vendor,observed_in_SID_Map,Fondchemical Limited
+ForeChem,chemical_vendor,observed_in_SID_Map,ForeChem
+Founder Pharma,chemical_vendor,observed_in_SID_Map,Founder Pharma
+Fragmenta,chemical_vendor,observed_in_SID_Map,Fragmenta
+Frinton Laboratories,chemical_vendor,observed_in_SID_Map,Frinton Laboratories
+Fumizol Ltd,chemical_vendor,observed_in_SID_Map,Fumizol Ltd
+"Funakoshi Co., Ltd.",chemical_vendor,observed_in_SID_Map,"Funakoshi Co., Ltd."
+FutureChem,chemical_vendor,observed_in_SID_Map,FutureChem
+Ganolix LifeScience,chemical_vendor,observed_in_SID_Map,Ganolix LifeScience
+Georganics,chemical_vendor,observed_in_SID_Map,Georganics
+GFS Chemicals,chemical_vendor,observed_in_SID_Map,GFS Chemicals
+GL Biochem,chemical_vendor,observed_in_SID_Map,GL Biochem
+Glentham Life Sciences Ltd.,chemical_vendor,observed_in_SID_Map,Glentham Life Sciences Ltd.
+Glixx Labs Inc,chemical_vendor,observed_in_SID_Map,Glixx Labs Inc
+Greatcell Solar Materials,chemical_vendor,observed_in_SID_Map,Greatcell Solar Materials
+Gruechem Pharm,chemical_vendor,observed_in_SID_Map,Gruechem Pharm
+GSP Chem Ind,chemical_vendor,observed_in_SID_Map,GSP Chem Ind
+Hairui Chemical,chemical_vendor,observed_in_SID_Map,Hairui Chemical
+Halochem,chemical_vendor,observed_in_SID_Map,Halochem
+Hangzhou APIChem Technology,chemical_vendor,observed_in_SID_Map,Hangzhou APIChem Technology
+Hangzhou Trylead Chemical Technology,chemical_vendor,observed_in_SID_Map,Hangzhou Trylead Chemical Technology
+Haohong Pharmaceutical,chemical_vendor,observed_in_SID_Map,Haohong Pharmaceutical
+HDH Pharma,chemical_vendor,observed_in_SID_Map,HDH Pharma
+"Hefei Hirisun Pharmatech Co., Ltd",chemical_vendor,observed_in_SID_Map,"Hefei Hirisun Pharmatech Co., Ltd"
+Hefei LBAO Chemicals,chemical_vendor,observed_in_SID_Map,Hefei LBAO Chemicals
+Hello Bio,chemical_vendor,observed_in_SID_Map,Hello Bio
+Herbest Bio-Tech,chemical_vendor,observed_in_SID_Map,Herbest Bio-Tech
+Heterocyclics Research Chemicals & Building blocks,chemical_vendor,observed_in_SID_Map,Heterocyclics Research Chemicals & Building blocks
+Heteroz LLC,chemical_vendor,observed_in_SID_Map,Heteroz LLC
+Hoffman Fine Chemicals,chemical_vendor,observed_in_SID_Map,Hoffman Fine Chemicals
+Hopax Fine Chemicals,chemical_vendor,observed_in_SID_Map,Hopax Fine Chemicals
+"Hubei JHchemco International Trade Co.,Ltd.",chemical_vendor,observed_in_SID_Map,"Hubei JHchemco International Trade Co.,Ltd."
+"Hubei Teyer Pharmaceutical Co., Ltd.",chemical_vendor,observed_in_SID_Map,"Hubei Teyer Pharmaceutical Co., Ltd."
+HUMGENEX,chemical_vendor,observed_in_SID_Map,HUMGENEX
+"Hunan Chemfish Pharmaceutical Co., Ltd.",chemical_vendor,observed_in_SID_Map,"Hunan Chemfish Pharmaceutical Co., Ltd."
+"Hunan Huateng Pharmaceutical Co., Ltd.",chemical_vendor,observed_in_SID_Map,"Hunan Huateng Pharmaceutical Co., Ltd."
+ichemcluster,chemical_vendor,observed_in_SID_Map,ichemcluster
+iChemical Technology USA Inc,chemical_vendor,observed_in_SID_Map,iChemical Technology USA Inc
+InFarmatik,chemical_vendor,observed_in_SID_Map,InFarmatik
+Infinium PharmaChem Pvt Ltd,chemical_vendor,observed_in_SID_Map,Infinium PharmaChem Pvt Ltd
+Inhibitor 2,chemical_vendor,observed_in_SID_Map,Inhibitor 2
+Innovapharm,chemical_vendor,observed_in_SID_Map,Innovapharm
+INTERBIOSCREEN,chemical_vendor,observed_in_SID_Map,INTERBIOSCREEN
+InvivoChem,chemical_vendor,observed_in_SID_Map,InvivoChem
+Iodochem,chemical_vendor,observed_in_SID_Map,Iodochem
+Irvine Chemistry Lab,chemical_vendor,observed_in_SID_Map,Irvine Chemistry Lab
+Isca Biochemicals,chemical_vendor,observed_in_SID_Map,Isca Biochemicals
+Isoprenoids,chemical_vendor,observed_in_SID_Map,Isoprenoids
+Isotopes Expert ,chemical_vendor,observed_in_SID_Map,Isotopes Expert 
+ISpharm,chemical_vendor,observed_in_SID_Map,ISpharm
+iThemba Pharmaceuticals,chemical_vendor,observed_in_SID_Map,iThemba Pharmaceuticals
+"J&H Chemical Co.,ltd",chemical_vendor,observed_in_SID_Map,"J&H Chemical Co.,ltd"
+J&W PharmLab,chemical_vendor,observed_in_SID_Map,J&W PharmLab
+Jamson Pharmachem Technology,chemical_vendor,observed_in_SID_Map,Jamson Pharmachem Technology
+Japan Material Technologies Corporation,chemical_vendor,observed_in_SID_Map,Japan Material Technologies Corporation
+JPT Peptide Technologies,chemical_vendor,observed_in_SID_Map,JPT Peptide Technologies
+JSSUNTON,chemical_vendor,observed_in_SID_Map,JSSUNTON
+Junyuan Petroleum Group,chemical_vendor,observed_in_SID_Map,Junyuan Petroleum Group
+JXP Pharma special in N-Nitroso impurity,chemical_vendor,observed_in_SID_Map,JXP Pharma special in N-Nitroso impurity
+KCS Online,chemical_vendor,observed_in_SID_Map,KCS Online
+Key Organics/BIONET,chemical_vendor,observed_in_SID_Map,Key Organics/BIONET
+KiloBio,chemical_vendor,observed_in_SID_Map,KiloBio
+Kinasechem LTD,chemical_vendor,observed_in_SID_Map,Kinasechem LTD
+King Scientific,chemical_vendor,observed_in_SID_Map,King Scientific
+Kingston Chemistry,chemical_vendor,observed_in_SID_Map,Kingston Chemistry
+"KunShan HS Chemicals Co., Ltd.",chemical_vendor,observed_in_SID_Map,"KunShan HS Chemicals Co., Ltd."
+Kyfora Bio,chemical_vendor,observed_in_SID_Map,Kyfora Bio
+LABIOCHEM s.c.,chemical_vendor,observed_in_SID_Map,LABIOCHEM s.c.
+"LabNetwork, a WuXi AppTec Company",chemical_vendor,observed_in_SID_Map,"LabNetwork, a WuXi AppTec Company"
+labseeker,chemical_vendor,observed_in_SID_Map,labseeker
+Lan Pharmatech,chemical_vendor,observed_in_SID_Map,Lan Pharmatech
+Lancrix Chemicals,chemical_vendor,observed_in_SID_Map,Lancrix Chemicals
+Latoxan,chemical_vendor,observed_in_SID_Map,Latoxan
+LEAPCHEM,chemical_vendor,observed_in_SID_Map,LEAPCHEM
+LEO BIOCHEM,chemical_vendor,observed_in_SID_Map,LEO BIOCHEM
+LGC Standards,chemical_vendor,observed_in_SID_Map,LGC Standards
+Lianhe Aigen,chemical_vendor,observed_in_SID_Map,Lianhe Aigen
+Life Chemicals,chemical_vendor,observed_in_SID_Map,Life Chemicals
+LifeTein,chemical_vendor,observed_in_SID_Map,LifeTein
+LipidEv,chemical_vendor,observed_in_SID_Map,LipidEv
+"LKT Laboratories, Inc. ",chemical_vendor,observed_in_SID_Map,"LKT Laboratories, Inc. "
+LKT Labs,chemical_vendor,observed_in_SID_Map,LKT Labs
+Lorad Chemical Corporation,chemical_vendor,observed_in_SID_Map,Lorad Chemical Corporation
+Luminescence Technology Corp. (Lumtec),chemical_vendor,observed_in_SID_Map,Luminescence Technology Corp. (Lumtec)
+Lumiprobe,chemical_vendor,observed_in_SID_Map,Lumiprobe
+Macsen Labs,chemical_vendor,observed_in_SID_Map,Macsen Labs
+Matreya LLC,chemical_vendor,observed_in_SID_Map,Matreya LLC
+Matrix Scientific,chemical_vendor,observed_in_SID_Map,Matrix Scientific
+Mcule,chemical_vendor,observed_in_SID_Map,Mcule
+MedChemexpress MCE,chemical_vendor,observed_in_SID_Map,MedChemexpress MCE
+Megazyme,chemical_vendor,observed_in_SID_Map,Megazyme
+MetonChem small molecules for drug research,chemical_vendor,observed_in_SID_Map,MetonChem small molecules for drug research
+MIC Scientific,chemical_vendor,observed_in_SID_Map,MIC Scientific
+MicroCombiChem GmbH,chemical_vendor,observed_in_SID_Map,MicroCombiChem GmbH
+Midas Pharma GmbH,chemical_vendor,observed_in_SID_Map,Midas Pharma GmbH
+Milestone Pharmtech USA Inc.,chemical_vendor,observed_in_SID_Map,Milestone Pharmtech USA Inc.
+Milliken-SiVance,chemical_vendor,observed_in_SID_Map,Milliken-SiVance
+Mittal Dhatu Rashayan Udyog,chemical_vendor,observed_in_SID_Map,Mittal Dhatu Rashayan Udyog
+MolCore,chemical_vendor,observed_in_SID_Map,MolCore
+Moldb,chemical_vendor,observed_in_SID_Map,Moldb
+Molecule Market,chemical_vendor,observed_in_SID_Map,Molecule Market
+Molekula Group,chemical_vendor,observed_in_SID_Map,Molekula Group
+Molepedia,chemical_vendor,observed_in_SID_Map,Molepedia
+MolMall,chemical_vendor,observed_in_SID_Map,MolMall
+Molport,chemical_vendor,observed_in_SID_Map,Molport
+Motorpharma Ltd.,chemical_vendor,observed_in_SID_Map,Motorpharma Ltd.
+MP Biomedicals,chemical_vendor,observed_in_SID_Map,MP Biomedicals
+MuseChem,chemical_vendor,observed_in_SID_Map,MuseChem
+"Nangia Group, Syracuse University",chemical_vendor,observed_in_SID_Map,"Nangia Group, Syracuse University"
+"Nanjing Kaiyuan Biochemical Engineering Co.,Ltd.",chemical_vendor,observed_in_SID_Map,"Nanjing Kaiyuan Biochemical Engineering Co.,Ltd."
+"NanJing LISKON Biological Technology Co.,ltd",chemical_vendor,observed_in_SID_Map,"NanJing LISKON Biological Technology Co.,ltd"
+Nanjing Pharmaceutical Factory,chemical_vendor,observed_in_SID_Map,Nanjing Pharmaceutical Factory
+Nanjing SerPharm,chemical_vendor,observed_in_SID_Map,Nanjing SerPharm
+"Nantong Baihua Bio-Pharmaceutical Co., Ltd",chemical_vendor,observed_in_SID_Map,"Nantong Baihua Bio-Pharmaceutical Co., Ltd"
+Nature Science Technologies Ltd,chemical_vendor,observed_in_SID_Map,Nature Science Technologies Ltd
+Natureferm,chemical_vendor,observed_in_SID_Map,Natureferm
+NewCan Biotech,chemical_vendor,observed_in_SID_Map,NewCan Biotech
+Nextpeptide,chemical_vendor,observed_in_SID_Map,Nextpeptide
+NIH Clinical Collection,chemical_vendor,observed_in_SID_Map,NIH Clinical Collection
+NOF,chemical_vendor,observed_in_SID_Map,NOF
+NorrChemica (SynFinn Discovery Oy),chemical_vendor,observed_in_SID_Map,NorrChemica (SynFinn Discovery Oy)
+NovoSeek,chemical_vendor,observed_in_SID_Map,NovoSeek
+Oakwood Products,chemical_vendor,observed_in_SID_Map,Oakwood Products
+OChem,chemical_vendor,observed_in_SID_Map,OChem
+Olpha,chemical_vendor,observed_in_SID_Map,Olpha
+OmiChem,chemical_vendor,observed_in_SID_Map,OmiChem
+"Omicron Biochemicals, Inc.",chemical_vendor,observed_in_SID_Map,"Omicron Biochemicals, Inc."
+OpalOrga,chemical_vendor,observed_in_SID_Map,OpalOrga
+Organofuel Sweden,chemical_vendor,observed_in_SID_Map,Organofuel Sweden
+Ossila,chemical_vendor,observed_in_SID_Map,Ossila
+OtavaChemicals,chemical_vendor,observed_in_SID_Map,OtavaChemicals
+OXCHEM CORPORATION,chemical_vendor,observed_in_SID_Map,OXCHEM CORPORATION
+P3 BioSystems,chemical_vendor,observed_in_SID_Map,P3 BioSystems
+Paragos,chemical_vendor,observed_in_SID_Map,Paragos
+Parchem,chemical_vendor,observed_in_SID_Map,Parchem
+Parkway Scientific,chemical_vendor,observed_in_SID_Map,Parkway Scientific
+PEGLink Bio,chemical_vendor,observed_in_SID_Map,PEGLink Bio
+PeptART,chemical_vendor,observed_in_SID_Map,PeptART
+PepTech Corp.,chemical_vendor,observed_in_SID_Map,PepTech Corp.
+PerformChem,chemical_vendor,observed_in_SID_Map,PerformChem
+Pfanstiehl Inc,chemical_vendor,observed_in_SID_Map,Pfanstiehl Inc
+PharmaBlock,chemical_vendor,observed_in_SID_Map,PharmaBlock
+"Pharmacore Co., Limited",chemical_vendor,observed_in_SID_Map,"Pharmacore Co., Limited"
+PharmaSynth,chemical_vendor,observed_in_SID_Map,PharmaSynth
+Phion Ltd,chemical_vendor,observed_in_SID_Map,Phion Ltd
+Pi Chemicals,chemical_vendor,observed_in_SID_Map,Pi Chemicals
+"Planta Analytica, Inc.",chemical_vendor,observed_in_SID_Map,"Planta Analytica, Inc."
+Polimerbio Chemicals,chemical_vendor,observed_in_SID_Map,Polimerbio Chemicals
+Polyorganix,chemical_vendor,observed_in_SID_Map,Polyorganix
+PorphyChem,chemical_vendor,observed_in_SID_Map,PorphyChem
+Porsechemical,chemical_vendor,observed_in_SID_Map,Porsechemical
+ProChem Inc.,chemical_vendor,observed_in_SID_Map,ProChem Inc.
+ProteoChem,chemical_vendor,observed_in_SID_Map,ProteoChem
+Protheragen,chemical_vendor,observed_in_SID_Map,Protheragen
+PurePEG,chemical_vendor,observed_in_SID_Map,PurePEG
+"Qingdao Truelight Functional Materials Technology Co., Ltd.",chemical_vendor,observed_in_SID_Map,"Qingdao Truelight Functional Materials Technology Co., Ltd."
+"Qingdao Wanyuan Mountain Biotech Co.,Ltd",chemical_vendor,observed_in_SID_Map,"Qingdao Wanyuan Mountain Biotech Co.,Ltd"
+Quality Control Solutions (QCS Standards),chemical_vendor,observed_in_SID_Map,Quality Control Solutions (QCS Standards)
+R&D Chemicals,chemical_vendor,observed_in_SID_Map,R&D Chemicals
+Race Chemical,chemical_vendor,observed_in_SID_Map,Race Chemical
+"Rare Chemicals GmbH, Germany",chemical_vendor,observed_in_SID_Map,"Rare Chemicals GmbH, Germany"
+Reddy N Reddy Pharmaceuticals,chemical_vendor,observed_in_SID_Map,Reddy N Reddy Pharmaceuticals
+Regis Technologies,chemical_vendor,observed_in_SID_Map,Regis Technologies
+Retaj Chemicals,chemical_vendor,observed_in_SID_Map,Retaj Chemicals
+"Rieke Metals, LLC",chemical_vendor,observed_in_SID_Map,"Rieke Metals, LLC"
+RoCo (Liquid Ion Solutions LLC),chemical_vendor,observed_in_SID_Map,RoCo (Liquid Ion Solutions LLC)
+Rosewachem,chemical_vendor,observed_in_SID_Map,Rosewachem
+RR Scientific,chemical_vendor,observed_in_SID_Map,RR Scientific
+"RSChem, LLC",chemical_vendor,observed_in_SID_Map,"RSChem, LLC"
+Ruiao Bio (PEG Linker Manufacturer),chemical_vendor,observed_in_SID_Map,Ruiao Bio (PEG Linker Manufacturer)
+Runtai Chemical,chemical_vendor,observed_in_SID_Map,Runtai Chemical
+Ruthenotope,chemical_vendor,observed_in_SID_Map,Ruthenotope
+S B Chemicals,chemical_vendor,observed_in_SID_Map,S B Chemicals
+s-abscisicacid.com,chemical_vendor,observed_in_SID_Map,s-abscisicacid.com
+"Santa Cruz Biotechnology, Inc.",chemical_vendor,observed_in_SID_Map,"Santa Cruz Biotechnology, Inc."
+Santai Labs,chemical_vendor,observed_in_SID_Map,Santai Labs
+"Sarchem Laboratories, Inc.",chemical_vendor,observed_in_SID_Map,"Sarchem Laboratories, Inc."
+Sarex Overseas Div of Saraf chemicals Pvt.Ltd.,chemical_vendor,observed_in_SID_Map,Sarex Overseas Div of Saraf chemicals Pvt.Ltd.
+Sartorius,chemical_vendor,observed_in_SID_Map,Sartorius
+SB-PEPTIDE,chemical_vendor,observed_in_SID_Map,SB-PEPTIDE
+Scharlab SL,chemical_vendor,observed_in_SID_Map,Scharlab SL
+SelectLab Chemicals GmbH,chemical_vendor,observed_in_SID_Map,SelectLab Chemicals GmbH
+Selleck Chemicals,chemical_vendor,observed_in_SID_Map,Selleck Chemicals
+"Shandong Benrite New Chemical Materials Co.,Ltd",chemical_vendor,observed_in_SID_Map,"Shandong Benrite New Chemical Materials Co.,Ltd"
+SHANDONG OCTAGON CHEMICALS LIMITED,chemical_vendor,observed_in_SID_Map,SHANDONG OCTAGON CHEMICALS LIMITED
+Shandong Youbang Biochemical,chemical_vendor,observed_in_SID_Map,Shandong Youbang Biochemical
+Shanghai Chemlin,chemical_vendor,observed_in_SID_Map,Shanghai Chemlin
+Shanghai FWD Chemicals Limited,chemical_vendor,observed_in_SID_Map,Shanghai FWD Chemicals Limited
+Shanghai Hanhong Scientific,chemical_vendor,observed_in_SID_Map,Shanghai Hanhong Scientific
+"Shanghai Mathcon Pharmaceutical Co.,LTD.",chemical_vendor,observed_in_SID_Map,"Shanghai Mathcon Pharmaceutical Co.,LTD."
+"Shanghai Send Pharmaceutical Technology Co., Ltd",chemical_vendor,observed_in_SID_Map,"Shanghai Send Pharmaceutical Technology Co., Ltd"
+"Shanghai Sinofluoro Chemicals Co., Ltd",chemical_vendor,observed_in_SID_Map,"Shanghai Sinofluoro Chemicals Co., Ltd"
+"Shanghai Tauto Biotech Co., Ltd",chemical_vendor,observed_in_SID_Map,"Shanghai Tauto Biotech Co., Ltd"
+"Shanghai Yuji Sifluo Co., Ltd.",chemical_vendor,observed_in_SID_Map,"Shanghai Yuji Sifluo Co., Ltd."
+"Shangyu Catsyn Co., Ltd.",chemical_vendor,observed_in_SID_Map,"Shangyu Catsyn Co., Ltd."
+Shape Chem,chemical_vendor,observed_in_SID_Map,Shape Chem
+SharyPharm,chemical_vendor,observed_in_SID_Map,SharyPharm
+Shenghe Chemical,chemical_vendor,observed_in_SID_Map,Shenghe Chemical
+Shenzhen Nexconn Pharmatechs. Ltd,chemical_vendor,observed_in_SID_Map,Shenzhen Nexconn Pharmatechs. Ltd
+"Sichuan Hengkang Science and Technology Development Co.,Ltd.",chemical_vendor,observed_in_SID_Map,"Sichuan Hengkang Science and Technology Development Co.,Ltd."
+Sierra Bioresearch,chemical_vendor,observed_in_SID_Map,Sierra Bioresearch
+Sigma-Aldrich,chemical_vendor,observed_in_SID_Map,Sigma-Aldrich
+SigutLabs,chemical_vendor,observed_in_SID_Map,SigutLabs
+SiKEMIA,chemical_vendor,observed_in_SID_Map,SiKEMIA
+Sinfoo Biotech,chemical_vendor,observed_in_SID_Map,Sinfoo Biotech
+Sinofi Ingredients,chemical_vendor,observed_in_SID_Map,Sinofi Ingredients
+SkySail Bioscience,chemical_vendor,observed_in_SID_Map,SkySail Bioscience
+"SLI Technologies, Inc.",chemical_vendor,observed_in_SID_Map,"SLI Technologies, Inc."
+Smartox Biotechnology venoms and peptides,chemical_vendor,observed_in_SID_Map,Smartox Biotechnology venoms and peptides
+SMID,chemical_vendor,observed_in_SID_Map,SMID
+Smolecule,chemical_vendor,observed_in_SID_Map,Smolecule
+SPECIFIC POLYMERS (SP),chemical_vendor,observed_in_SID_Map,SPECIFIC POLYMERS (SP)
+Specs,chemical_vendor,observed_in_SID_Map,Specs
+Spectra Group Synthetics,chemical_vendor,observed_in_SID_Map,Spectra Group Synthetics
+"Speranza Chemical Co., Ltd.",chemical_vendor,observed_in_SID_Map,"Speranza Chemical Co., Ltd."
+SpiroChem,chemical_vendor,observed_in_SID_Map,SpiroChem
+SQUARIX GmbH,chemical_vendor,observed_in_SID_Map,SQUARIX GmbH
+SRIRAMCHEM,chemical_vendor,observed_in_SID_Map,SRIRAMCHEM
+Starshine Chemical,chemical_vendor,observed_in_SID_Map,Starshine Chemical
+"Strem Chemicals, Inc.",chemical_vendor,observed_in_SID_Map,"Strem Chemicals, Inc."
+Sun-shine Chemical,chemical_vendor,observed_in_SID_Map,Sun-shine Chemical
+Suntto Chemical,chemical_vendor,observed_in_SID_Map,Suntto Chemical
+Sunwain,chemical_vendor,observed_in_SID_Map,Sunwain
+Sunway Pharm,chemical_vendor,observed_in_SID_Map,Sunway Pharm
+Suryansh Pharmachem,chemical_vendor,observed_in_SID_Map,Suryansh Pharmachem
+"Suzhou GeAo New Materials Co.,Ltd",chemical_vendor,observed_in_SID_Map,"Suzhou GeAo New Materials Co.,Ltd"
+"Suzhou Health Chemicals Co., Ltd.",chemical_vendor,observed_in_SID_Map,"Suzhou Health Chemicals Co., Ltd."
+Sylverity,chemical_vendor,observed_in_SID_Map,Sylverity
+Symb ChemTech,chemical_vendor,observed_in_SID_Map,Symb ChemTech
+Synapharm Industrial Synthesis,chemical_vendor,observed_in_SID_Map,Synapharm Industrial Synthesis
+Synblock Inc,chemical_vendor,observed_in_SID_Map,Synblock Inc
+SYNCHEM OHG,chemical_vendor,observed_in_SID_Map,SYNCHEM OHG
+Syncom,chemical_vendor,observed_in_SID_Map,Syncom
+SynHet - Synthetic Heterocycles,chemical_vendor,observed_in_SID_Map,SynHet - Synthetic Heterocycles
+SynInnova Laboratories Inc.,chemical_vendor,observed_in_SID_Map,SynInnova Laboratories Inc.
+Synoventchem,chemical_vendor,observed_in_SID_Map,Synoventchem
+SynQuest Laboratories,chemical_vendor,observed_in_SID_Map,SynQuest Laboratories
+Syntech Labs,chemical_vendor,observed_in_SID_Map,Syntech Labs
+Syntechem,chemical_vendor,observed_in_SID_Map,Syntechem
+Syntharise Chemical,chemical_vendor,observed_in_SID_Map,Syntharise Chemical
+Synthese Nord,chemical_vendor,observed_in_SID_Map,Synthese Nord
+Synthesis With Catalysts Pvt. Ltd.,chemical_vendor,observed_in_SID_Map,Synthesis With Catalysts Pvt. Ltd.
+Synthink Research Chemicals,chemical_vendor,observed_in_SID_Map,Synthink Research Chemicals
+"Synthonix, Inc.",chemical_vendor,observed_in_SID_Map,"Synthonix, Inc."
+Syntree,chemical_vendor,observed_in_SID_Map,Syntree
+T&J Chemicals (Singapore),chemical_vendor,observed_in_SID_Map,T&J Chemicals (Singapore)
+Tag-ON AB,chemical_vendor,observed_in_SID_Map,Tag-ON AB
+Tanyunchem,chemical_vendor,observed_in_SID_Map,Tanyunchem
+TargetMol,chemical_vendor,observed_in_SID_Map,TargetMol
+TCI (Tokyo Chemical Industry),chemical_vendor,observed_in_SID_Map,TCI (Tokyo Chemical Industry)
+Tech Serve Solutions,chemical_vendor,observed_in_SID_Map,Tech Serve Solutions
+Tenova Pharmaceuticals Inc,chemical_vendor,observed_in_SID_Map,Tenova Pharmaceuticals Inc
+Tetrahedron Scientific Inc,chemical_vendor,observed_in_SID_Map,Tetrahedron Scientific Inc
+THE BioTek,chemical_vendor,observed_in_SID_Map,THE BioTek
+Thermo Fisher Scientific,chemical_vendor,observed_in_SID_Map,Thermo Fisher Scientific
+Thoreauchem,chemical_vendor,observed_in_SID_Map,Thoreauchem
+"Tianjin Yuansu Chemical Reagent Co., LTD",chemical_vendor,observed_in_SID_Map,"Tianjin Yuansu Chemical Reagent Co., LTD"
+TimTec,chemical_vendor,observed_in_SID_Map,TimTec
+Tocopharm,chemical_vendor,observed_in_SID_Map,Tocopharm
+Tocris Bioscience,chemical_vendor,observed_in_SID_Map,Tocris Bioscience
+TOKU-E Company,chemical_vendor,observed_in_SID_Map,TOKU-E Company
+Toref Standards,chemical_vendor,observed_in_SID_Map,Toref Standards
+Total TOSLab Building-Blocks,chemical_vendor,observed_in_SID_Map,Total TOSLab Building-Blocks
+Tractus,chemical_vendor,observed_in_SID_Map,Tractus
+Trichem Laboratories (Bombay) Pvt. Ltd.,chemical_vendor,observed_in_SID_Map,Trichem Laboratories (Bombay) Pvt. Ltd.
+TripleBond,chemical_vendor,observed_in_SID_Map,TripleBond
+True PharmaChem,chemical_vendor,observed_in_SID_Map,True PharmaChem
+TubePharm,chemical_vendor,observed_in_SID_Map,TubePharm
+Twinhang OU,chemical_vendor,observed_in_SID_Map,Twinhang OU
+Tyger Scientific,chemical_vendor,observed_in_SID_Map,Tyger Scientific
+Uchem Meditech,chemical_vendor,observed_in_SID_Map,Uchem Meditech
+Up-Fluorochem,chemical_vendor,observed_in_SID_Map,Up-Fluorochem
+Valliscor,chemical_vendor,observed_in_SID_Map,Valliscor
+Van Aroma,chemical_vendor,observed_in_SID_Map,Van Aroma
+VAV Life Sciences Pvt. Ltd.,chemical_vendor,observed_in_SID_Map,VAV Life Sciences Pvt. Ltd.
+Veeprho,chemical_vendor,observed_in_SID_Map,Veeprho
+"Vesino Industrial Co., Ltd",chemical_vendor,observed_in_SID_Map,"Vesino Industrial Co., Ltd"
+Vichem Chemie Ltd.,chemical_vendor,observed_in_SID_Map,Vichem Chemie Ltd.
+Vitas-M Laboratory,chemical_vendor,observed_in_SID_Map,Vitas-M Laboratory
+Viva Corporation,chemical_vendor,observed_in_SID_Map,Viva Corporation
+VladaChem,chemical_vendor,observed_in_SID_Map,VladaChem
+VTT Technical Research Centre of Finland (CSMA),chemical_vendor,observed_in_SID_Map,VTT Technical Research Centre of Finland (CSMA)
+"VWR, Part of Avantor",chemical_vendor,observed_in_SID_Map,"VWR, Part of Avantor"
+W&J PharmaChem,chemical_vendor,observed_in_SID_Map,W&J PharmaChem
+Watanabe Chemical Ind.,chemical_vendor,observed_in_SID_Map,Watanabe Chemical Ind.
+Watec Laboratories,chemical_vendor,observed_in_SID_Map,Watec Laboratories
+Watson International Limited,chemical_vendor,observed_in_SID_Map,Watson International Limited
+Wiley Companies (formerly Organic Technologies),chemical_vendor,observed_in_SID_Map,Wiley Companies (formerly Organic Technologies)
+Wilshire Technologies,chemical_vendor,observed_in_SID_Map,Wilshire Technologies
+Win-Win Chemical,chemical_vendor,observed_in_SID_Map,Win-Win Chemical
+Wolves R&D chemical,chemical_vendor,observed_in_SID_Map,Wolves R&D chemical
+Wubei-Biochem,chemical_vendor,observed_in_SID_Map,Wubei-Biochem
+"Wuhan Atomole Chemicals Co., Ltd.",chemical_vendor,observed_in_SID_Map,"Wuhan Atomole Chemicals Co., Ltd."
+"Wuhan Korobio Chemicals Co., Ltd.",chemical_vendor,observed_in_SID_Map,"Wuhan Korobio Chemicals Co., Ltd."
+Wutech,chemical_vendor,observed_in_SID_Map,Wutech
+Xianglong Pharmaceutical Standards (XL Standards),chemical_vendor,observed_in_SID_Map,Xianglong Pharmaceutical Standards (XL Standards)
+Xlinebio,chemical_vendor,observed_in_SID_Map,Xlinebio
+Yick-Vic Chemicals & Pharmaceuticals (HK) Ltd.,chemical_vendor,observed_in_SID_Map,Yick-Vic Chemicals & Pharmaceuticals (HK) Ltd.
+Yuhao Chemical,chemical_vendor,observed_in_SID_Map,Yuhao Chemical
+Zancheng Functional Chemicals,chemical_vendor,observed_in_SID_Map,Zancheng Functional Chemicals
+zealing chemical,chemical_vendor,observed_in_SID_Map,zealing chemical
+ZelaBio,chemical_vendor,observed_in_SID_Map,ZelaBio
+ZeoliteMin,chemical_vendor,observed_in_SID_Map,ZeoliteMin
+"Zhuorui Chemical Technology Co.,Ltd",chemical_vendor,observed_in_SID_Map,"Zhuorui Chemical Technology Co.,Ltd"
+ZINC,chemical_vendor,observed_in_SID_Map,ZINC
+Zjartschem,chemical_vendor,observed_in_SID_Map,Zjartschem
+GNPS,requested_resource,not_matched_as_live_substance_depositor,
+Reactome,requested_resource,not_matched_as_live_substance_depositor,
+MetaboLights,requested_resource,not_matched_as_live_substance_depositor,
+NPASS,requested_resource,not_matched_as_live_substance_depositor,
+KNApSAcK,requested_resource,not_matched_as_live_substance_depositor,
+LOTUS,requested_resource,not_matched_as_live_substance_depositor,
+COCONUT,requested_resource,not_matched_as_live_substance_depositor,

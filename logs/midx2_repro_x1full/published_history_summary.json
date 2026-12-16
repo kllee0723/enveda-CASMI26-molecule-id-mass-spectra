@@ -1,0 +1,18 @@
+{
+  "epochs": 210,
+  "first": {
+    "epoch": 1,
+    "loss": 4.246798065185547,
+    "steps": 500,
+    "seconds": 37.564949250081554,
+    "partial_epoch": false
+  },
+  "last": {
+    "epoch": 210,
+    "loss": 1.32945028591156,
+    "steps": 500,
+    "seconds": 30.332519332994707,
+    "partial_epoch": false
+  },
+  "seconds": 6467.860035583959
+}

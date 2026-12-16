@@ -1,0 +1,37 @@
+[
+  {
+    "file": "downloads/MassBank-2026.03.json",
+    "url": "https://github.com/MassBank/MassBank-data/releases/download/2026.03/MassBank.json",
+    "size": 534488171,
+    "sha256": "104444a8e9b0c04443b8443e89b483f1c3ef9f1647b58fc332f7ae2b1dbf86dd",
+    "download_date_utc": "2026-12-11T23:19:48.861431+00:00"
+  },
+  {
+    "file": "downloads/MassBank-2026.03.msp",
+    "url": "https://github.com/MassBank/MassBank-data/releases/download/2026.03/MassBank_NISTformat.msp",
+    "size": 137309196,
+    "sha256": "cf49e1b293f1c8c1b4a645123638826eea70db656bd76e09ea0c47a1a56fc269",
+    "download_date_utc": "2026-12-11T23:19:48.912412+00:00"
+  },
+  {
+    "file": "downloads/zenodo-versions.json",
+    "url": "https://zenodo.org/api/records/24082491/versions",
+    "size": 101042,
+    "sha256": "79eedf5b8f390f23703723337f50a3305d061d8a49acd9eb16cac867f4784333",
+    "download_date_utc": "2026-12-11T23:19:48.912548+00:00"
+  },
+  {
+    "file": "downloads/MassBank-data-2026.03.zip",
+    "url": "https://zenodo.org/api/records/19590880/files/MassBank/MassBank-data-2026.03.zip/content",
+    "size": 239602156,
+    "sha256": "12c6a922929f9bf2484c46586b6101512a415e44680558883b0630c6e47905fb",
+    "download_date_utc": "2026-12-11T23:30:27.736331+00:00"
+  },
+  {
+    "file": "downloads/MassBank-data-2026.11.zip",
+    "url": "https://zenodo.org/api/records/24082491/files/MassBank/MassBank-data-2026.11.zip/content",
+    "size": 249795019,
+    "sha256": "4e755a67608d86a5be13ade32da4d388da8c1380ee5f53556777bb8d6639766b",
+    "download_date_utc": "2026-12-11T23:22:05.229440+00:00"
+  }
+]

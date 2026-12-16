@@ -1,0 +1,154 @@
+{
+  "rows": 710701,
+  "target_rows": 710701,
+  "columns": {
+    "pool_row": {
+      "equal_fraction": 1.0,
+      "mean_abs_diff": 0.0,
+      "correlation": 1.0
+    },
+    "inchikey14": {
+      "equal_fraction": 1.0
+    },
+    "pubchem_cid": {
+      "equal_fraction": 1.0,
+      "mean_abs_diff": 0.0,
+      "correlation": 0.9999999999999999
+    },
+    "smiles": {
+      "equal_fraction": 1.0
+    },
+    "formula": {
+      "equal_fraction": 1.0
+    },
+    "monoisotopic_mass": {
+      "equal_fraction": 1.0,
+      "mean_abs_diff": 0.0,
+      "correlation": 1.0
+    },
+    "log1p_substances": {
+      "equal_fraction": 0.5910952707256638,
+      "mean_abs_diff": 0.0749976642779453,
+      "correlation": 0.9945317766212192
+    },
+    "log1p_pubmed": {
+      "equal_fraction": 0.7366979925453883,
+      "mean_abs_diff": 0.28833251114040925,
+      "correlation": 0.7813070457746418
+    },
+    "log1p_patents": {
+      "equal_fraction": 1.0,
+      "mean_abs_diff": 0.0,
+      "correlation": 1.0
+    },
+    "pop": {
+      "equal_fraction": 0.41410944968418506,
+      "mean_abs_diff": 0.36209758534179637,
+      "correlation": 0.9404588399857057
+    },
+    "substances_approx": {
+      "equal_fraction": 0.5910952707256638,
+      "mean_abs_diff": 0.7063110928505799,
+      "correlation": 0.999988446990019
+    },
+    "pubmed_approx": {
+      "equal_fraction": 0.7366979925453883,
+      "mean_abs_diff": 21.10971843292749,
+      "correlation": 0.7775370069680442
+    },
+    "patents_approx": {
+      "equal_fraction": 1.0,
+      "mean_abs_diff": 0.0,
+      "correlation": 1.0
+    },
+    "np_coconut": {
+      "equal_fraction": 1.0,
+      "mean_abs_diff": 0.0,
+      "correlation": 1.0
+    },
+    "np_lotus": {
+      "equal_fraction": 1.0,
+      "mean_abs_diff": 0.0,
+      "correlation": 0.9999999999999999
+    },
+    "np_npatlas": {
+      "equal_fraction": 1.0,
+      "mean_abs_diff": 0.0,
+      "correlation": 1.0
+    },
+    "src_mask": {
+      "equal_fraction": 0.709378486874227,
+      "mean_abs_diff": 0.501967775478014,
+      "correlation": 0.9995684110948013
+    },
+    "n_depositors": {
+      "equal_fraction": 0.6091886742807453,
+      "mean_abs_diff": 0.5012473600009005,
+      "correlation": 0.9996105040841228
+    },
+    "n_vendors": {
+      "equal_fraction": 0.8993768124710673,
+      "mean_abs_diff": 0.18117745718663686,
+      "correlation": 0.9996334383334518
+    },
+    "log1p_mesh": {
+      "equal_fraction": 0.9507880247811668,
+      "mean_abs_diff": 0.00035870569997087165,
+      "correlation": 0.995283737086534
+    },
+    "src_spectral_library": {
+      "equal_fraction": 0.7102142813925969,
+      "mean_abs_diff": 0.2897857186074031,
+      "correlation": 0.35055219765653733
+    },
+    "src_metabolite_pathway": {
+      "equal_fraction": 0.9999901505696488,
+      "mean_abs_diff": 9.849430351160334e-06,
+      "correlation": 0.9999459600843705
+    },
+    "src_natural_product": {
+      "equal_fraction": 1.0,
+      "mean_abs_diff": 0.0,
+      "correlation": 0.9999999999999999
+    },
+    "src_chebi": {
+      "equal_fraction": 1.0,
+      "mean_abs_diff": 0.0,
+      "correlation": 1.0
+    },
+    "src_lipidmaps": {
+      "equal_fraction": 1.0,
+      "mean_abs_diff": 0.0,
+      "correlation": 0.9999999999999998
+    },
+    "src_drug": {
+      "equal_fraction": 1.0,
+      "mean_abs_diff": 0.0,
+      "correlation": 1.0
+    },
+    "src_food": {
+      "equal_fraction": 1.0,
+      "mean_abs_diff": 0.0,
+      "correlation": null
+    },
+    "src_toxicology": {
+      "equal_fraction": 1.0,
+      "mean_abs_diff": 0.0,
+      "correlation": 1.0
+    },
+    "src_chemical_vendor": {
+      "equal_fraction": 0.9991712407890238,
+      "mean_abs_diff": 0.0008287592109762051,
+      "correlation": 0.9982381001252385
+    },
+    "src_wikidata": {
+      "equal_fraction": 1.0,
+      "mean_abs_diff": 0.0,
+      "correlation": 1.0
+    },
+    "compound_name": {
+      "equal_fraction": 0.9335107168837528
+    }
+  },
+  "all_cells_equal_fraction": 0.899397237557049
+}

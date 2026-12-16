@@ -1,0 +1,511 @@
+{
+  "pc_lotus_refs.npy": {
+    "rebuilt_shape": [
+      105875489
+    ],
+    "target_shape": [
+      105875489
+    ],
+    "rebuilt_dtype": "uint16",
+    "target_dtype": "uint16",
+    "exact_equal_fraction": 0.9999999905549433,
+    "equal": 105875488,
+    "rows": 105875489,
+    "status": "DIFFERENT",
+    "mean_abs_diff": 1.8890113461483043e-08,
+    "max_abs_diff": 2.0,
+    "correlation": 0.9999999992866343,
+    "log1p_difference_gt_0_1_fraction": 9.445056730741522e-09,
+    "metric_scale": "raw reference counts"
+  },
+  "pc_lpmid.npy": {
+    "rebuilt_shape": [
+      105875489
+    ],
+    "target_shape": [
+      105875489
+    ],
+    "rebuilt_dtype": "float16",
+    "target_dtype": "float16",
+    "exact_equal_fraction": 0.979623244054155,
+    "equal": 103718090,
+    "rows": 105875489,
+    "status": "DIFFERENT",
+    "mean_abs_diff": 0.01616124319734842,
+    "max_abs_diff": 11.27734375,
+    "correlation": 0.9027347736786134,
+    "log1p_difference_gt_0_1_fraction": 0.02010943250519485,
+    "metric_scale": "stored log1p counts"
+  },
+  "pc_lsid.npy": {
+    "rebuilt_shape": [
+      105875489
+    ],
+    "target_shape": [
+      105875489
+    ],
+    "rebuilt_dtype": "float16",
+    "target_dtype": "float16",
+    "exact_equal_fraction": 0.9690461217137802,
+    "equal": 102598232,
+    "rows": 105875489,
+    "status": "DIFFERENT",
+    "mean_abs_diff": 0.003450697923842647,
+    "max_abs_diff": 2.673828125,
+    "correlation": 0.9993864917063521,
+    "log1p_difference_gt_0_1_fraction": 0.011735426317605957,
+    "metric_scale": "stored log1p counts"
+  },
+  "pc_lsynonyms.npy": {
+    "rebuilt_shape": [
+      105875489
+    ],
+    "target_shape": [
+      105875489
+    ],
+    "rebuilt_dtype": "float16",
+    "target_dtype": "float16",
+    "exact_equal_fraction": 0.9600480522928211,
+    "equal": 101645557,
+    "rows": 105875489,
+    "status": "DIFFERENT",
+    "mean_abs_diff": 0.01962288647537557,
+    "max_abs_diff": 2.970703125,
+    "correlation": 0.9874265190217464,
+    "log1p_difference_gt_0_1_fraction": 0.03707104483833836,
+    "metric_scale": "stored log1p counts"
+  },
+  "pc_np.npy": {
+    "rebuilt_shape": [
+      105875489
+    ],
+    "target_shape": [
+      105875489
+    ],
+    "rebuilt_dtype": "uint8",
+    "target_dtype": "uint8",
+    "exact_equal_fraction": 0.9999999811098865,
+    "equal": 105875487,
+    "rows": 105875489,
+    "status": "DIFFERENT"
+  },
+  "pc_src_mask.npy": {
+    "rebuilt_shape": [
+      105875489
+    ],
+    "target_shape": [
+      105875489
+    ],
+    "rebuilt_dtype": "uint16",
+    "target_dtype": "uint16",
+    "exact_equal_fraction": 0.9963749966717982,
+    "equal": 105491690,
+    "rows": 105875489,
+    "status": "DIFFERENT"
+  },
+  "pool_lotus_refs.npy": {
+    "rebuilt_shape": [
+      710701
+    ],
+    "target_shape": [
+      710701
+    ],
+    "rebuilt_dtype": "uint16",
+    "target_dtype": "uint16",
+    "exact_equal_fraction": 1.0,
+    "equal": 710701,
+    "rows": 710701,
+    "status": "EXACT",
+    "mean_abs_diff": 0.0,
+    "max_abs_diff": 0.0,
+    "correlation": 1.0,
+    "log1p_difference_gt_0_1_fraction": 0.0,
+    "metric_scale": "raw reference counts"
+  },
+  "pool_lpmid.npy": {
+    "rebuilt_shape": [
+      710701
+    ],
+    "target_shape": [
+      710701
+    ],
+    "rebuilt_dtype": "float16",
+    "target_dtype": "float16",
+    "exact_equal_fraction": 0.7366979925453883,
+    "equal": 523572,
+    "rows": 710701,
+    "status": "DIFFERENT",
+    "mean_abs_diff": 0.28833528418376714,
+    "max_abs_diff": 11.27734375,
+    "correlation": 0.7812979719899287,
+    "log1p_difference_gt_0_1_fraction": 0.25929751048612565,
+    "metric_scale": "stored log1p counts"
+  },
+  "pool_lsid.npy": {
+    "rebuilt_shape": [
+      710701
+    ],
+    "target_shape": [
+      710701
+    ],
+    "rebuilt_dtype": "float16",
+    "target_dtype": "float16",
+    "exact_equal_fraction": 0.5910952707256638,
+    "equal": 420092,
+    "rows": 710701,
+    "status": "DIFFERENT",
+    "mean_abs_diff": 0.07497602938858958,
+    "max_abs_diff": 1.0986328125,
+    "correlation": 0.9945376444417823,
+    "log1p_difference_gt_0_1_fraction": 0.2655912964805171,
+    "metric_scale": "stored log1p counts"
+  },
+  "pool_np.npy": {
+    "rebuilt_shape": [
+      710701
+    ],
+    "target_shape": [
+      710701
+    ],
+    "rebuilt_dtype": "uint8",
+    "target_dtype": "uint8",
+    "exact_equal_fraction": 1.0,
+    "equal": 710701,
+    "rows": 710701,
+    "status": "EXACT"
+  },
+  "pool_src_mask.npy": {
+    "rebuilt_shape": [
+      710701
+    ],
+    "target_shape": [
+      710701
+    ],
+    "rebuilt_dtype": "uint16",
+    "target_dtype": "uint16",
+    "exact_equal_fraction": 0.709378486874227,
+    "equal": 504156,
+    "rows": 710701,
+    "status": "DIFFERENT"
+  },
+  "delta_pc_lotus_refs.npy": {
+    "rebuilt_shape": [
+      36303
+    ],
+    "target_shape": [
+      36303
+    ],
+    "rebuilt_dtype": "uint32",
+    "target_dtype": "uint32",
+    "exact_equal_fraction": 1.0,
+    "equal": 36303,
+    "rows": 36303,
+    "status": "EXACT",
+    "mean_abs_diff": 0.0,
+    "max_abs_diff": 0.0,
+    "correlation": null,
+    "log1p_difference_gt_0_1_fraction": 0.0,
+    "metric_scale": "raw reference counts"
+  },
+  "delta_pc_lpmid.npy": {
+    "rebuilt_shape": [
+      36303
+    ],
+    "target_shape": [
+      36303
+    ],
+    "rebuilt_dtype": "float16",
+    "target_dtype": "float16",
+    "exact_equal_fraction": 0.9942429000358097,
+    "equal": 36094,
+    "rows": 36303,
+    "status": "DIFFERENT",
+    "mean_abs_diff": 0.0046111730177258075,
+    "max_abs_diff": 4.3046875,
+    "correlation": 0.4109340184851234,
+    "log1p_difference_gt_0_1_fraction": 0.005757099964190287,
+    "metric_scale": "stored log1p counts"
+  },
+  "delta_pc_lsid.npy": {
+    "rebuilt_shape": [
+      36303
+    ],
+    "target_shape": [
+      36303
+    ],
+    "rebuilt_dtype": "float16",
+    "target_dtype": "float16",
+    "exact_equal_fraction": 0.819574139878247,
+    "equal": 29753,
+    "rows": 36303,
+    "status": "DIFFERENT",
+    "mean_abs_diff": 0.09366330025238961,
+    "max_abs_diff": 3.453125,
+    "correlation": 0.7408790791857367,
+    "log1p_difference_gt_0_1_fraction": 0.18042586012175302,
+    "metric_scale": "stored log1p counts"
+  },
+  "delta_pc_lsynonyms.npy": {
+    "rebuilt_shape": [
+      36303
+    ],
+    "target_shape": [
+      36303
+    ],
+    "rebuilt_dtype": "float16",
+    "target_dtype": "float16",
+    "exact_equal_fraction": 0.9738864556648211,
+    "equal": 35355,
+    "rows": 36303,
+    "status": "DIFFERENT",
+    "mean_abs_diff": 0.022203877993898575,
+    "max_abs_diff": 2.708984375,
+    "correlation": 0.7674699083247813,
+    "log1p_difference_gt_0_1_fraction": 0.026085998402335896,
+    "metric_scale": "stored log1p counts"
+  },
+  "delta_pc_mass.npy": {
+    "rebuilt_shape": [
+      36303
+    ],
+    "target_shape": [
+      36303
+    ],
+    "rebuilt_dtype": "float64",
+    "target_dtype": "float64",
+    "exact_equal_fraction": 1.0,
+    "equal": 36303,
+    "rows": 36303,
+    "status": "EXACT"
+  },
+  "delta_pc_np.npy": {
+    "rebuilt_shape": [
+      36303
+    ],
+    "target_shape": [
+      36303
+    ],
+    "rebuilt_dtype": "uint8",
+    "target_dtype": "uint8",
+    "exact_equal_fraction": 1.0,
+    "equal": 36303,
+    "rows": 36303,
+    "status": "EXACT"
+  },
+  "delta_pc_off.npy": {
+    "rebuilt_shape": [
+      36304
+    ],
+    "target_shape": [
+      36304
+    ],
+    "rebuilt_dtype": "int64",
+    "target_dtype": "int64",
+    "exact_equal_fraction": 1.0,
+    "equal": 36304,
+    "rows": 36304,
+    "status": "EXACT"
+  },
+  "delta_pc_smiles.npy": {
+    "rebuilt_shape": [
+      2320475
+    ],
+    "target_shape": [
+      2320475
+    ],
+    "rebuilt_dtype": "uint8",
+    "target_dtype": "uint8",
+    "exact_equal_fraction": 1.0,
+    "equal": 2320475,
+    "rows": 2320475,
+    "status": "EXACT"
+  },
+  "delta_pc_src_mask.npy": {
+    "rebuilt_shape": [
+      36303
+    ],
+    "target_shape": [
+      36303
+    ],
+    "rebuilt_dtype": "uint16",
+    "target_dtype": "uint16",
+    "exact_equal_fraction": 1.0,
+    "equal": 36303,
+    "rows": 36303,
+    "status": "EXACT"
+  },
+  "delta_pc_src_observed.npy": {
+    "rebuilt_shape": [
+      36303
+    ],
+    "target_shape": [
+      36303
+    ],
+    "rebuilt_dtype": "uint8",
+    "target_dtype": "uint8",
+    "exact_equal_fraction": 1.0,
+    "equal": 36303,
+    "rows": 36303,
+    "status": "EXACT"
+  },
+  "growth_pc_lotus_refs.npy": {
+    "rebuilt_shape": [
+      11177
+    ],
+    "target_shape": [
+      11177
+    ],
+    "rebuilt_dtype": "uint32",
+    "target_dtype": "uint32",
+    "exact_equal_fraction": 1.0,
+    "equal": 11177,
+    "rows": 11177,
+    "status": "EXACT",
+    "mean_abs_diff": 0.0,
+    "max_abs_diff": 0.0,
+    "correlation": 1.0,
+    "log1p_difference_gt_0_1_fraction": 0.0,
+    "metric_scale": "raw reference counts"
+  },
+  "growth_pc_lpmid.npy": {
+    "rebuilt_shape": [
+      11177
+    ],
+    "target_shape": [
+      11177
+    ],
+    "rebuilt_dtype": "float16",
+    "target_dtype": "float16",
+    "exact_equal_fraction": 0.9647490382034535,
+    "equal": 10783,
+    "rows": 11177,
+    "status": "DIFFERENT",
+    "mean_abs_diff": 0.024550363609421134,
+    "max_abs_diff": 1.0986328125,
+    "correlation": null,
+    "log1p_difference_gt_0_1_fraction": 0.03525096179654648,
+    "metric_scale": "stored log1p counts"
+  },
+  "growth_pc_lsid.npy": {
+    "rebuilt_shape": [
+      11177
+    ],
+    "target_shape": [
+      11177
+    ],
+    "rebuilt_dtype": "float16",
+    "target_dtype": "float16",
+    "exact_equal_fraction": 0.9740538606066028,
+    "equal": 10887,
+    "rows": 11177,
+    "status": "DIFFERENT",
+    "mean_abs_diff": 0.01160245719446184,
+    "max_abs_diff": 3.01953125,
+    "correlation": 0.7628695120677803,
+    "log1p_difference_gt_0_1_fraction": 0.025946139393397155,
+    "metric_scale": "stored log1p counts"
+  },
+  "growth_pc_lsynonyms.npy": {
+    "rebuilt_shape": [
+      11177
+    ],
+    "target_shape": [
+      11177
+    ],
+    "rebuilt_dtype": "float16",
+    "target_dtype": "float16",
+    "exact_equal_fraction": 0.9973159166144762,
+    "equal": 11147,
+    "rows": 11177,
+    "status": "DIFFERENT",
+    "mean_abs_diff": 0.0018489769728012883,
+    "max_abs_diff": 1.38671875,
+    "correlation": 0.9960732492321511,
+    "log1p_difference_gt_0_1_fraction": 0.0026840833855238436,
+    "metric_scale": "stored log1p counts"
+  },
+  "growth_pc_mass.npy": {
+    "rebuilt_shape": [
+      11177
+    ],
+    "target_shape": [
+      11177
+    ],
+    "rebuilt_dtype": "float64",
+    "target_dtype": "float64",
+    "exact_equal_fraction": 1.0,
+    "equal": 11177,
+    "rows": 11177,
+    "status": "EXACT"
+  },
+  "growth_pc_np.npy": {
+    "rebuilt_shape": [
+      11177
+    ],
+    "target_shape": [
+      11177
+    ],
+    "rebuilt_dtype": "uint8",
+    "target_dtype": "uint8",
+    "exact_equal_fraction": 1.0,
+    "equal": 11177,
+    "rows": 11177,
+    "status": "EXACT"
+  },
+  "growth_pc_off.npy": {
+    "rebuilt_shape": [
+      11178
+    ],
+    "target_shape": [
+      11178
+    ],
+    "rebuilt_dtype": "int64",
+    "target_dtype": "int64",
+    "exact_equal_fraction": 1.0,
+    "equal": 11178,
+    "rows": 11178,
+    "status": "EXACT"
+  },
+  "growth_pc_smiles.npy": {
+    "rebuilt_shape": [
+      559168
+    ],
+    "target_shape": [
+      559168
+    ],
+    "rebuilt_dtype": "uint8",
+    "target_dtype": "uint8",
+    "exact_equal_fraction": 1.0,
+    "equal": 559168,
+    "rows": 559168,
+    "status": "EXACT"
+  },
+  "growth_pc_src_mask.npy": {
+    "rebuilt_shape": [
+      11177
+    ],
+    "target_shape": [
+      11177
+    ],
+    "rebuilt_dtype": "uint16",
+    "target_dtype": "uint16",
+    "exact_equal_fraction": 1.0,
+    "equal": 11177,
+    "rows": 11177,
+    "status": "EXACT"
+  },
+  "growth_pc_src_observed.npy": {
+    "rebuilt_shape": [
+      11177
+    ],
+    "target_shape": [
+      11177
+    ],
+    "rebuilt_dtype": "uint8",
+    "target_dtype": "uint8",
+    "exact_equal_fraction": 1.0,
+    "equal": 11177,
+    "rows": 11177,
+    "status": "EXACT"
+  }
+}
