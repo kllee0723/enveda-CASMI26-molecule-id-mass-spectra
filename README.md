@@ -131,7 +131,8 @@ Paths and links mirror our working repository. Some documents also cite large lo
 - vLLM 0.20.1 is installed from the kernel source `wuliaokaola/casmi26-vllm-wheels`.
 
 **Training and data building:**
-- Hardware: Ubuntu 24.04, 1× RTX 5090, CUDA 12.9 / 13.0.
+- Hardware: Intel Core Ultra 9 285K (24 cores: 8 P + 16 E), 64 GB RAM, 1× NVIDIA RTX 5090 (32 GB), large data on a separate 1.6 TB HDD (simulation stores, training data and checkpoints use about 1.3 TB).
+- OS: Ubuntu 24.04.5 LTS, NVIDIA driver 580, CUDA 12.9 (training env) / 13.0 (repo env).
 - Needs [uv](https://docs.astral.sh/uv/) and a Rust toolchain; the training environment also needs nvcc and a C++ compiler (flash-attn, causal-conv1d).
 - Each environment is pinned in `env/` (`uv pip freeze` of our machines). [env/setup.sh](env/setup.sh) installs them on a clean machine: it drops the machine-specific lock lines, installs the pins exactly (`--no-deps`), builds the Rust extension, makes `ms2smiles/` and the `casmi` package importable, and runs a self-check.
 
@@ -144,7 +145,7 @@ CHECK=1 bash env/setup.sh all     # only resolve every pin against the package i
 - Tested 2026-12-16 in a fresh clone: `repo` installed and passed the self-check; `train` was only resolution-checked.
 - `env/requirements-venv479.lock.txt` is the original environment of the retrieval stack, used only for local replay; `setup.sh` does not install it. Its rdkit 2026.3.3 wheel comes from the Kaggle dataset `rdkit-2026-3-3-wheel`.
 
-**Hard-coded paths.** The scripts were run on one machine and contain its absolute paths. To rerun them elsewhere, replace these prefixes first (training logs under `logs/` keep the original paths as a record and need no change):
+**Hard-coded paths.** The scripts were run on one machine and contain its absolute paths. To rerun them elsewhere, set your locations in [SETTINGS.json](SETTINGS.json) and run `python env/apply_settings.py` once (`--dry-run` lists the files first); it replaces these prefixes (training logs under `logs/` keep the original paths as a record and need no change):
 
 | Path in the scripts | What it is | Replace with |
 |---|---|---|
@@ -155,7 +156,7 @@ CHECK=1 bash env/setup.sh all     # only resolve every pin against the package i
 
 Sub-directories of the data disk that the scripts expect: `ms2smiles/` (GLACIER runs, simulation stores, e2e training data), `cont2prod_own/` (cont2prod rebuild), `team_yamada/cont2_prod_20261130/` (the cont2prod kit: the cont2 starting model = Kaggle dataset `casmi26-e2e-cont2-08b`, plus lists), `public_backup/datasets/<owner>__<slug>/` (downloaded public Kaggle datasets), `pubchem_np/`, `external/` (DreaMS SSL checkpoint, LOTUS), `iceberg/`, `midx2_repro/`, `local_eval/`, `kaggle_tt/` (built notebooks), `modelscope_cache/`. Each document says which step creates or downloads them.
 
-One way to do the replacement in a clone:
+The same replacement by hand, without SETTINGS.json:
 
 ```
 cd <clone>
@@ -165,6 +166,16 @@ grep -rlI --exclude-dir=.git --exclude-dir=logs --exclude=README.md -e /home/ri/
   -e "s#/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi#/path/to/data#g" \
   -e "s#/home/ri/.cache/huggingface#$HOME/.cache/huggingface#g"
 ```
+
+**Side effects and assumptions.**
+- The notebooks write only under `/kaggle/working`. If the e2e side fails, they still write a complete `submission.csv` from a fallback: library-cosine search in Pick 2, the rebuilt retrieval list in Pick 1 (see DELIVERY_README §6).
+- `prep.py` writes to `work/` and creates it if missing. Nothing changes the competition files in `data/`.
+- Data builders print their commands unless `GO=1` is set. They write to new output directories and refuse to overwrite the original run directories. Training runs write checkpoints into their own output directory.
+- `env/apply_settings.py` edits files of the repository in place. Run it on a fresh clone.
+- Training scripts assume one CUDA GPU; ours ran on one RTX 5090 (32 GB). Data building assumes enough disk on `DATA_DIR`. Some scripts pin CPU cores for the 285K layout (P-cores 0–7 for training, E-cores for labelling); change `taskset` on other CPUs.
+- Sampling is seeded (`--seed 0`). Retraining is equal in distribution, not bit-identical (see REPRODUCIBILITY_DISCLOSURE.md).
+
+**Kaggle guideline files.** At the top level: `requirements.txt` (exact versions of the main environment), `SETTINGS.json` (base paths), `entry_points.md` (commands for prediction, data preparation and training) and `directory_structure.txt` (`find . -type d`). The trained models are the Kaggle datasets in [FROZEN.md](ms2smiles/repro/final/FROZEN.md); their training arguments and loss curves are in `logs/training/`.
 
 ## License
 

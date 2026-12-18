@@ -1,0 +1,29 @@
+{
+  "_comment": [
+    "Base paths of the local training / data-building code. The values below are the paths of our machine, which the scripts contain verbatim.",
+    "To run elsewhere, edit the four values under 'roots' and run `python env/apply_settings.py` once: it replaces each original path by your value in every script and document of the repository, except logs/ (kept as a record of the original runs), the frozen notebooks (they contain no local paths) and this file. `--dry-run` lists the files it would change.",
+    "Example for a fresh clone at /work/casmi26 with data under /data/casmi, after `bash env/setup.sh train` (which creates /work/casmi26/.venv-train): REPO_DIR /work/casmi26, DATA_DIR /data/casmi, TRAIN_VENV /work/casmi26/.venv-train, HF_CACHE /home/<you>/.cache/huggingface. ms2smiles/train.sh then activates TRAIN_VENV.",
+    "'derived' only documents where the code reads and writes relative to the roots; it is not read by any code.",
+    "'kaggle' documents prediction: the submitted notebooks run on Kaggle with fixed platform paths and need no settings."
+  ],
+  "roots": {
+    "REPO_DIR": "/home/ri/Dev/CASMI",
+    "DATA_DIR": "/media/ri/8addb569-702e-46f9-8402-76a18d68940e/casmi",
+    "TRAIN_VENV": "/home/ri/Dev/arc26/.venv",
+    "HF_CACHE": "/home/ri/.cache/huggingface"
+  },
+  "derived": {
+    "RAW_DATA_DIR": "REPO_DIR/data  (competition train.parquet and test.parquet)",
+    "CLEAN_DATA_DIR": "REPO_DIR/work  (prep.py output: meta.parquet, peaks.npz, structs.parquet; e2e training rows under work/ms2smiles/)",
+    "SIM_AND_TRAIN_DATA_DIR": "DATA_DIR/ms2smiles  (GLACIER runs and simulation stores, e2e training data; the documents call it $B)",
+    "CHECKPOINT_DIR": "DATA_DIR/ms2smiles  (each training run writes its checkpoints under its own output directory, named in the run's script and args.json)",
+    "MODEL_DIR": "Kaggle datasets listed in ms2smiles/repro/final/FROZEN.md (the trained models as submitted)",
+    "BASE_MODEL": "HF_CACHE/hub/models--Qwen--Qwen3.5-0.8B (revision named in ms2smiles/REPRODUCE_E2E_MIX.md)",
+    "PUBLIC_DATASETS_DIR": "DATA_DIR/public_backup/datasets/<owner>__<slug>  (downloaded public Kaggle datasets)"
+  },
+  "kaggle": {
+    "TEST_DATA": "the competition's test.parquet, as mounted by Kaggle under /kaggle/input",
+    "MODEL_DIR": "/kaggle/input (the datasets attached in each notebook's kernel-metadata.json)",
+    "SUBMISSION_DIR": "/kaggle/working  (the notebooks write /kaggle/working/submission.csv)"
+  }
+}
